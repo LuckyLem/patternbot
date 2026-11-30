@@ -1,25 +1,16 @@
 {
  "version": 1,
- "updated": "2026-11-30T20:46:25+00:00",
- "heartbeat": "2026-11-30T20:46:25+00:00",
+ "updated": "2026-11-30T20:56:36+00:00",
+ "heartbeat": "2026-11-30T20:56:36+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10094.36,
+  "equity": 10095.5,
   "last_equity": 10093.99,
-  "day_change": 0.37,
-  "total_change": 94.36
+  "day_change": 1.51,
+  "total_change": 95.5
  },
- "positions": [
-  {
-   "symbol": "FDX",
-   "side": "long",
-   "qty": 6,
-   "entry": 315.62,
-   "current": 316.75,
-   "pl": 6.8
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "symbol": "FDX",
@@ -27,19 +18,19 @@
    "side": "long",
    "day": "2026-11-30",
    "opened": "2026-11-30T20:15:29.202029+00:00",
-   "closed": null,
+   "closed": "2026-11-30T20:51:32.464520494+00:00",
    "entry": 315.62,
    "stop": 310.28,
    "target": 320.57,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 316.94,
+   "pnl": 7.94,
+   "r": 0.248,
+   "status": "closed",
+   "exit_source": "eod",
    "reason": "double_bottom neckline_break>315.58",
-   "max_r": 0.25,
+   "max_r": 0.26,
    "key": "t194",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1283,12 +1274,12 @@
   }
  ],
  "stats": {
-  "n": 191,
-  "pnl": 113.36,
-  "winrate": 0.497,
-  "expectancy": 0.014,
-  "pf": 1.15,
-  "avg_win": 9.19,
+  "n": 192,
+  "pnl": 121.3,
+  "winrate": 0.5,
+  "expectancy": 0.015,
+  "pf": 1.16,
+  "avg_win": 9.18,
   "avg_loss": -7.92
  },
  "equity_curve": [

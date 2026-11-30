@@ -1,25 +1,16 @@
 {
  "version": 1,
- "updated": "2026-11-30T18:05:29+00:00",
- "heartbeat": "2026-11-30T18:05:29+00:00",
+ "updated": "2026-11-30T18:16:30+00:00",
+ "heartbeat": "2026-11-30T18:16:30+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10089.63,
+  "equity": 10087.56,
   "last_equity": 10093.99,
-  "day_change": -4.36,
-  "total_change": 89.63
+  "day_change": -6.43,
+  "total_change": 87.56
  },
- "positions": [
-  {
-   "symbol": "IR",
-   "side": "long",
-   "qty": 23,
-   "entry": 85.77,
-   "current": 86.21,
-   "pl": 10.12
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "symbol": "IR",
@@ -27,19 +18,19 @@
    "side": "long",
    "day": "2026-11-30",
    "opened": "2026-11-30T16:15:29.541586+00:00",
-   "closed": null,
+   "closed": "2026-11-30T18:16:27.786237263+00:00",
    "entry": 85.77,
    "stop": 84.43,
    "target": 88.4,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 86.12,
+   "pnl": 8.05,
+   "r": 0.26,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "asc_triangle break>85.67",
    "max_r": 0.49,
    "key": "t193",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1283,12 +1274,12 @@
   }
  ],
  "stats": {
-  "n": 190,
-  "pnl": 105.31,
-  "winrate": 0.495,
-  "expectancy": 0.012,
-  "pf": 1.14,
-  "avg_win": 9.2,
+  "n": 191,
+  "pnl": 113.36,
+  "winrate": 0.497,
+  "expectancy": 0.014,
+  "pf": 1.15,
+  "avg_win": 9.19,
   "avg_loss": -7.92
  },
  "equity_curve": [
@@ -1463,7 +1454,7 @@
  ],
  "funnel": {
   "day": "2026-11-30",
-  "setups": 61,
+  "setups": 63,
   "orders": 3,
   "filled": 3,
   "unfilled": 0,
@@ -1474,7 +1465,7 @@
    "skip-dup": 4,
    "skip-rr": 1,
    "skip-rs": 2,
-   "skip-vol": 47
+   "skip-vol": 49
   }
  },
  "funnel_days": [
@@ -1637,7 +1628,7 @@
   },
   {
    "day": "2026-11-30",
-   "setups": 61,
+   "setups": 63,
    "orders": 3,
    "filled": 3,
    "unfilled": 0,
@@ -1648,7 +1639,7 @@
     "skip-dup": 4,
     "skip-rr": 1,
     "skip-rs": 2,
-    "skip-vol": 47
+    "skip-vol": 49
    }
   }
  ],

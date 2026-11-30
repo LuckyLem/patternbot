@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-11-30T15:04:27+00:00",
- "heartbeat": "2026-11-30T15:04:27+00:00",
+ "updated": "2026-11-30T15:14:34+00:00",
+ "heartbeat": "2026-11-30T15:14:34+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10095.07,
+  "equity": 10102.21,
   "last_equity": 10093.99,
-  "day_change": 1.08,
-  "total_change": 95.07
+  "day_change": 8.22,
+  "total_change": 102.21
  },
  "positions": [
   {
@@ -16,16 +16,16 @@
    "side": "long",
    "qty": 8,
    "entry": 229.59,
-   "current": 229.28,
-   "pl": -2.52
+   "current": 229.17,
+   "pl": -3.36
   },
   {
    "symbol": "NOW",
    "side": "short",
    "qty": 18,
    "entry": 90.81,
-   "current": 90.61,
-   "pl": 3.6
+   "current": 90.22,
+   "pl": 10.62
   }
  ],
  "trades": [
@@ -45,7 +45,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "H&S neckline_break<91.44",
-   "max_r": 0.06,
+   "max_r": 0.25,
    "key": "t192",
    "detail": false,
    "ai_verdict": null
@@ -66,7 +66,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "asc_triangle break>229.25",
-   "max_r": null,
+   "max_r": 0.03,
    "key": "t191",
    "detail": false,
    "ai_verdict": null

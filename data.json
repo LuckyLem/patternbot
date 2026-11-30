@@ -1,8 +1,8 @@
 {
  "version": 1,
- "updated": "2026-11-30T20:56:36+00:00",
- "heartbeat": "2026-11-30T20:56:36+00:00",
- "market_open": true,
+ "updated": "2026-11-30T21:05:41+00:00",
+ "heartbeat": "2026-11-30T21:05:41+00:00",
+ "market_open": false,
  "account": {
   "start": 10000.0,
   "equity": 10095.5,
@@ -1651,6 +1651,14 @@
   "universe": 150
  },
  "review": {
+  "title": "Tagesreview 2026-11-30",
+  "kind": "daily",
+  "day": "2026-11-30",
+  "markdown": "# Tagesreview 2026-11-30\n\n_Erstellt 2026-11-30 21:05 UTC | Datenbasis: Handelstag 2026-11-30 | 4 Trade(s) erfasst_\n\n## 1. Zahlen\n\n| Kennzahl | Wert | Gesund? |\n|---|---|---|\n| Abgeschlossene Trades | 4 | zu wenig fuer ein Urteil |\n| Trefferquote | 50% | - |\n| Ergebnis | +1.51 $ | OK |\n| Durchschn. Gewinn / Verlust | +7.99 / -7.24 $ | OK Gewinner groesser |\n| Profitfaktor | 1.10 | grenzwertig |\n| **Erwartungswert je Trade** | **+0.02R** | OK positiv |\n| Ergebnis nach Kosten (0,03R Long / 0,05R Short) | -3.58 $ (-0.06R, Kosten 5.09 $) | NEGATIV |\n| **Erwartungswert nach Kosten** | **-0.02R** | NEGATIV |\n\n> **4 Trades sind statistisch noch kein Urteil.** Aussagekraeftig wird es ab ca. 60. Alles hier ist Beobachtung, noch kein Beweis.\n\n## 2. Aufschluesselung\n\n**Nach Pattern**\n\n| | Trades | Gewinner | Ergebnis | Durchschn. R |\n|---|---|---|---|---|\n| AscendingTriangle | 2 | 1 | -5.71 $ | -0.08 |\n| HeadShouldersTop | 1 | 0 | -0.72 $ | -0.02 |\n| DoubleBottom | 1 | 1 | +7.94 $ | +0.25 |\n\n**Nach Ausstiegsgrund**\n\n| | Trades | Gewinner | Ergebnis | Durchschn. R |\n|---|---|---|---|---|\n| Zeit-Stop (Pattern-Zeitfenster abgelaufen) | 3 | 1 | -6.43 $ | -0.06 |\n| Tagesende-Glattstellung | 1 | 1 | +7.94 $ | +0.25 |\n\n**Nach Richtung**\n\n| | Trades | Gewinner | Ergebnis | Durchschn. R |\n|---|---|---|---|---|\n| Short | 1 | 0 | -0.72 $ | -0.02 |\n| Long | 3 | 2 | +2.23 $ | +0.03 |\n\n## 3. Jeder einzelne Trade\n\n#### DHR - AscendingTriangle (LONG)\n\n- **Warum eingestiegen:** asc_triangle break>229.25\n- **Plan:** Einstieg 229.59 | Stop 225.41 | Ziel 233.79 | 8 Stueck\n- **Warum ausgestiegen:** Zeit-Stop (Pattern-Zeitfenster abgelaufen)\n- **Ergebnis:** Ausstieg 227.87 | **-13.76 $** | -0.41R\n- **Haltedauer:** 121 Minuten\n- Hoechststand im Trade: +0.03R\n\n#### NOW - HeadShouldersTop (SHORT)\n\n- **Warum eingestiegen:** H&S neckline_break<91.44\n- **Plan:** Einstieg 90.81 | Stop 93.25 | Ziel 88.34 | 18 Stueck\n- **Warum ausgestiegen:** Zeit-Stop (Pattern-Zeitfenster abgelaufen)\n- **Ergebnis:** Ausstieg 90.85 | **-0.72 $** | -0.02R\n- **Haltedauer:** 120 Minuten\n- Hoechststand im Trade: +0.33R\n\n#### IR - AscendingTriangle (LONG)\n\n- **Warum eingestiegen:** asc_triangle break>85.67\n- **Plan:** Einstieg 85.77 | Stop 84.43 | Ziel 88.40 | 23 Stueck\n- **Warum ausgestiegen:** Zeit-Stop (Pattern-Zeitfenster abgelaufen)\n- **Ergebnis:** Ausstieg 86.12 | **+8.05 $** | +0.26R\n- **Haltedauer:** 121 Minuten\n- Hoechststand im Trade: +0.49R\n\n#### FDX - DoubleBottom (LONG)\n\n- **Warum eingestiegen:** double_bottom neckline_break>315.58\n- **Plan:** Einstieg 315.62 | Stop 310.28 | Ziel 320.57 | 6 Stueck\n- **Warum ausgestiegen:** Tagesende-Glattstellung\n- **Ergebnis:** Ausstieg 316.94 | **+7.94 $** | +0.25R\n- **Haltedauer:** 36 Minuten\n- Hoechststand im Trade: +0.26R\n\n## 4. Filter\n\n**Was der Bot bewusst NICHT gehandelt hat** (die Filter sind die halbe Strategie)\n\n| Filter | Abgelehnt | Warum |\n|---|---|---|\n| `skip-vol` | 90 | zu wenig Volumen beim Ausbruch (Ausbrueche ohne Volumen scheitern meist) |\n| `skip-chase` | 6 | Preis war schon aus der Einstiegszone gelaufen (kein Hinterherjagen) |\n| `skip-dup` | 5 | - |\n| `skip-rs` | 3 | relative Staerke/Schwaeche passte nicht zum Markt |\n| `skip-rr` | 1 | - |\n\n## 5. Bewertung\n\n### Was funktioniert hat\n\n- _Nichts mit genug Datenpunkten (mind. 3 Trades) war klar positiv._\n\n### Was nicht funktioniert hat\n\n- _Keine wiederkehrenden Probleme erkennbar._\n",
+  "headline": "4 Trade(s), +1.51 $. Statistisch noch kein Urteil - aussagekraeftig ab ca. 60.",
+  "ai": false
+ },
+ "review_week": {
   "title": "4-Wochen-Auswertung 2026-11-27",
   "kind": "cycle",
   "day": "2026-11-27",

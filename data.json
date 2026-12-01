@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-01T16:02:30+00:00",
- "heartbeat": "2026-12-01T16:02:30+00:00",
+ "updated": "2026-12-01T16:12:34+00:00",
+ "heartbeat": "2026-12-01T16:12:34+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10100.34,
+  "equity": 10112.17,
   "last_equity": 10095.33,
-  "day_change": 5.01,
-  "total_change": 100.34
+  "day_change": 16.84,
+  "total_change": 112.17
  },
  "positions": [
   {
@@ -16,40 +16,40 @@
    "side": "short",
    "qty": 25,
    "entry": 80.99,
-   "current": 80.98,
-   "pl": 0.31
+   "current": 80.75,
+   "pl": 6.06
   },
   {
    "symbol": "GILD",
    "side": "short",
    "qty": 11,
    "entry": 173.68,
-   "current": 173.95,
-   "pl": -2.97
+   "current": 174.28,
+   "pl": -6.66
   },
   {
    "symbol": "GWW",
    "side": "long",
    "qty": 1,
    "entry": 1446.54,
-   "current": 1443.67,
-   "pl": -2.87
+   "current": 1447.71,
+   "pl": 1.18
   },
   {
    "symbol": "TFC",
    "side": "short",
    "qty": 42,
    "entry": 47.65,
-   "current": 47.61,
-   "pl": 1.68
+   "current": 47.59,
+   "pl": 2.31
   },
   {
    "symbol": "TSLA",
    "side": "long",
    "qty": 4,
    "entry": 418.0,
-   "current": 420.21,
-   "pl": 8.86
+   "current": 421.55,
+   "pl": 14.2
   }
  ],
  "trades": [
@@ -69,7 +69,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break>1441.16",
-   "max_r": null,
+   "max_r": 0.08,
    "key": "t199",
    "detail": false,
    "ai_verdict": null
@@ -90,7 +90,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break<81.02",
-   "max_r": 0.05,
+   "max_r": 0.2,
    "key": "t198",
    "detail": false,
    "ai_verdict": null
@@ -153,7 +153,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break>417.36",
-   "max_r": 0.33,
+   "max_r": 0.52,
    "key": "t195",
    "detail": false,
    "ai_verdict": null

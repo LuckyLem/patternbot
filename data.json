@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-01T16:54:34+00:00",
- "heartbeat": "2026-12-01T16:54:34+00:00",
+ "updated": "2026-12-01T17:05:34+00:00",
+ "heartbeat": "2026-12-01T17:05:34+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10111.07,
+  "equity": 10114.09,
   "last_equity": 10095.33,
-  "day_change": 15.74,
-  "total_change": 111.07
+  "day_change": 18.76,
+  "total_change": 114.09
  },
  "positions": [
   {
@@ -16,40 +16,32 @@
    "side": "short",
    "qty": 25,
    "entry": 80.99,
-   "current": 81.26,
-   "pl": -6.69
+   "current": 81.11,
+   "pl": -2.94
   },
   {
    "symbol": "GILD",
    "side": "short",
    "qty": 11,
    "entry": 173.68,
-   "current": 174.7,
-   "pl": -11.22
+   "current": 175.03,
+   "pl": -14.85
   },
   {
    "symbol": "GWW",
    "side": "long",
    "qty": 1,
    "entry": 1446.54,
-   "current": 1449.19,
-   "pl": 2.65
-  },
-  {
-   "symbol": "TFC",
-   "side": "short",
-   "qty": 42,
-   "entry": 47.65,
-   "current": 47.6,
-   "pl": 1.89
+   "current": 1450.95,
+   "pl": 4.41
   },
   {
    "symbol": "TSLA",
    "side": "long",
    "qty": 4,
    "entry": 418.0,
-   "current": 425.27,
-   "pl": 29.1
+   "current": 424.77,
+   "pl": 27.1
   }
  ],
  "trades": [
@@ -122,19 +114,19 @@
    "side": "short",
    "day": "2026-12-01",
    "opened": "2026-12-01T15:00:27.506073+00:00",
-   "closed": null,
+   "closed": "2026-12-01T17:01:29.943852106+00:00",
    "entry": 47.65,
    "stop": 48.24,
    "target": 46.79,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 47.53,
+   "pnl": 5.04,
+   "r": 0.203,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "rectangle break<47.76",
    "max_r": 0.51,
    "key": "t196",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -153,7 +145,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break>417.36",
-   "max_r": 0.68,
+   "max_r": 0.69,
    "key": "t195",
    "detail": false,
    "ai_verdict": null
@@ -1315,12 +1307,12 @@
   }
  ],
  "stats": {
-  "n": 192,
-  "pnl": 121.3,
-  "winrate": 0.5,
-  "expectancy": 0.015,
-  "pf": 1.16,
-  "avg_win": 9.18,
+  "n": 193,
+  "pnl": 126.34,
+  "winrate": 0.503,
+  "expectancy": 0.016,
+  "pf": 1.17,
+  "avg_win": 9.14,
   "avg_loss": -7.92
  },
  "equity_curve": [

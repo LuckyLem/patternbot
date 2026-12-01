@@ -1,31 +1,23 @@
 {
  "version": 1,
- "updated": "2026-12-01T20:28:38+00:00",
- "heartbeat": "2026-12-01T20:28:38+00:00",
+ "updated": "2026-12-01T20:39:32+00:00",
+ "heartbeat": "2026-12-01T20:39:32+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10090.82,
+  "equity": 10078.06,
   "last_equity": 10095.33,
-  "day_change": -4.51,
-  "total_change": 90.82
+  "day_change": -17.27,
+  "total_change": 78.06
  },
  "positions": [
-  {
-   "symbol": "AAL",
-   "side": "short",
-   "qty": 164,
-   "entry": 12.32,
-   "current": 12.44,
-   "pl": -18.86
-  },
   {
    "symbol": "ABT",
    "side": "short",
    "qty": 19,
    "entry": 104.73,
-   "current": 104.73,
-   "pl": 0.01
+   "current": 104.84,
+   "pl": -2.09
   }
  ],
  "trades": [
@@ -56,19 +48,19 @@
    "side": "short",
    "day": "2026-12-01",
    "opened": "2026-12-01T19:30:33.693426+00:00",
-   "closed": null,
+   "closed": "2026-12-01T20:38:25.756058501+00:00",
    "entry": 12.32,
    "stop": 12.5,
    "target": 11.82,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 12.5,
+   "pnl": -29.52,
+   "r": -0.986,
+   "status": "closed",
+   "exit_source": "sl",
    "reason": "desc_triangle break<12.36",
    "max_r": 0.03,
    "key": "t202",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1291,13 +1283,13 @@
   }
  ],
  "stats": {
-  "n": 199,
-  "pnl": 135.64,
-  "winrate": 0.503,
-  "expectancy": 0.016,
-  "pf": 1.17,
+  "n": 200,
+  "pnl": 106.12,
+  "winrate": 0.5,
+  "expectancy": 0.011,
+  "pf": 1.13,
   "avg_win": 9.12,
-  "avg_loss": -7.84
+  "avg_loss": -8.06
  },
  "equity_curve": [
   {

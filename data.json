@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-01T16:44:33+00:00",
- "heartbeat": "2026-12-01T16:44:33+00:00",
+ "updated": "2026-12-01T16:54:34+00:00",
+ "heartbeat": "2026-12-01T16:54:34+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10102.27,
+  "equity": 10111.07,
   "last_equity": 10095.33,
-  "day_change": 6.94,
-  "total_change": 102.27
+  "day_change": 15.74,
+  "total_change": 111.07
  },
  "positions": [
   {
@@ -16,40 +16,40 @@
    "side": "short",
    "qty": 25,
    "entry": 80.99,
-   "current": 81.27,
-   "pl": -6.94
+   "current": 81.26,
+   "pl": -6.69
   },
   {
    "symbol": "GILD",
    "side": "short",
    "qty": 11,
    "entry": 173.68,
-   "current": 174.73,
-   "pl": -11.58
+   "current": 174.7,
+   "pl": -11.22
   },
   {
    "symbol": "GWW",
    "side": "long",
    "qty": 1,
    "entry": 1446.54,
-   "current": 1449.62,
-   "pl": 3.08
+   "current": 1449.19,
+   "pl": 2.65
   },
   {
    "symbol": "TFC",
    "side": "short",
    "qty": 42,
    "entry": 47.65,
-   "current": 47.58,
-   "pl": 3.15
+   "current": 47.6,
+   "pl": 1.89
   },
   {
    "symbol": "TSLA",
    "side": "long",
    "qty": 4,
    "entry": 418.0,
-   "current": 422.8,
-   "pl": 19.22
+   "current": 425.27,
+   "pl": 29.1
   }
  ],
  "trades": [
@@ -1495,7 +1495,7 @@
  ],
  "funnel": {
   "day": "2026-12-01",
-  "setups": 53,
+  "setups": 58,
   "orders": 5,
   "filled": 5,
   "unfilled": 0,
@@ -1503,7 +1503,7 @@
   "coverage_from": "2026-12-01T14:50:13.787354+00:00",
   "rejected": {
    "skip-chase": 3,
-   "skip-maxopen": 8,
+   "skip-maxopen": 13,
    "skip-rr": 1,
    "skip-spread": 4,
    "skip-vol": 32
@@ -1666,7 +1666,7 @@
   },
   {
    "day": "2026-12-01",
-   "setups": 53,
+   "setups": 58,
    "orders": 5,
    "filled": 5,
    "unfilled": 0,
@@ -1674,7 +1674,7 @@
    "coverage_from": "2026-12-01T14:50:13.787354+00:00",
    "rejected": {
     "skip-chase": 3,
-    "skip-maxopen": 8,
+    "skip-maxopen": 13,
     "skip-rr": 1,
     "skip-spread": 4,
     "skip-vol": 32

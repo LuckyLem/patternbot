@@ -1,25 +1,16 @@
 {
  "version": 1,
- "updated": "2026-12-01T20:50:32+00:00",
- "heartbeat": "2026-12-01T20:50:32+00:00",
- "market_open": true,
+ "updated": "2026-12-01T21:01:27+00:00",
+ "heartbeat": "2026-12-01T21:01:27+00:00",
+ "market_open": false,
  "account": {
   "start": 10000.0,
-  "equity": 10075.59,
+  "equity": 10076.0,
   "last_equity": 10095.33,
-  "day_change": -19.74,
-  "total_change": 75.59
+  "day_change": -19.33,
+  "total_change": 76.0
  },
- "positions": [
-  {
-   "symbol": "ABT",
-   "side": "short",
-   "qty": 19,
-   "entry": 104.73,
-   "current": 104.97,
-   "pl": -4.56
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "symbol": "ABT",
@@ -27,19 +18,19 @@
    "side": "short",
    "day": "2026-12-01",
    "opened": "2026-12-01T19:45:33.706702+00:00",
-   "closed": null,
+   "closed": "2026-12-01T20:51:34.633867664+00:00",
    "entry": 104.73,
    "stop": 105.3,
    "target": 102.56,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 104.95,
+   "pnl": -4.15,
+   "r": -0.386,
+   "status": "closed",
+   "exit_source": "eod",
    "reason": "H&S neckline_break<104.78",
    "max_r": 0.19,
    "key": "t203",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1283,13 +1274,13 @@
   }
  ],
  "stats": {
-  "n": 200,
-  "pnl": 106.12,
-  "winrate": 0.5,
-  "expectancy": 0.011,
+  "n": 201,
+  "pnl": 101.97,
+  "winrate": 0.498,
+  "expectancy": 0.009,
   "pf": 1.13,
   "avg_win": 9.12,
-  "avg_loss": -8.06
+  "avg_loss": -8.02
  },
  "equity_curve": [
   {

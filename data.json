@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-01T20:07:41+00:00",
- "heartbeat": "2026-12-01T20:07:41+00:00",
+ "updated": "2026-12-01T20:18:33+00:00",
+ "heartbeat": "2026-12-01T20:18:33+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10103.25,
+  "equity": 10091.24,
   "last_equity": 10095.33,
-  "day_change": 7.92,
-  "total_change": 103.25
+  "day_change": -4.09,
+  "total_change": 91.24
  },
  "positions": [
   {
@@ -16,24 +16,16 @@
    "side": "short",
    "qty": 164,
    "entry": 12.32,
-   "current": 12.37,
-   "pl": -7.38
+   "current": 12.41,
+   "pl": -15.58
   },
   {
    "symbol": "ABT",
    "side": "short",
    "qty": 19,
    "entry": 104.73,
-   "current": 104.79,
-   "pl": -1.18
-  },
-  {
-   "symbol": "KO",
-   "side": "short",
-   "qty": 21,
-   "entry": 94.1,
-   "current": 94.02,
-   "pl": 1.78
+   "current": 104.88,
+   "pl": -2.85
   }
  ],
  "trades": [
@@ -85,19 +77,19 @@
    "side": "short",
    "day": "2026-12-01",
    "opened": "2026-12-01T18:15:27.705436+00:00",
-   "closed": null,
+   "closed": "2026-12-01T20:16:33.854233116+00:00",
    "entry": 94.1,
    "stop": 94.88,
    "target": 92.14,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 94.08,
+   "pnl": 0.45,
+   "r": 0.027,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "H&S neckline_break<94.42",
    "max_r": 0.28,
    "key": "t201",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1299,12 +1291,12 @@
   }
  ],
  "stats": {
-  "n": 198,
-  "pnl": 135.19,
-  "winrate": 0.5,
+  "n": 199,
+  "pnl": 135.64,
+  "winrate": 0.503,
   "expectancy": 0.016,
   "pf": 1.17,
-  "avg_win": 9.21,
+  "avg_win": 9.12,
   "avg_loss": -7.84
  },
  "equity_curve": [
@@ -1479,7 +1471,7 @@
  ],
  "funnel": {
   "day": "2026-12-01",
-  "setups": 136,
+  "setups": 141,
   "orders": 9,
   "filled": 9,
   "unfilled": 0,
@@ -1490,8 +1482,9 @@
    "skip-dup": 3,
    "skip-maxopen": 13,
    "skip-rr": 1,
+   "skip-rs": 1,
    "skip-spread": 4,
-   "skip-vol": 101
+   "skip-vol": 105
   }
  },
  "funnel_days": [
@@ -1651,7 +1644,7 @@
   },
   {
    "day": "2026-12-01",
-   "setups": 136,
+   "setups": 141,
    "orders": 9,
    "filled": 9,
    "unfilled": 0,
@@ -1662,8 +1655,9 @@
     "skip-dup": 3,
     "skip-maxopen": 13,
     "skip-rr": 1,
+    "skip-rs": 1,
     "skip-spread": 4,
-    "skip-vol": 101
+    "skip-vol": 105
    }
   }
  ],

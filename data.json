@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-01T16:34:30+00:00",
- "heartbeat": "2026-12-01T16:34:30+00:00",
+ "updated": "2026-12-01T16:44:33+00:00",
+ "heartbeat": "2026-12-01T16:44:33+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10105.62,
+  "equity": 10102.27,
   "last_equity": 10095.33,
-  "day_change": 10.29,
-  "total_change": 105.62
+  "day_change": 6.94,
+  "total_change": 102.27
  },
  "positions": [
   {
@@ -16,40 +16,40 @@
    "side": "short",
    "qty": 25,
    "entry": 80.99,
-   "current": 81.17,
-   "pl": -4.32
+   "current": 81.27,
+   "pl": -6.94
   },
   {
    "symbol": "GILD",
    "side": "short",
    "qty": 11,
    "entry": 173.68,
-   "current": 175.03,
-   "pl": -14.85
+   "current": 174.73,
+   "pl": -11.58
   },
   {
    "symbol": "GWW",
    "side": "long",
    "qty": 1,
    "entry": 1446.54,
-   "current": 1450.38,
-   "pl": 3.84
+   "current": 1449.62,
+   "pl": 3.08
   },
   {
    "symbol": "TFC",
    "side": "short",
    "qty": 42,
    "entry": 47.65,
-   "current": 47.53,
-   "pl": 4.83
+   "current": 47.58,
+   "pl": 3.15
   },
   {
    "symbol": "TSLA",
    "side": "long",
    "qty": 4,
    "entry": 418.0,
-   "current": 423.19,
-   "pl": 20.78
+   "current": 422.8,
+   "pl": 19.22
   }
  ],
  "trades": [

@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-01T20:18:33+00:00",
- "heartbeat": "2026-12-01T20:18:33+00:00",
+ "updated": "2026-12-01T20:28:38+00:00",
+ "heartbeat": "2026-12-01T20:28:38+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10091.24,
+  "equity": 10090.82,
   "last_equity": 10095.33,
-  "day_change": -4.09,
-  "total_change": 91.24
+  "day_change": -4.51,
+  "total_change": 90.82
  },
  "positions": [
   {
@@ -16,16 +16,16 @@
    "side": "short",
    "qty": 164,
    "entry": 12.32,
-   "current": 12.41,
-   "pl": -15.58
+   "current": 12.44,
+   "pl": -18.86
   },
   {
    "symbol": "ABT",
    "side": "short",
    "qty": 19,
    "entry": 104.73,
-   "current": 104.88,
-   "pl": -2.85
+   "current": 104.73,
+   "pl": 0.01
   }
  ],
  "trades": [

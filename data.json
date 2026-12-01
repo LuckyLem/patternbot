@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-01T19:46:32+00:00",
- "heartbeat": "2026-12-01T19:46:32+00:00",
+ "updated": "2026-12-01T19:56:38+00:00",
+ "heartbeat": "2026-12-01T19:56:38+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10108.98,
+  "equity": 10114.51,
   "last_equity": 10095.33,
-  "day_change": 13.65,
-  "total_change": 108.98
+  "day_change": 19.18,
+  "total_change": 114.51
  },
  "positions": [
   {
@@ -16,32 +16,32 @@
    "side": "short",
    "qty": 164,
    "entry": 12.32,
-   "current": 12.34,
-   "pl": -2.46
+   "current": 12.32,
+   "pl": 0.8
   },
   {
    "symbol": "ABT",
    "side": "short",
    "qty": 19,
    "entry": 104.73,
-   "current": 104.72,
-   "pl": 0.19
+   "current": 104.69,
+   "pl": 0.85
   },
   {
    "symbol": "AMZN",
    "side": "long",
    "qty": 7,
    "entry": 260.31,
-   "current": 259.85,
-   "pl": -3.27
+   "current": 259.97,
+   "pl": -2.4
   },
   {
    "symbol": "KO",
    "side": "short",
    "qty": 21,
    "entry": 94.1,
-   "current": 93.91,
-   "pl": 3.99
+   "current": 93.88,
+   "pl": 4.72
   }
  ],
  "trades": [
@@ -61,7 +61,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "H&S neckline_break<104.78",
-   "max_r": 0.04,
+   "max_r": 0.08,
    "key": "t203",
    "detail": false,
    "ai_verdict": null
@@ -82,7 +82,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "desc_triangle break<12.36",
-   "max_r": null,
+   "max_r": 0.03,
    "key": "t202",
    "detail": false,
    "ai_verdict": null
@@ -103,7 +103,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "H&S neckline_break<94.42",
-   "max_r": 0.27,
+   "max_r": 0.28,
    "key": "t201",
    "detail": false,
    "ai_verdict": null

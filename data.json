@@ -1,34 +1,92 @@
 {
  "version": 1,
- "updated": "2026-12-01T15:09:23+00:00",
- "heartbeat": "2026-12-01T15:09:23+00:00",
+ "updated": "2026-12-01T15:19:31+00:00",
+ "heartbeat": "2026-12-01T15:19:31+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10099.31,
+  "equity": 10116.41,
   "last_equity": 10095.33,
-  "day_change": 3.98,
-  "total_change": 99.31
+  "day_change": 21.08,
+  "total_change": 116.41
  },
  "positions": [
+  {
+   "symbol": "CVS",
+   "side": "short",
+   "qty": 25,
+   "entry": 80.99,
+   "current": 80.97,
+   "pl": 0.56
+  },
+  {
+   "symbol": "GILD",
+   "side": "short",
+   "qty": 11,
+   "entry": 173.68,
+   "current": 173.76,
+   "pl": -0.94
+  },
   {
    "symbol": "TFC",
    "side": "short",
    "qty": 42,
    "entry": 47.65,
-   "current": 47.57,
-   "pl": 3.36
+   "current": 47.41,
+   "pl": 9.87
   },
   {
    "symbol": "TSLA",
    "side": "long",
    "qty": 4,
    "entry": 418.0,
-   "current": 418.15,
-   "pl": 0.62
+   "current": 420.9,
+   "pl": 11.62
   }
  ],
  "trades": [
+  {
+   "symbol": "CVS",
+   "pattern": "Rectangle",
+   "side": "short",
+   "day": "2026-12-01",
+   "opened": "2026-12-01T15:15:29.680286+00:00",
+   "closed": null,
+   "entry": 80.99,
+   "stop": 82.25,
+   "target": 78.55,
+   "exit": null,
+   "pnl": null,
+   "r": null,
+   "status": "open",
+   "exit_source": null,
+   "reason": "rectangle break<81.02",
+   "max_r": 0.04,
+   "key": "t198",
+   "detail": false,
+   "ai_verdict": null
+  },
+  {
+   "symbol": "GILD",
+   "pattern": "DoubleTop",
+   "side": "short",
+   "day": "2026-12-01",
+   "opened": "2026-12-01T15:15:28.661553+00:00",
+   "closed": null,
+   "entry": 173.68,
+   "stop": 177.93,
+   "target": 169.94,
+   "exit": null,
+   "pnl": null,
+   "r": null,
+   "status": "open",
+   "exit_source": null,
+   "reason": "double_top neckline_break<173.84",
+   "max_r": null,
+   "key": "t197",
+   "detail": false,
+   "ai_verdict": null
+  },
   {
    "symbol": "TFC",
    "pattern": "Rectangle",
@@ -45,7 +103,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break<47.76",
-   "max_r": 0.13,
+   "max_r": 0.51,
    "key": "t196",
    "detail": false,
    "ai_verdict": null
@@ -66,7 +124,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break>417.36",
-   "max_r": 0.21,
+   "max_r": 0.28,
    "key": "t195",
    "detail": false,
    "ai_verdict": null
@@ -1246,48 +1304,6 @@
    "key": "t139",
    "detail": true,
    "ai_verdict": null
-  },
-  {
-   "symbol": "CDNS",
-   "pattern": "AscendingTriangle",
-   "side": "long",
-   "day": "2026-10-29",
-   "opened": "2026-10-29T16:00:40.806411+00:00",
-   "closed": "2026-10-29T17:47:31.478401499+00:00",
-   "entry": 344.9,
-   "stop": 341.75,
-   "target": 351.56,
-   "exit": 341.56,
-   "pnl": -16.7,
-   "r": -1.059,
-   "status": "closed",
-   "exit_source": "sl",
-   "reason": "asc_triangle break>344.21",
-   "max_r": 0.13,
-   "key": "t138",
-   "detail": true,
-   "ai_verdict": null
-  },
-  {
-   "symbol": "NVDA",
-   "pattern": "DescendingTriangle",
-   "side": "short",
-   "day": "2026-10-29",
-   "opened": "2026-10-29T14:00:45.517301+00:00",
-   "closed": "2026-10-29T16:01:39.740163134+00:00",
-   "entry": 212.98,
-   "stop": 215.95,
-   "target": 209.52,
-   "exit": 214.1,
-   "pnl": -10.08,
-   "r": -0.378,
-   "status": "closed",
-   "exit_source": "time_stop",
-   "reason": "desc_triangle break<213.66",
-   "max_r": 0.09,
-   "key": "t137",
-   "detail": true,
-   "ai_verdict": null
   }
  ],
  "stats": {
@@ -1471,17 +1487,17 @@
  ],
  "funnel": {
   "day": "2026-12-01",
-  "setups": 24,
-  "orders": 2,
-  "filled": 2,
+  "setups": 31,
+  "orders": 4,
+  "filled": 4,
   "unfilled": 0,
-  "traded": 2,
+  "traded": 4,
   "coverage_from": "2026-12-01T14:50:13.787354+00:00",
   "rejected": {
    "skip-chase": 3,
    "skip-rr": 1,
-   "skip-spread": 2,
-   "skip-vol": 16
+   "skip-spread": 4,
+   "skip-vol": 19
   }
  },
  "funnel_days": [
@@ -1641,17 +1657,17 @@
   },
   {
    "day": "2026-12-01",
-   "setups": 24,
-   "orders": 2,
-   "filled": 2,
+   "setups": 31,
+   "orders": 4,
+   "filled": 4,
    "unfilled": 0,
-   "traded": 2,
+   "traded": 4,
    "coverage_from": "2026-12-01T14:50:13.787354+00:00",
    "rejected": {
     "skip-chase": 3,
     "skip-rr": 1,
-    "skip-spread": 2,
-    "skip-vol": 16
+    "skip-spread": 4,
+    "skip-vol": 19
    }
   }
  ],

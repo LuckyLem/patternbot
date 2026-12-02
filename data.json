@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-02T20:27:38+00:00",
- "heartbeat": "2026-12-02T20:27:38+00:00",
+ "updated": "2026-12-02T20:38:34+00:00",
+ "heartbeat": "2026-12-02T20:38:34+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10087.08,
+  "equity": 10083.95,
   "last_equity": 10075.64,
-  "day_change": 11.44,
-  "total_change": 87.08
+  "day_change": 8.31,
+  "total_change": 83.95
  },
  "positions": [
   {
@@ -16,32 +16,32 @@
    "side": "long",
    "qty": 8,
    "entry": 234.35,
-   "current": 236.09,
-   "pl": 13.88
+   "current": 235.57,
+   "pl": 9.76
   },
   {
    "symbol": "ALL",
    "side": "long",
    "qty": 7,
    "entry": 266.42,
-   "current": 267.26,
-   "pl": 5.88
+   "current": 267.1,
+   "pl": 4.76
   },
   {
    "symbol": "PANW",
    "side": "long",
    "qty": 3,
    "entry": 403.16,
-   "current": 403.19,
-   "pl": 0.1
+   "current": 403.76,
+   "pl": 1.79
   },
   {
    "symbol": "VZ",
    "side": "long",
    "qty": 42,
    "entry": 47.71,
-   "current": 47.72,
-   "pl": 0.62
+   "current": 47.73,
+   "pl": 0.84
   }
  ],
  "trades": [

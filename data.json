@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-02T15:52:34+00:00",
- "heartbeat": "2026-12-02T15:52:34+00:00",
+ "updated": "2026-12-02T16:03:29+00:00",
+ "heartbeat": "2026-12-02T16:03:29+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10065.39,
+  "equity": 10072.01,
   "last_equity": 10075.64,
-  "day_change": -10.25,
-  "total_change": 65.39
+  "day_change": -3.63,
+  "total_change": 72.01
  },
  "positions": [
   {
@@ -16,32 +16,32 @@
    "side": "long",
    "qty": 7,
    "entry": 286.84,
-   "current": 285.93,
-   "pl": -6.41
+   "current": 286.76,
+   "pl": -0.56
   },
   {
    "symbol": "NVDA",
    "side": "short",
    "qty": 6,
    "entry": 151.57,
-   "current": 151.14,
-   "pl": 2.58
+   "current": 151.18,
+   "pl": 2.34
   },
   {
    "symbol": "SLB",
    "side": "short",
    "qty": 41,
    "entry": 49.23,
-   "current": 49.38,
-   "pl": -5.95
+   "current": 49.26,
+   "pl": -1.02
   },
   {
    "symbol": "TJX",
    "side": "short",
    "qty": 14,
    "entry": 135.37,
-   "current": 135.4,
-   "pl": -0.42
+   "current": 135.69,
+   "pl": -4.48
   }
  ],
  "trades": [

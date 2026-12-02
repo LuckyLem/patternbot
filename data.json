@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-02T20:17:31+00:00",
- "heartbeat": "2026-12-02T20:17:31+00:00",
+ "updated": "2026-12-02T20:27:38+00:00",
+ "heartbeat": "2026-12-02T20:27:38+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10082.46,
+  "equity": 10087.08,
   "last_equity": 10075.64,
-  "day_change": 6.82,
-  "total_change": 82.46
+  "day_change": 11.44,
+  "total_change": 87.08
  },
  "positions": [
   {
@@ -16,32 +16,32 @@
    "side": "long",
    "qty": 8,
    "entry": 234.35,
-   "current": 235.78,
-   "pl": 11.48
+   "current": 236.09,
+   "pl": 13.88
   },
   {
    "symbol": "ALL",
    "side": "long",
    "qty": 7,
    "entry": 266.42,
-   "current": 267.12,
-   "pl": 4.9
+   "current": 267.26,
+   "pl": 5.88
   },
   {
    "symbol": "PANW",
    "side": "long",
    "qty": 3,
    "entry": 403.16,
-   "current": 403.28,
-   "pl": 0.35
+   "current": 403.19,
+   "pl": 0.1
   },
   {
    "symbol": "VZ",
    "side": "long",
    "qty": 42,
    "entry": 47.71,
-   "current": 47.7,
-   "pl": -0.63
+   "current": 47.72,
+   "pl": 0.62
   }
  ],
  "trades": [
@@ -61,7 +61,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "asc_triangle break>266.26",
-   "max_r": 0.33,
+   "max_r": 0.38,
    "key": "t212",
    "detail": false,
    "ai_verdict": null
@@ -124,7 +124,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "inverse_H&S neckline_break>233.71",
-   "max_r": 0.53,
+   "max_r": 0.71,
    "key": "t209",
    "detail": false,
    "ai_verdict": null

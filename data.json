@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-02T16:35:32+00:00",
- "heartbeat": "2026-12-02T16:35:32+00:00",
+ "updated": "2026-12-02T16:46:34+00:00",
+ "heartbeat": "2026-12-02T16:46:34+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10078.03,
+  "equity": 10071.01,
   "last_equity": 10075.64,
-  "day_change": 2.39,
-  "total_change": 78.03
+  "day_change": -4.63,
+  "total_change": 71.01
  },
  "positions": [
   {
@@ -16,35 +16,64 @@
    "side": "long",
    "qty": 7,
    "entry": 286.84,
-   "current": 287.44,
-   "pl": 4.23
+   "current": 286.74,
+   "pl": -0.73
   },
   {
    "symbol": "NVDA",
    "side": "short",
    "qty": 6,
    "entry": 151.57,
-   "current": 151.27,
-   "pl": 1.81
+   "current": 151.63,
+   "pl": -0.36
   },
   {
    "symbol": "SLB",
    "side": "short",
    "qty": 41,
    "entry": 49.23,
-   "current": 49.07,
-   "pl": 6.56
+   "current": 49.18,
+   "pl": 2.05
+  },
+  {
+   "symbol": "SO",
+   "side": "long",
+   "qty": 20,
+   "entry": 95.88,
+   "current": 96.03,
+   "pl": 2.9
   },
   {
    "symbol": "TJX",
    "side": "short",
    "qty": 14,
    "entry": 135.37,
-   "current": 136.1,
-   "pl": -10.22
+   "current": 135.98,
+   "pl": -8.54
   }
  ],
  "trades": [
+  {
+   "symbol": "SO",
+   "pattern": "Rectangle",
+   "side": "long",
+   "day": "2026-12-02",
+   "opened": "2026-12-02T16:45:35.775743+00:00",
+   "closed": null,
+   "entry": 95.88,
+   "stop": 94.66,
+   "target": 97.91,
+   "exit": null,
+   "pnl": null,
+   "r": null,
+   "status": "open",
+   "exit_source": null,
+   "reason": "rectangle break>95.74",
+   "max_r": 0.15,
+   "key": "t208",
+   "detail": false,
+   "ai_verdict": null
+  },
   {
    "symbol": "SLB",
    "pattern": "DescendingTriangle",
@@ -61,7 +90,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "desc_triangle break<49.35",
-   "max_r": 0.24,
+   "max_r": 0.36,
    "key": "t207",
    "detail": false,
    "ai_verdict": null
@@ -1283,27 +1312,6 @@
    "key": "t149",
    "detail": true,
    "ai_verdict": null
-  },
-  {
-   "symbol": "PCAR",
-   "pattern": "Rectangle",
-   "side": "short",
-   "day": "2026-11-03",
-   "opened": "2026-11-03T19:45:39.637604+00:00",
-   "closed": "2026-11-03T20:50:55.430033787+00:00",
-   "entry": 101.44,
-   "stop": 103.06,
-   "target": 99.33,
-   "exit": 101.72,
-   "pnl": -5.32,
-   "r": -0.173,
-   "status": "closed",
-   "exit_source": "eod",
-   "reason": "rectangle break<101.81",
-   "max_r": null,
-   "key": "t148",
-   "detail": true,
-   "ai_verdict": null
   }
  ],
  "stats": {
@@ -1487,11 +1495,11 @@
  ],
  "funnel": {
   "day": "2026-12-02",
-  "setups": 43,
-  "orders": 4,
-  "filled": 4,
+  "setups": 45,
+  "orders": 5,
+  "filled": 5,
   "unfilled": 0,
-  "traded": 4,
+  "traded": 5,
   "coverage_from": "2026-12-02T14:50:13.372626+00:00",
   "rejected": {
    "skip-chase": 3,
@@ -1499,7 +1507,7 @@
    "skip-rr": 1,
    "skip-spread": 2,
    "skip-stale": 1,
-   "skip-vol": 29
+   "skip-vol": 30
   }
  },
  "funnel_days": [
@@ -1659,11 +1667,11 @@
   },
   {
    "day": "2026-12-02",
-   "setups": 43,
-   "orders": 4,
-   "filled": 4,
+   "setups": 45,
+   "orders": 5,
+   "filled": 5,
    "unfilled": 0,
-   "traded": 4,
+   "traded": 5,
    "coverage_from": "2026-12-02T14:50:13.372626+00:00",
    "rejected": {
     "skip-chase": 3,
@@ -1671,7 +1679,7 @@
     "skip-rr": 1,
     "skip-spread": 2,
     "skip-stale": 1,
-    "skip-vol": 29
+    "skip-vol": 30
    }
   }
  ],

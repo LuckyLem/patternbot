@@ -1,17 +1,47 @@
 {
  "version": 1,
- "updated": "2026-12-02T19:35:31+00:00",
- "heartbeat": "2026-12-02T19:35:31+00:00",
+ "updated": "2026-12-02T19:46:27+00:00",
+ "heartbeat": "2026-12-02T19:46:27+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10066.59,
+  "equity": 10066.19,
   "last_equity": 10075.64,
-  "day_change": -9.05,
-  "total_change": 66.59
+  "day_change": -9.45,
+  "total_change": 66.19
  },
- "positions": [],
+ "positions": [
+  {
+   "symbol": "ACN",
+   "side": "long",
+   "qty": 8,
+   "entry": 234.35,
+   "current": 234.3,
+   "pl": -0.4
+  }
+ ],
  "trades": [
+  {
+   "symbol": "ACN",
+   "pattern": "InverseHeadShoulders",
+   "side": "long",
+   "day": "2026-12-02",
+   "opened": "2026-12-02T19:45:26.151807+00:00",
+   "closed": null,
+   "entry": 234.35,
+   "stop": 231.7,
+   "target": 241.36,
+   "exit": null,
+   "pnl": null,
+   "r": null,
+   "status": "open",
+   "exit_source": null,
+   "reason": "inverse_H&S neckline_break>233.71",
+   "max_r": null,
+   "key": "t209",
+   "detail": false,
+   "ai_verdict": null
+  },
   {
    "symbol": "SO",
    "pattern": "Rectangle",
@@ -1250,27 +1280,6 @@
    "key": "t150",
    "detail": true,
    "ai_verdict": null
-  },
-  {
-   "symbol": "BSX",
-   "pattern": "DescendingTriangle",
-   "side": "short",
-   "day": "2026-11-03",
-   "opened": "2026-11-03T20:00:40.579961+00:00",
-   "closed": "2026-11-03T20:50:58.881292+00:00",
-   "entry": 43.58,
-   "stop": 44.04,
-   "target": 42.75,
-   "exit": 43.56,
-   "pnl": 0.9,
-   "r": 0.043,
-   "status": "closed",
-   "exit_source": "fill",
-   "reason": "desc_triangle break<43.68",
-   "max_r": 0.47,
-   "key": "t149",
-   "detail": true,
-   "ai_verdict": null
   }
  ],
  "stats": {
@@ -1454,19 +1463,19 @@
  ],
  "funnel": {
   "day": "2026-12-02",
-  "setups": 113,
-  "orders": 5,
-  "filled": 5,
+  "setups": 120,
+  "orders": 6,
+  "filled": 6,
   "unfilled": 0,
-  "traded": 5,
+  "traded": 6,
   "coverage_from": "2026-12-02T14:50:13.372626+00:00",
   "rejected": {
    "skip-chase": 3,
-   "skip-dup": 6,
+   "skip-dup": 7,
    "skip-rr": 1,
    "skip-spread": 3,
    "skip-stale": 1,
-   "skip-vol": 94
+   "skip-vol": 99
   }
  },
  "funnel_days": [
@@ -1626,19 +1635,19 @@
   },
   {
    "day": "2026-12-02",
-   "setups": 113,
-   "orders": 5,
-   "filled": 5,
+   "setups": 120,
+   "orders": 6,
+   "filled": 6,
    "unfilled": 0,
-   "traded": 5,
+   "traded": 6,
    "coverage_from": "2026-12-02T14:50:13.372626+00:00",
    "rejected": {
     "skip-chase": 3,
-    "skip-dup": 6,
+    "skip-dup": 7,
     "skip-rr": 1,
     "skip-spread": 3,
     "skip-stale": 1,
-    "skip-vol": 94
+    "skip-vol": 99
    }
   }
  ],

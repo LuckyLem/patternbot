@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-02T16:24:35+00:00",
- "heartbeat": "2026-12-02T16:24:35+00:00",
+ "updated": "2026-12-02T16:35:32+00:00",
+ "heartbeat": "2026-12-02T16:35:32+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10073.46,
+  "equity": 10078.03,
   "last_equity": 10075.64,
-  "day_change": -2.18,
-  "total_change": 73.46
+  "day_change": 2.39,
+  "total_change": 78.03
  },
  "positions": [
   {
@@ -16,32 +16,32 @@
    "side": "long",
    "qty": 7,
    "entry": 286.84,
-   "current": 286.81,
-   "pl": -0.21
+   "current": 287.44,
+   "pl": 4.23
   },
   {
    "symbol": "NVDA",
    "side": "short",
    "qty": 6,
    "entry": 151.57,
-   "current": 151.37,
-   "pl": 1.2
+   "current": 151.27,
+   "pl": 1.81
   },
   {
    "symbol": "SLB",
    "side": "short",
    "qty": 41,
    "entry": 49.23,
-   "current": 49.13,
-   "pl": 3.9
+   "current": 49.07,
+   "pl": 6.56
   },
   {
    "symbol": "TJX",
    "side": "short",
    "qty": 14,
    "entry": 135.37,
-   "current": 135.91,
-   "pl": -7.56
+   "current": 136.1,
+   "pl": -10.22
   }
  ],
  "trades": [
@@ -61,7 +61,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "desc_triangle break<49.35",
-   "max_r": 0.17,
+   "max_r": 0.24,
    "key": "t207",
    "detail": false,
    "ai_verdict": null
@@ -103,7 +103,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break>286.21",
-   "max_r": 0.19,
+   "max_r": 0.31,
    "key": "t205",
    "detail": false,
    "ai_verdict": null
@@ -1487,7 +1487,7 @@
  ],
  "funnel": {
   "day": "2026-12-02",
-  "setups": 41,
+  "setups": 43,
   "orders": 4,
   "filled": 4,
   "unfilled": 0,
@@ -1495,11 +1495,11 @@
   "coverage_from": "2026-12-02T14:50:13.372626+00:00",
   "rejected": {
    "skip-chase": 3,
-   "skip-dup": 2,
+   "skip-dup": 3,
    "skip-rr": 1,
    "skip-spread": 2,
    "skip-stale": 1,
-   "skip-vol": 28
+   "skip-vol": 29
   }
  },
  "funnel_days": [
@@ -1659,7 +1659,7 @@
   },
   {
    "day": "2026-12-02",
-   "setups": 41,
+   "setups": 43,
    "orders": 4,
    "filled": 4,
    "unfilled": 0,
@@ -1667,11 +1667,11 @@
    "coverage_from": "2026-12-02T14:50:13.372626+00:00",
    "rejected": {
     "skip-chase": 3,
-    "skip-dup": 2,
+    "skip-dup": 3,
     "skip-rr": 1,
     "skip-spread": 2,
     "skip-stale": 1,
-    "skip-vol": 28
+    "skip-vol": 29
    }
   }
  ],

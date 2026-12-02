@@ -1,47 +1,39 @@
 {
  "version": 1,
- "updated": "2026-12-02T16:56:48+00:00",
- "heartbeat": "2026-12-02T16:56:48+00:00",
+ "updated": "2026-12-02T17:07:34+00:00",
+ "heartbeat": "2026-12-02T17:07:34+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10060.0,
+  "equity": 10063.5,
   "last_equity": 10075.64,
-  "day_change": -15.64,
-  "total_change": 60.0
+  "day_change": -12.14,
+  "total_change": 63.5
  },
  "positions": [
-  {
-   "symbol": "ITW",
-   "side": "long",
-   "qty": 7,
-   "entry": 286.84,
-   "current": 286.76,
-   "pl": -0.56
-  },
   {
    "symbol": "SLB",
    "side": "short",
    "qty": 41,
    "entry": 49.23,
-   "current": 49.38,
-   "pl": -5.95
+   "current": 49.29,
+   "pl": -2.46
   },
   {
    "symbol": "SO",
    "side": "long",
    "qty": 20,
    "entry": 95.88,
-   "current": 95.88,
-   "pl": 0.0
+   "current": 95.86,
+   "pl": -0.4
   },
   {
    "symbol": "TJX",
    "side": "short",
    "qty": 14,
    "entry": 135.37,
-   "current": 135.92,
-   "pl": -7.7
+   "current": 135.9,
+   "pl": -7.42
   }
  ],
  "trades": [
@@ -114,19 +106,19 @@
    "side": "long",
    "day": "2026-12-02",
    "opened": "2026-12-02T15:00:27.582447+00:00",
-   "closed": null,
+   "closed": "2026-12-02T17:01:29.543709008+00:00",
    "entry": 286.84,
    "stop": 283.78,
    "target": 291.08,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 286.78,
+   "pnl": -0.42,
+   "r": -0.02,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "rectangle break>286.21",
    "max_r": 0.31,
    "key": "t205",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1307,13 +1299,13 @@
   }
  ],
  "stats": {
-  "n": 202,
-  "pnl": 100.53,
-  "winrate": 0.495,
+  "n": 203,
+  "pnl": 100.11,
+  "winrate": 0.493,
   "expectancy": 0.009,
   "pf": 1.12,
   "avg_win": 9.12,
-  "avg_loss": -7.96
+  "avg_loss": -7.89
  },
  "equity_curve": [
   {
@@ -1487,7 +1479,7 @@
  ],
  "funnel": {
   "day": "2026-12-02",
-  "setups": 45,
+  "setups": 48,
   "orders": 5,
   "filled": 5,
   "unfilled": 0,
@@ -1499,7 +1491,7 @@
    "skip-rr": 1,
    "skip-spread": 2,
    "skip-stale": 1,
-   "skip-vol": 30
+   "skip-vol": 33
   }
  },
  "funnel_days": [
@@ -1659,7 +1651,7 @@
   },
   {
    "day": "2026-12-02",
-   "setups": 45,
+   "setups": 48,
    "orders": 5,
    "filled": 5,
    "unfilled": 0,
@@ -1671,7 +1663,7 @@
     "skip-rr": 1,
     "skip-spread": 2,
     "skip-stale": 1,
-    "skip-vol": 30
+    "skip-vol": 33
    }
   }
  ],

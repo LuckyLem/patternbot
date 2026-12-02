@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-02T15:41:38+00:00",
- "heartbeat": "2026-12-02T15:41:38+00:00",
+ "updated": "2026-12-02T15:52:34+00:00",
+ "heartbeat": "2026-12-02T15:52:34+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10078.02,
+  "equity": 10065.39,
   "last_equity": 10075.64,
-  "day_change": 2.38,
-  "total_change": 78.02
+  "day_change": -10.25,
+  "total_change": 65.39
  },
  "positions": [
   {
@@ -16,32 +16,32 @@
    "side": "long",
    "qty": 7,
    "entry": 286.84,
-   "current": 286.64,
-   "pl": -1.38
+   "current": 285.93,
+   "pl": -6.41
   },
   {
    "symbol": "NVDA",
    "side": "short",
    "qty": 6,
    "entry": 151.57,
-   "current": 150.69,
-   "pl": 5.28
+   "current": 151.14,
+   "pl": 2.58
   },
   {
    "symbol": "SLB",
    "side": "short",
    "qty": 41,
    "entry": 49.23,
-   "current": 49.19,
-   "pl": 1.64
+   "current": 49.38,
+   "pl": -5.95
   },
   {
    "symbol": "TJX",
    "side": "short",
    "qty": 14,
    "entry": 135.37,
-   "current": 135.6,
-   "pl": -3.22
+   "current": 135.4,
+   "pl": -0.42
   }
  ],
  "trades": [
@@ -1487,7 +1487,7 @@
  ],
  "funnel": {
   "day": "2026-12-02",
-  "setups": 35,
+  "setups": 40,
   "orders": 4,
   "filled": 4,
   "unfilled": 0,
@@ -1499,7 +1499,7 @@
    "skip-rr": 1,
    "skip-spread": 2,
    "skip-stale": 1,
-   "skip-vol": 22
+   "skip-vol": 27
   }
  },
  "funnel_days": [
@@ -1659,7 +1659,7 @@
   },
   {
    "day": "2026-12-02",
-   "setups": 35,
+   "setups": 40,
    "orders": 4,
    "filled": 4,
    "unfilled": 0,
@@ -1671,7 +1671,7 @@
     "skip-rr": 1,
     "skip-spread": 2,
     "skip-stale": 1,
-    "skip-vol": 22
+    "skip-vol": 27
    }
   }
  ],

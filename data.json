@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-02T16:46:34+00:00",
- "heartbeat": "2026-12-02T16:46:34+00:00",
+ "updated": "2026-12-02T16:56:48+00:00",
+ "heartbeat": "2026-12-02T16:56:48+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10071.01,
+  "equity": 10060.0,
   "last_equity": 10075.64,
-  "day_change": -4.63,
-  "total_change": 71.01
+  "day_change": -15.64,
+  "total_change": 60.0
  },
  "positions": [
   {
@@ -16,40 +16,32 @@
    "side": "long",
    "qty": 7,
    "entry": 286.84,
-   "current": 286.74,
-   "pl": -0.73
-  },
-  {
-   "symbol": "NVDA",
-   "side": "short",
-   "qty": 6,
-   "entry": 151.57,
-   "current": 151.63,
-   "pl": -0.36
+   "current": 286.76,
+   "pl": -0.56
   },
   {
    "symbol": "SLB",
    "side": "short",
    "qty": 41,
    "entry": 49.23,
-   "current": 49.18,
-   "pl": 2.05
+   "current": 49.38,
+   "pl": -5.95
   },
   {
    "symbol": "SO",
    "side": "long",
    "qty": 20,
    "entry": 95.88,
-   "current": 96.03,
-   "pl": 2.9
+   "current": 95.88,
+   "pl": 0.0
   },
   {
    "symbol": "TJX",
    "side": "short",
    "qty": 14,
    "entry": 135.37,
-   "current": 135.98,
-   "pl": -8.54
+   "current": 135.92,
+   "pl": -7.7
   }
  ],
  "trades": [
@@ -143,19 +135,19 @@
    "side": "short",
    "day": "2026-12-02",
    "opened": "2026-12-02T14:50:13.204099+00:00",
-   "closed": null,
+   "closed": "2026-12-02T16:50:41.992227255+00:00",
    "entry": 151.57,
    "stop": 158.04,
    "target": 143.13,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 151.81,
+   "pnl": -1.44,
+   "r": -0.037,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "H&S neckline_break<151.55",
    "max_r": 0.34,
    "key": "t204",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1315,13 +1307,13 @@
   }
  ],
  "stats": {
-  "n": 201,
-  "pnl": 101.97,
-  "winrate": 0.498,
+  "n": 202,
+  "pnl": 100.53,
+  "winrate": 0.495,
   "expectancy": 0.009,
-  "pf": 1.13,
+  "pf": 1.12,
   "avg_win": 9.12,
-  "avg_loss": -8.02
+  "avg_loss": -7.96
  },
  "equity_curve": [
   {

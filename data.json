@@ -1,31 +1,23 @@
 {
  "version": 1,
- "updated": "2026-12-03T20:31:25+00:00",
- "heartbeat": "2026-12-03T20:31:25+00:00",
+ "updated": "2026-12-03T20:41:36+00:00",
+ "heartbeat": "2026-12-03T20:41:36+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10071.89,
+  "equity": 10069.86,
   "last_equity": 10085.05,
-  "day_change": -13.16,
-  "total_change": 71.89
+  "day_change": -15.19,
+  "total_change": 69.86
  },
  "positions": [
-  {
-   "symbol": "CSX",
-   "side": "long",
-   "qty": 38,
-   "entry": 52.9,
-   "current": 52.8,
-   "pl": -3.8
-  },
   {
    "symbol": "TFC",
    "side": "long",
    "qty": 43,
    "entry": 46.37,
-   "current": 46.35,
-   "pl": -0.65
+   "current": 46.41,
+   "pl": 1.5
   }
  ],
  "trades": [
@@ -45,7 +37,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "double_bottom neckline_break>46.35",
-   "max_r": null,
+   "max_r": 0.04,
    "key": "t218",
    "detail": false,
    "ai_verdict": null
@@ -56,19 +48,19 @@
    "side": "long",
    "day": "2026-12-03",
    "opened": "2026-12-03T20:00:28.508677+00:00",
-   "closed": null,
+   "closed": "2026-12-03T20:40:43.277428634+00:00",
    "entry": 52.9,
    "stop": 52.69,
    "target": 53.85,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 52.69,
+   "pnl": -7.98,
+   "r": -1.011,
+   "status": "closed",
+   "exit_source": "sl",
    "reason": "inverse_H&S neckline_break>52.90",
    "max_r": null,
    "key": "t217",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1291,13 +1283,13 @@
   }
  ],
  "stats": {
-  "n": 214,
-  "pnl": 103.0,
-  "winrate": 0.495,
-  "expectancy": 0.009,
-  "pf": 1.12,
+  "n": 215,
+  "pnl": 95.02,
+  "winrate": 0.493,
+  "expectancy": 0.005,
+  "pf": 1.11,
   "avg_win": 8.91,
-  "avg_loss": -7.79
+  "avg_loss": -7.8
  },
  "equity_curve": [
   {

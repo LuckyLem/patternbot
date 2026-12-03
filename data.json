@@ -1,39 +1,31 @@
 {
  "version": 1,
- "updated": "2026-12-03T16:48:30+00:00",
- "heartbeat": "2026-12-03T16:48:30+00:00",
+ "updated": "2026-12-03T16:58:40+00:00",
+ "heartbeat": "2026-12-03T16:58:40+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10095.86,
+  "equity": 10082.36,
   "last_equity": 10085.05,
-  "day_change": 10.81,
-  "total_change": 95.86
+  "day_change": -2.69,
+  "total_change": 82.36
  },
  "positions": [
-  {
-   "symbol": "BKNG",
-   "side": "short",
-   "qty": 13,
-   "entry": 147.83,
-   "current": 148.28,
-   "pl": -5.91
-  },
   {
    "symbol": "CVX",
    "side": "short",
    "qty": 9,
    "entry": 213.05,
-   "current": 213.46,
-   "pl": -3.69
+   "current": 213.93,
+   "pl": -7.92
   },
   {
    "symbol": "INTC",
    "side": "long",
    "qty": 20,
    "entry": 62.7,
-   "current": 63.72,
-   "pl": 20.39
+   "current": 63.38,
+   "pl": 13.62
   }
  ],
  "trades": [
@@ -74,7 +66,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "inverse_H&S neckline_break>62.42",
-   "max_r": 0.46,
+   "max_r": 0.52,
    "key": "t214",
    "detail": false,
    "ai_verdict": null
@@ -85,19 +77,19 @@
    "side": "short",
    "day": "2026-12-03",
    "opened": "2026-12-03T14:50:28.553729+00:00",
-   "closed": null,
+   "closed": "2026-12-03T16:51:36.919690186+00:00",
    "entry": 147.83,
    "stop": 151.14,
    "target": 144.75,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 148.49,
+   "pnl": -8.57,
+   "r": -0.199,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "rectangle break<149.01",
    "max_r": 0.08,
    "key": "t213",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1299,13 +1291,13 @@
   }
  ],
  "stats": {
-  "n": 210,
-  "pnl": 111.72,
-  "winrate": 0.5,
-  "expectancy": 0.011,
-  "pf": 1.14,
+  "n": 211,
+  "pnl": 103.15,
+  "winrate": 0.498,
+  "expectancy": 0.01,
+  "pf": 1.12,
   "avg_win": 8.89,
-  "avg_loss": -7.83
+  "avg_loss": -7.84
  },
  "equity_curve": [
   {

@@ -1,25 +1,16 @@
 {
  "version": 1,
- "updated": "2026-12-03T20:41:36+00:00",
- "heartbeat": "2026-12-03T20:41:36+00:00",
+ "updated": "2026-12-03T20:52:30+00:00",
+ "heartbeat": "2026-12-03T20:52:30+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10069.86,
+  "equity": 10068.35,
   "last_equity": 10085.05,
-  "day_change": -15.19,
-  "total_change": 69.86
+  "day_change": -16.7,
+  "total_change": 68.35
  },
- "positions": [
-  {
-   "symbol": "TFC",
-   "side": "long",
-   "qty": 43,
-   "entry": 46.37,
-   "current": 46.41,
-   "pl": 1.5
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "symbol": "TFC",
@@ -27,19 +18,19 @@
    "side": "long",
    "day": "2026-12-03",
    "opened": "2026-12-03T20:15:28.673881+00:00",
-   "closed": null,
+   "closed": "2026-12-03T20:51:30.872922162+00:00",
    "entry": 46.37,
    "stop": 45.54,
    "target": 47.12,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 46.37,
+   "pnl": 0.0,
+   "r": 0.0,
+   "status": "closed",
+   "exit_source": "eod",
    "reason": "double_bottom neckline_break>46.35",
    "max_r": 0.04,
    "key": "t218",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1283,9 +1274,9 @@
   }
  ],
  "stats": {
-  "n": 215,
+  "n": 216,
   "pnl": 95.02,
-  "winrate": 0.493,
+  "winrate": 0.491,
   "expectancy": 0.005,
   "pf": 1.11,
   "avg_win": 8.91,

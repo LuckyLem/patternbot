@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-03T18:03:26+00:00",
- "heartbeat": "2026-12-03T18:03:26+00:00",
+ "updated": "2026-12-03T18:13:30+00:00",
+ "heartbeat": "2026-12-03T18:13:30+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10078.89,
+  "equity": 10082.53,
   "last_equity": 10085.05,
-  "day_change": -6.16,
-  "total_change": 78.89
+  "day_change": -2.52,
+  "total_change": 82.53
  },
  "positions": [
   {
@@ -16,8 +16,8 @@
    "side": "long",
    "qty": 4,
    "entry": 428.94,
-   "current": 427.22,
-   "pl": -6.88
+   "current": 428.16,
+   "pl": -3.12
   }
  ],
  "trades": [

@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-03T16:37:34+00:00",
- "heartbeat": "2026-12-03T16:37:34+00:00",
+ "updated": "2026-12-03T16:48:30+00:00",
+ "heartbeat": "2026-12-03T16:48:30+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10082.41,
+  "equity": 10095.86,
   "last_equity": 10085.05,
-  "day_change": -2.64,
-  "total_change": 82.41
+  "day_change": 10.81,
+  "total_change": 95.86
  },
  "positions": [
   {
@@ -16,24 +16,24 @@
    "side": "short",
    "qty": 13,
    "entry": 147.83,
-   "current": 148.34,
-   "pl": -6.62
+   "current": 148.28,
+   "pl": -5.91
   },
   {
    "symbol": "CVX",
    "side": "short",
    "qty": 9,
    "entry": 213.05,
-   "current": 213.83,
-   "pl": -7.02
+   "current": 213.46,
+   "pl": -3.69
   },
   {
    "symbol": "INTC",
    "side": "long",
    "qty": 20,
    "entry": 62.7,
-   "current": 63.25,
-   "pl": 11.0
+   "current": 63.72,
+   "pl": 20.39
   }
  ],
  "trades": [
@@ -74,7 +74,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "inverse_H&S neckline_break>62.42",
-   "max_r": 0.42,
+   "max_r": 0.46,
    "key": "t214",
    "detail": false,
    "ai_verdict": null
@@ -1479,7 +1479,7 @@
  ],
  "funnel": {
   "day": "2026-12-03",
-  "setups": 40,
+  "setups": 44,
   "orders": 3,
   "filled": 3,
   "unfilled": 0,
@@ -1488,8 +1488,9 @@
   "rejected": {
    "skip-chase": 5,
    "skip-dup": 1,
+   "skip-rs": 1,
    "skip-stale": 1,
-   "skip-vol": 30
+   "skip-vol": 33
   }
  },
  "funnel_days": [
@@ -1649,7 +1650,7 @@
   },
   {
    "day": "2026-12-03",
-   "setups": 40,
+   "setups": 44,
    "orders": 3,
    "filled": 3,
    "unfilled": 0,
@@ -1658,8 +1659,9 @@
    "rejected": {
     "skip-chase": 5,
     "skip-dup": 1,
+    "skip-rs": 1,
     "skip-stale": 1,
-    "skip-vol": 30
+    "skip-vol": 33
    }
   }
  ],

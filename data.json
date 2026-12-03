@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-03T20:20:30+00:00",
- "heartbeat": "2026-12-03T20:20:30+00:00",
+ "updated": "2026-12-03T20:31:25+00:00",
+ "heartbeat": "2026-12-03T20:31:25+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10070.52,
+  "equity": 10071.89,
   "last_equity": 10085.05,
-  "day_change": -14.53,
-  "total_change": 70.52
+  "day_change": -13.16,
+  "total_change": 71.89
  },
  "positions": [
   {
@@ -16,16 +16,16 @@
    "side": "long",
    "qty": 38,
    "entry": 52.9,
-   "current": 52.81,
-   "pl": -3.23
+   "current": 52.8,
+   "pl": -3.8
   },
   {
    "symbol": "TFC",
    "side": "long",
    "qty": 43,
    "entry": 46.37,
-   "current": 46.31,
-   "pl": -2.58
+   "current": 46.35,
+   "pl": -0.65
   }
  ],
  "trades": [

@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-03T15:33:31+00:00",
- "heartbeat": "2026-12-03T15:33:31+00:00",
+ "updated": "2026-12-03T15:43:42+00:00",
+ "heartbeat": "2026-12-03T15:43:42+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10077.81,
+  "equity": 10079.81,
   "last_equity": 10085.05,
-  "day_change": -7.24,
-  "total_change": 77.81
+  "day_change": -5.24,
+  "total_change": 79.81
  },
  "positions": [
   {
@@ -16,16 +16,16 @@
    "side": "short",
    "qty": 13,
    "entry": 147.83,
-   "current": 148.28,
-   "pl": -5.84
+   "current": 147.88,
+   "pl": -0.64
   },
   {
    "symbol": "INTC",
    "side": "long",
    "qty": 20,
    "entry": 62.7,
-   "current": 62.64,
-   "pl": -1.2
+   "current": 62.47,
+   "pl": -4.6
   }
  ],
  "trades": [

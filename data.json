@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-04T09:22:31+00:00",
- "heartbeat": "2026-12-04T09:22:31+00:00",
+ "updated": "2026-12-04T09:33:26+00:00",
+ "heartbeat": "2026-12-04T09:33:26+00:00",
  "market_open": false,
  "account": {
   "start": 10000.0,
-  "equity": 10068.35,
-  "last_equity": 10085.05,
-  "day_change": -16.7,
-  "total_change": 68.35
+  "equity": 10068.11,
+  "last_equity": 10068.11,
+  "day_change": 0.0,
+  "total_change": 68.11
  },
  "positions": [],
  "trades": [
@@ -1450,6 +1450,10 @@
   {
    "date": "2026-12-02",
    "equity": 10085.05
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 10068.11
   }
  ],
  "funnel": {

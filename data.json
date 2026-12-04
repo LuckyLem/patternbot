@@ -1,17 +1,47 @@
 {
  "version": 1,
- "updated": "2026-12-04T14:54:15+00:00",
- "heartbeat": "2026-12-04T14:54:15+00:00",
+ "updated": "2026-12-04T15:04:28+00:00",
+ "heartbeat": "2026-12-04T15:04:28+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10068.11,
+  "equity": 10067.62,
   "last_equity": 10068.11,
-  "day_change": 0.0,
-  "total_change": 68.11
+  "day_change": -0.49,
+  "total_change": 67.62
  },
- "positions": [],
+ "positions": [
+  {
+   "symbol": "MU",
+   "side": "short",
+   "qty": 1,
+   "entry": 713.74,
+   "current": 714.24,
+   "pl": -0.5
+  }
+ ],
  "trades": [
+  {
+   "symbol": "MU",
+   "pattern": "Rectangle",
+   "side": "short",
+   "day": "2026-12-04",
+   "opened": "2026-12-04T15:00:27.654949+00:00",
+   "closed": null,
+   "entry": 713.74,
+   "stop": 745.31,
+   "target": 657.08,
+   "exit": null,
+   "pnl": null,
+   "r": null,
+   "status": "open",
+   "exit_source": null,
+   "reason": "rectangle break<715.90",
+   "max_r": null,
+   "key": "t219",
+   "detail": false,
+   "ai_verdict": null
+  },
   {
    "symbol": "TFC",
    "pattern": "DoubleBottom",
@@ -1250,27 +1280,6 @@
    "key": "t160",
    "detail": true,
    "ai_verdict": null
-  },
-  {
-   "symbol": "SCHW",
-   "pattern": "InverseHeadShoulders",
-   "side": "long",
-   "day": "2026-11-09",
-   "opened": "2026-11-09T15:15:33.649147+00:00",
-   "closed": "2026-11-09T17:16:33.382602107+00:00",
-   "entry": 93.17,
-   "stop": 91.3,
-   "target": 94.67,
-   "exit": 93.05,
-   "pnl": -2.52,
-   "r": -0.064,
-   "status": "closed",
-   "exit_source": "time_stop",
-   "reason": "inverse_H&S neckline_break>92.94",
-   "max_r": 0.17,
-   "key": "t159",
-   "detail": true,
-   "ai_verdict": null
   }
  ],
  "stats": {
@@ -1458,15 +1467,15 @@
  ],
  "funnel": {
   "day": "2026-12-04",
-  "setups": 20,
-  "orders": 0,
-  "filled": 0,
+  "setups": 24,
+  "orders": 1,
+  "filled": 1,
   "unfilled": 0,
-  "traded": 0,
+  "traded": 1,
   "coverage_from": "2026-12-04T14:50:16.032828+00:00",
   "rejected": {
-   "skip-chase": 4,
-   "skip-spread": 3,
+   "skip-chase": 5,
+   "skip-spread": 5,
    "skip-stale": 5,
    "skip-vol": 8
   }
@@ -1625,15 +1634,15 @@
   },
   {
    "day": "2026-12-04",
-   "setups": 20,
-   "orders": 0,
-   "filled": 0,
+   "setups": 24,
+   "orders": 1,
+   "filled": 1,
    "unfilled": 0,
-   "traded": 0,
+   "traded": 1,
    "coverage_from": "2026-12-04T14:50:16.032828+00:00",
    "rejected": {
-    "skip-chase": 4,
-    "skip-spread": 3,
+    "skip-chase": 5,
+    "skip-spread": 5,
     "skip-stale": 5,
     "skip-vol": 8
    }

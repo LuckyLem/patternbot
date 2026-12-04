@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-04T15:25:32+00:00",
- "heartbeat": "2026-12-04T15:25:32+00:00",
+ "updated": "2026-12-04T15:36:30+00:00",
+ "heartbeat": "2026-12-04T15:36:30+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10076.87,
+  "equity": 10070.23,
   "last_equity": 10068.11,
-  "day_change": 8.76,
-  "total_change": 76.87
+  "day_change": 2.12,
+  "total_change": 70.23
  },
  "positions": [
   {
@@ -16,16 +16,16 @@
    "side": "long",
    "qty": 21,
    "entry": 95.72,
-   "current": 95.82,
-   "pl": 2.1
+   "current": 95.87,
+   "pl": 3.15
   },
   {
    "symbol": "MU",
    "side": "short",
    "qty": 1,
    "entry": 713.74,
-   "current": 707.24,
-   "pl": 6.5
+   "current": 714.77,
+   "pl": -1.03
   }
  ],
  "trades": [
@@ -45,7 +45,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break>95.61",
-   "max_r": 0.15,
+   "max_r": 0.23,
    "key": "t220",
    "detail": false,
    "ai_verdict": null
@@ -1475,7 +1475,7 @@
  ],
  "funnel": {
   "day": "2026-12-04",
-  "setups": 34,
+  "setups": 35,
   "orders": 2,
   "filled": 2,
   "unfilled": 0,
@@ -1485,7 +1485,7 @@
    "skip-chase": 6,
    "skip-spread": 6,
    "skip-stale": 6,
-   "skip-vol": 14
+   "skip-vol": 15
   }
  },
  "funnel_days": [
@@ -1642,7 +1642,7 @@
   },
   {
    "day": "2026-12-04",
-   "setups": 34,
+   "setups": 35,
    "orders": 2,
    "filled": 2,
    "unfilled": 0,
@@ -1652,7 +1652,7 @@
     "skip-chase": 6,
     "skip-spread": 6,
     "skip-stale": 6,
-    "skip-vol": 14
+    "skip-vol": 15
    }
   }
  ],

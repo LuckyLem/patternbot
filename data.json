@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-04T14:43:38+00:00",
- "heartbeat": "2026-12-04T14:43:38+00:00",
+ "updated": "2026-12-04T14:54:15+00:00",
+ "heartbeat": "2026-12-04T14:54:15+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
@@ -1457,43 +1457,21 @@
   }
  ],
  "funnel": {
-  "day": "2026-12-03",
-  "setups": 101,
-  "orders": 6,
-  "filled": 6,
+  "day": "2026-12-04",
+  "setups": 20,
+  "orders": 0,
+  "filled": 0,
   "unfilled": 0,
-  "traded": 6,
-  "coverage_from": "2026-12-03T14:50:26.527600+00:00",
+  "traded": 0,
+  "coverage_from": "2026-12-04T14:50:16.032828+00:00",
   "rejected": {
-   "skip-chase": 7,
-   "skip-dup": 3,
-   "skip-market": 2,
-   "skip-rs": 1,
-   "skip-stale": 2,
-   "skip-vol": 80
+   "skip-chase": 4,
+   "skip-spread": 3,
+   "skip-stale": 5,
+   "skip-vol": 8
   }
  },
  "funnel_days": [
-  {
-   "day": "2026-11-19",
-   "setups": 141,
-   "orders": 7,
-   "filled": 7,
-   "unfilled": 0,
-   "traded": 7,
-   "coverage_from": "2026-11-19T14:50:13.764903+00:00",
-   "rejected": {
-    "skip-chase": 1,
-    "skip-dup": 2,
-    "skip-market": 2,
-    "skip-maxopen": 6,
-    "skip-rr": 3,
-    "skip-rs": 2,
-    "skip-spread": 4,
-    "skip-stale": 1,
-    "skip-vol": 113
-   }
-  },
   {
    "day": "2026-11-20",
    "setups": 131,
@@ -1643,6 +1621,21 @@
     "skip-rs": 1,
     "skip-stale": 2,
     "skip-vol": 80
+   }
+  },
+  {
+   "day": "2026-12-04",
+   "setups": 20,
+   "orders": 0,
+   "filled": 0,
+   "unfilled": 0,
+   "traded": 0,
+   "coverage_from": "2026-12-04T14:50:16.032828+00:00",
+   "rejected": {
+    "skip-chase": 4,
+    "skip-spread": 3,
+    "skip-stale": 5,
+    "skip-vol": 8
    }
   }
  ],

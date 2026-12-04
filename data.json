@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-04T15:36:30+00:00",
- "heartbeat": "2026-12-04T15:36:30+00:00",
+ "updated": "2026-12-04T15:47:28+00:00",
+ "heartbeat": "2026-12-04T15:47:28+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10070.23,
+  "equity": 10071.32,
   "last_equity": 10068.11,
-  "day_change": 2.12,
-  "total_change": 70.23
+  "day_change": 3.21,
+  "total_change": 71.32
  },
  "positions": [
   {
@@ -16,19 +16,48 @@
    "side": "long",
    "qty": 21,
    "entry": 95.72,
-   "current": 95.87,
-   "pl": 3.15
+   "current": 95.89,
+   "pl": 3.46
+  },
+  {
+   "symbol": "LLY",
+   "side": "long",
+   "qty": 1,
+   "entry": 1422.41,
+   "current": 1421.88,
+   "pl": -0.54
   },
   {
    "symbol": "MU",
    "side": "short",
    "qty": 1,
    "entry": 713.74,
-   "current": 714.77,
-   "pl": -1.03
+   "current": 713.46,
+   "pl": 0.28
   }
  ],
  "trades": [
+  {
+   "symbol": "LLY",
+   "pattern": "AscendingTriangle",
+   "side": "long",
+   "day": "2026-12-04",
+   "opened": "2026-12-04T15:45:27.286482+00:00",
+   "closed": null,
+   "entry": 1422.41,
+   "stop": 1381.94,
+   "target": 1466.78,
+   "exit": null,
+   "pnl": null,
+   "r": null,
+   "status": "open",
+   "exit_source": null,
+   "reason": "asc_triangle break>1420.63",
+   "max_r": null,
+   "key": "t221",
+   "detail": false,
+   "ai_verdict": null
+  },
   {
    "symbol": "KO",
    "pattern": "Rectangle",
@@ -1267,27 +1296,6 @@
    "key": "t162",
    "detail": true,
    "ai_verdict": null
-  },
-  {
-   "symbol": "MSFT",
-   "pattern": "Rectangle",
-   "side": "long",
-   "day": "2026-11-09",
-   "opened": "2026-11-09T20:15:32.271264+00:00",
-   "closed": "2026-11-09T20:51:50.727487396+00:00",
-   "entry": 548.23,
-   "stop": 538.95,
-   "target": 564.27,
-   "exit": 546.89,
-   "pnl": -4.02,
-   "r": -0.144,
-   "status": "closed",
-   "exit_source": "eod",
-   "reason": "rectangle break>547.39",
-   "max_r": null,
-   "key": "t161",
-   "detail": true,
-   "ai_verdict": null
   }
  ],
  "stats": {
@@ -1475,11 +1483,11 @@
  ],
  "funnel": {
   "day": "2026-12-04",
-  "setups": 35,
-  "orders": 2,
-  "filled": 2,
+  "setups": 36,
+  "orders": 3,
+  "filled": 3,
   "unfilled": 0,
-  "traded": 2,
+  "traded": 3,
   "coverage_from": "2026-12-04T14:50:16.032828+00:00",
   "rejected": {
    "skip-chase": 6,
@@ -1642,11 +1650,11 @@
   },
   {
    "day": "2026-12-04",
-   "setups": 35,
-   "orders": 2,
-   "filled": 2,
+   "setups": 36,
+   "orders": 3,
+   "filled": 3,
    "unfilled": 0,
-   "traded": 2,
+   "traded": 3,
    "coverage_from": "2026-12-04T14:50:16.032828+00:00",
    "rejected": {
     "skip-chase": 6,

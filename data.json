@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-04T16:29:42+00:00",
- "heartbeat": "2026-12-04T16:29:42+00:00",
+ "updated": "2026-12-04T16:40:38+00:00",
+ "heartbeat": "2026-12-04T16:40:38+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10050.05,
+  "equity": 10049.73,
   "last_equity": 10068.11,
-  "day_change": -18.06,
-  "total_change": 50.05
+  "day_change": -18.38,
+  "total_change": 49.73
  },
  "positions": [
   {
@@ -16,24 +16,24 @@
    "side": "long",
    "qty": 21,
    "entry": 95.72,
-   "current": 95.23,
-   "pl": -10.29
+   "current": 95.25,
+   "pl": -9.92
   },
   {
    "symbol": "LLY",
    "side": "long",
    "qty": 1,
    "entry": 1422.41,
-   "current": 1431.72,
-   "pl": 9.31
+   "current": 1429.07,
+   "pl": 6.66
   },
   {
    "symbol": "MU",
    "side": "short",
    "qty": 1,
    "entry": 713.74,
-   "current": 730.79,
-   "pl": -17.05
+   "current": 728.85,
+   "pl": -15.11
   }
  ],
  "trades": [

@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-07T16:54:37+00:00",
- "heartbeat": "2026-12-07T16:54:37+00:00",
+ "updated": "2026-12-07T17:05:30+00:00",
+ "heartbeat": "2026-12-07T17:05:30+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10009.05,
+  "equity": 10007.71,
   "last_equity": 10025.54,
-  "day_change": -16.49,
-  "total_change": 9.05
+  "day_change": -17.83,
+  "total_change": 7.71
  },
  "positions": [
   {
@@ -16,16 +16,8 @@
    "side": "short",
    "qty": 5,
    "entry": 353.2,
-   "current": 354.09,
-   "pl": -4.45
-  },
-  {
-   "symbol": "VRTX",
-   "side": "long",
-   "qty": 3,
-   "entry": 545.66,
-   "current": 542.58,
-   "pl": -9.25
+   "current": 354.3,
+   "pl": -5.5
   }
  ],
  "trades": [
@@ -56,19 +48,19 @@
    "side": "long",
    "day": "2026-12-07",
    "opened": "2026-12-07T15:00:26.978384+00:00",
-   "closed": null,
+   "closed": "2026-12-07T17:01:27.299693502+00:00",
    "entry": 545.66,
    "stop": 535.72,
    "target": 563.56,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 542.38,
+   "pnl": -9.83,
+   "r": -0.33,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "rectangle break>545.00",
    "max_r": null,
    "key": "t226",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1291,13 +1283,13 @@
   }
  ],
  "stats": {
-  "n": 223,
-  "pnl": 50.17,
-  "winrate": 0.48,
-  "expectancy": -0.002,
-  "pf": 1.06,
+  "n": 224,
+  "pnl": 40.34,
+  "winrate": 0.478,
+  "expectancy": -0.004,
+  "pf": 1.04,
   "avg_win": 8.87,
-  "avg_loss": -7.82
+  "avg_loss": -7.83
  },
  "equity_curve": [
   {
@@ -1471,7 +1463,7 @@
  ],
  "funnel": {
   "day": "2026-12-07",
-  "setups": 60,
+  "setups": 61,
   "orders": 3,
   "filled": 3,
   "unfilled": 0,
@@ -1483,7 +1475,7 @@
    "skip-rs": 6,
    "skip-spread": 7,
    "skip-stale": 1,
-   "skip-vol": 36
+   "skip-vol": 37
   }
  },
  "funnel_days": [
@@ -1642,7 +1634,7 @@
   },
   {
    "day": "2026-12-07",
-   "setups": 60,
+   "setups": 61,
    "orders": 3,
    "filled": 3,
    "unfilled": 0,
@@ -1654,7 +1646,7 @@
     "skip-rs": 6,
     "skip-spread": 7,
     "skip-stale": 1,
-    "skip-vol": 36
+    "skip-vol": 37
    }
   }
  ],

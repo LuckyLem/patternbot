@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-07T15:50:33+00:00",
- "heartbeat": "2026-12-07T15:50:33+00:00",
+ "updated": "2026-12-07T16:01:27+00:00",
+ "heartbeat": "2026-12-07T16:01:27+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10008.97,
+  "equity": 10005.27,
   "last_equity": 10025.54,
-  "day_change": -16.57,
-  "total_change": 8.97
+  "day_change": -20.27,
+  "total_change": 5.27
  },
  "positions": [
   {
@@ -16,24 +16,24 @@
    "side": "short",
    "qty": 5,
    "entry": 353.2,
-   "current": 352.94,
-   "pl": 1.3
+   "current": 353.67,
+   "pl": -2.35
   },
   {
    "symbol": "REGN",
    "side": "long",
    "qty": 1,
    "entry": 1030.99,
-   "current": 1028.85,
-   "pl": -2.14
+   "current": 1029.49,
+   "pl": -1.5
   },
   {
    "symbol": "VRTX",
    "side": "long",
    "qty": 3,
    "entry": 545.66,
-   "current": 540.41,
-   "pl": -15.73
+   "current": 540.18,
+   "pl": -16.42
   }
  ],
  "trades": [
@@ -1479,7 +1479,7 @@
  ],
  "funnel": {
   "day": "2026-12-07",
-  "setups": 46,
+  "setups": 47,
   "orders": 3,
   "filled": 3,
   "unfilled": 0,
@@ -1491,7 +1491,7 @@
    "skip-rs": 6,
    "skip-spread": 4,
    "skip-stale": 1,
-   "skip-vol": 26
+   "skip-vol": 27
   }
  },
  "funnel_days": [
@@ -1650,7 +1650,7 @@
   },
   {
    "day": "2026-12-07",
-   "setups": 46,
+   "setups": 47,
    "orders": 3,
    "filled": 3,
    "unfilled": 0,
@@ -1662,7 +1662,7 @@
     "skip-rs": 6,
     "skip-spread": 4,
     "skip-stale": 1,
-    "skip-vol": 26
+    "skip-vol": 27
    }
   }
  ],

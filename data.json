@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-07T15:19:29+00:00",
- "heartbeat": "2026-12-07T15:19:29+00:00",
+ "updated": "2026-12-07T15:29:35+00:00",
+ "heartbeat": "2026-12-07T15:29:35+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10009.03,
+  "equity": 10012.16,
   "last_equity": 10025.54,
-  "day_change": -16.51,
-  "total_change": 9.03
+  "day_change": -13.38,
+  "total_change": 12.16
  },
  "positions": [
   {
@@ -16,16 +16,16 @@
    "side": "long",
    "qty": 1,
    "entry": 1030.99,
-   "current": 1026.08,
-   "pl": -4.92
+   "current": 1027.62,
+   "pl": -3.37
   },
   {
    "symbol": "VRTX",
    "side": "long",
    "qty": 3,
    "entry": 545.66,
-   "current": 541.79,
-   "pl": -11.6
+   "current": 542.32,
+   "pl": -10.01
   }
  ],
  "trades": [

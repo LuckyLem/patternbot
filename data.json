@@ -1,8 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-07T20:59:31+00:00",
- "heartbeat": "2026-12-07T20:59:31+00:00",
- "market_open": true,
+ "updated": "2026-12-07T21:05:42+00:00",
+ "heartbeat": "2026-12-07T21:05:42+00:00",
+ "market_open": false,
  "account": {
   "start": 10000.0,
   "equity": 10010.62,
@@ -1651,6 +1651,14 @@
   "universe": 150
  },
  "review": {
+  "title": "Tagesreview 2026-12-07",
+  "kind": "daily",
+  "day": "2026-12-07",
+  "markdown": "# Tagesreview 2026-12-07\n\n_Erstellt 2026-12-07 21:05 UTC | Datenbasis: Handelstag 2026-12-07 | 4 Trade(s) erfasst_\n\n## 1. Zahlen\n\n| Kennzahl | Wert | Gesund? |\n|---|---|---|\n| Abgeschlossene Trades | 4 | zu wenig fuer ein Urteil |\n| Trefferquote | 25% | - |\n| Ergebnis | -14.92 $ | NEGATIV |\n| Durchschn. Gewinn / Verlust | +0.11 / -5.01 $ | PROBLEM Verlierer groesser |\n| Profitfaktor | 0.01 | NEGATIV <1,0 |\n| **Erwartungswert je Trade** | **-0.13R** | NEGATIV |\n| Ergebnis nach Kosten (0,03R Long / 0,05R Short) | -19.26 $ (-0.69R, Kosten 4.34 $) | NEGATIV |\n| **Erwartungswert nach Kosten** | **-0.17R** | NEGATIV |\n\n> **4 Trades sind statistisch noch kein Urteil.** Aussagekraeftig wird es ab ca. 60. Alles hier ist Beobachtung, noch kein Beweis.\n\n## 2. Aufschluesselung\n\n**Nach Pattern**\n\n| | Trades | Gewinner | Ergebnis | Durchschn. R |\n|---|---|---|---|---|\n| Rectangle | 2 | 1 | -9.72 $ | -0.16 |\n| HeadShouldersTop | 1 | 0 | -2.70 $ | -0.08 |\n| AscendingTriangle | 1 | 0 | -2.50 $ | -0.13 |\n\n**Nach Ausstiegsgrund**\n\n| | Trades | Gewinner | Ergebnis | Durchschn. R |\n|---|---|---|---|---|\n| Zeit-Stop (Pattern-Zeitfenster abgelaufen) | 3 | 0 | -15.03 $ | -0.18 |\n| Tagesende-Glattstellung | 1 | 1 | +0.11 $ | +0.01 |\n\n**Nach Richtung**\n\n| | Trades | Gewinner | Ergebnis | Durchschn. R |\n|---|---|---|---|---|\n| Long | 2 | 0 | -12.33 $ | -0.23 |\n| Short | 2 | 1 | -2.59 $ | -0.04 |\n\n## 3. Jeder einzelne Trade\n\n#### REGN - AscendingTriangle (LONG)\n\n- **Warum eingestiegen:** asc_triangle break>1020.51\n- **Plan:** Einstieg 1030.99 | Stop 1011.66 | Ziel 1053.45 | 1 Stueck\n- **Warum ausgestiegen:** Zeit-Stop (Pattern-Zeitfenster abgelaufen)\n- **Ergebnis:** Ausstieg 1028.49 | **-2.50 $** | -0.13R\n- **Haltedauer:** 120 Minuten\n- Hoechststand im Trade: +0.17R\n\n#### VRTX - Rectangle (LONG)\n\n- **Warum eingestiegen:** rectangle break>545.00\n- **Plan:** Einstieg 545.66 | Stop 535.72 | Ziel 563.56 | 3 Stueck\n- **Warum ausgestiegen:** Zeit-Stop (Pattern-Zeitfenster abgelaufen)\n- **Ergebnis:** Ausstieg 542.38 | **-9.83 $** | -0.33R\n- **Haltedauer:** 121 Minuten\n\n#### HD - HeadShouldersTop (SHORT)\n\n- **Warum eingestiegen:** H&S neckline_break<353.92\n- **Plan:** Einstieg 353.20 | Stop 360.36 | Ziel 344.57 | 5 Stueck\n- **Warum ausgestiegen:** Zeit-Stop (Pattern-Zeitfenster abgelaufen)\n- **Ergebnis:** Ausstieg 353.74 | **-2.70 $** | -0.08R\n- **Haltedauer:** 121 Minuten\n- Hoechststand im Trade: +0.09R\n\n#### PNC - Rectangle (SHORT)\n\n- **Warum eingestiegen:** rectangle break<211.13\n- **Plan:** Einstieg 210.88 | Stop 213.27 | Ziel 206.84 | 9 Stueck\n- **Warum ausgestiegen:** Tagesende-Glattstellung\n- **Ergebnis:** Ausstieg 210.87 | **+0.11 $** | +0.01R\n- **Haltedauer:** 81 Minuten\n- Hoechststand im Trade: +0.09R\n\n## 4. Filter\n\n**Was der Bot bewusst NICHT gehandelt hat** (die Filter sind die halbe Strategie)\n\n| Filter | Abgelehnt | Warum |\n|---|---|---|\n| `skip-vol` | 144 | zu wenig Volumen beim Ausbruch (Ausbrueche ohne Volumen scheitern meist) |\n| `skip-rs` | 11 | relative Staerke/Schwaeche passte nicht zum Markt |\n| `skip-spread` | 8 | - |\n| `skip-chase` | 4 | Preis war schon aus der Einstiegszone gelaufen (kein Hinterherjagen) |\n| `skip-dup` | 4 | - |\n| `skip-stale` | 2 | Signal war zu alt (Pattern nicht mehr gueltig) |\n| `skip-market` | 1 | - |\n\n## 5. Bewertung\n\n### Was funktioniert hat\n\n- _Nichts mit genug Datenpunkten (mind. 3 Trades) war klar positiv._\n\n### Was nicht funktioniert hat\n\n- _Keine wiederkehrenden Probleme erkennbar._\n",
+  "headline": "4 Trade(s), -14.92 $. Statistisch noch kein Urteil - aussagekraeftig ab ca. 60.",
+  "ai": false
+ },
+ "review_week": {
   "title": "Wochenreview 2026-12-04",
   "kind": "weekly",
   "day": "2026-12-04",

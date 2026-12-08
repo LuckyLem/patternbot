@@ -1,6 +1,12 @@
 {
- "stand": "2026-12-08T19:20:12+01:00",
+ "stand": "2026-12-08T20:20:12+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-08T19:40:10+01:00",
+   "mitarbeiter": "AUDIT",
+   "art": "warnung",
+   "text": "Deine Nachrichten an den Labor-Bot lesen: fehler (1. Versuch)"
+  },
   {
    "zeit": "2026-12-08T19:00:03+01:00",
    "mitarbeiter": "AUDIT",

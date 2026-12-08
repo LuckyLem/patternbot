@@ -1,0 +1,83 @@
+{
+ "stand": "2026-12-08T19:20:12+01:00",
+ "aktivitaeten": [
+  {
+   "zeit": "2026-12-08T19:00:03+01:00",
+   "mitarbeiter": "AUDIT",
+   "art": "warnung",
+   "text": "Deine Nachrichten an den Labor-Bot lesen: fehler (1. Versuch)"
+  },
+  {
+   "zeit": "2026-12-08T18:50:40+01:00",
+   "mitarbeiter": "GUARD",
+   "art": "info",
+   "text": "Pflichttests des neuen Codes: alle 4 Testgruppen grün"
+  },
+  {
+   "zeit": "2026-12-08T18:50:07+01:00",
+   "mitarbeiter": "GUARD",
+   "art": "info",
+   "text": "Rechte, Sperren und Speicher prüfen: alles in Ordnung (Code 971f6e47ecb7, neuer Code 971f6e47ecb7)"
+  },
+  {
+   "zeit": "2026-12-08T18:40:13+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "warnung",
+   "text": "Stand für die Seite hochladen: fehler (2. Versuch)"
+  },
+  {
+   "zeit": "2026-12-08T18:30:43+01:00",
+   "mitarbeiter": "GUARD",
+   "art": "info",
+   "text": "Pflichttests des neuen Codes: alle 4 Testgruppen grün"
+  },
+  {
+   "zeit": "2026-12-08T18:30:10+01:00",
+   "mitarbeiter": "GUARD",
+   "art": "info",
+   "text": "Rechte, Sperren und Speicher prüfen: alles in Ordnung (Code 14f3e73a53b5, neuer Code 14f3e73a53b5)"
+  },
+  {
+   "zeit": "2026-12-08T18:27:57+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "warnung",
+   "text": "Stand für die Seite hochladen: fehler (1. Versuch)"
+  },
+  {
+   "zeit": "2026-12-08T18:27:55+01:00",
+   "mitarbeiter": "AUDIT",
+   "art": "info",
+   "text": "Urteile des Inhabers übernehmen: 4 Runden, 140 Urteile des Inhabers übernommen (110 ja); gesamt 140; Runde doppelboden-1 läuft"
+  },
+  {
+   "zeit": "2026-12-08T18:27:49+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "info",
+   "text": "Ideen-Register übernehmen: 12 Ideen (5 verworfen, 1 läuft, 6 geplant), N = 132"
+  },
+  {
+   "zeit": "2026-12-08T18:27:46+01:00",
+   "mitarbeiter": "GUARD",
+   "art": "info",
+   "text": "Datenbank sichern: gesichert (0,2 MB, 0 alte entfernt)"
+  },
+  {
+   "zeit": "2026-12-08T18:27:46+01:00",
+   "mitarbeiter": "GUARD",
+   "art": "info",
+   "text": "Pflichttests des neuen Codes: alle 4 Testgruppen grün"
+  },
+  {
+   "zeit": "2026-12-08T18:27:13+01:00",
+   "mitarbeiter": "GUARD",
+   "art": "info",
+   "text": "Rechte, Sperren und Speicher prüfen: alles in Ordnung (Code f5282bb09931)"
+  },
+  {
+   "zeit": "2026-12-08T18:27:13+01:00",
+   "mitarbeiter": "FINN",
+   "art": "info",
+   "text": "Kosten und Verbindungen prüfen: 0 € zusätzliche Kosten; Sperre wirkt; Verbindungen in 30 Tagen: 1 Telegram; gesperrt: 0; offene Freigaben: 0"
+  }
+ ]
+}

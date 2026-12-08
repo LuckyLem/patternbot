@@ -1,0 +1,282 @@
+{
+ "stand": "2026-12-08T19:20:12+01:00",
+ "letzter_takt": "2026-12-08T19:20:09+01:00",
+ "phase": "Phase 2 und 3 · Kern und erste Kette: frische Kurse ab Oktober 2026 → RADAR → PIXEL → Runde im Lernhub → dein Urteil über Telegram → AUDIT. IRIS, SCOUT, LEX und EVOLVE folgen in Phase 4 bis 6.",
+ "pause": false,
+ "mitarbeiter": [
+  {
+   "name": "NOVA",
+   "rolle": "Teamleiter",
+   "phase": 2,
+   "aufgabe": "Plant und verteilt die Arbeit nach festen Regeln, wiederholt Fehlgeschlagenes, schreibt die Berichte.",
+   "aufgaben": [
+    "Ideen-Register übernehmen",
+    "Tagesbericht",
+    "Wochenbericht",
+    "Monatsbericht",
+    "Stand für die Seite hochladen",
+    "Nachrichten über Telegram schicken"
+   ],
+   "erledigt": 1,
+   "fehler_7t": 2,
+   "warnungen_7t": 2,
+   "zuletzt": {
+    "aufgabe": "Ideen-Register übernehmen",
+    "zeit": "2026-12-08T18:27:49+01:00",
+    "meldung": "12 Ideen (5 verworfen, 1 läuft, 6 geplant), N = 132"
+   },
+   "letzter_erfolg": "2026-12-08T18:27:49+01:00",
+   "status": "bereit",
+   "taetigkeit": "wartet auf den nächsten Takt"
+  },
+  {
+   "name": "SCOUT",
+   "rolle": "Recherche",
+   "phase": 5,
+   "aufgabe": "Sucht in kostenlosen Literatur-Schnittstellen neue Quellen zu Chartmustern.",
+   "aufgaben": [],
+   "status": "geplant",
+   "taetigkeit": "geplant ab Phase 5",
+   "erledigt": 0,
+   "fehler_7t": 0,
+   "zuletzt": null,
+   "letzter_erfolg": null
+  },
+  {
+   "name": "LEX",
+   "rolle": "Regelwerk",
+   "phase": 5,
+   "aufgabe": "Hält die Erkennungsregeln je Muster mit Fassung und Hash fest, dokumentiert Unklares.",
+   "aufgaben": [],
+   "status": "geplant",
+   "taetigkeit": "geplant ab Phase 5",
+   "erledigt": 0,
+   "fehler_7t": 0,
+   "zuletzt": null,
+   "letzter_erfolg": null
+  },
+  {
+   "name": "DATA",
+   "rolle": "Marktdaten",
+   "phase": 2,
+   "aufgabe": "Prüft die Kerzen auf Lücken, hält Börsenkalender und Datenquellen fest.",
+   "aufgaben": [
+    "Kerzen auf Lücken prüfen",
+    "Frische Kurse ab Oktober 2026 laden"
+   ],
+   "erledigt": 0,
+   "fehler_7t": 0,
+   "warnungen_7t": 0,
+   "zuletzt": null,
+   "letzter_erfolg": null,
+   "status": "bereit",
+   "taetigkeit": "wartet auf den ersten Einsatz"
+  },
+  {
+   "name": "RADAR",
+   "rolle": "Erkennung",
+   "phase": 3,
+   "aufgabe": "Sucht mit den Regeln von LEX nach Mustern und speichert jeden Kandidaten.",
+   "aufgaben": [
+    "Muster auf frischen Kursen suchen"
+   ],
+   "erledigt": 0,
+   "fehler_7t": 0,
+   "warnungen_7t": 0,
+   "zuletzt": null,
+   "letzter_erfolg": null,
+   "status": "bereit",
+   "taetigkeit": "wartet auf den ersten Einsatz"
+  },
+  {
+   "name": "PIXEL",
+   "rolle": "Charts",
+   "phase": 3,
+   "aufgabe": "Baut das Bild im Moment der Entscheidung, ohne den späteren Verlauf.",
+   "aufgaben": [
+    "Bilder im Moment der Entscheidung bauen"
+   ],
+   "erledigt": 0,
+   "fehler_7t": 0,
+   "warnungen_7t": 0,
+   "zuletzt": null,
+   "letzter_erfolg": null,
+   "status": "bereit",
+   "taetigkeit": "wartet auf den ersten Einsatz"
+  },
+  {
+   "name": "IRIS",
+   "rolle": "Chartbewertung",
+   "phase": 4,
+   "aufgabe": "Gibt ein vorläufiges Urteil (ja, nein, unsicher) mit Note und Begründung aus Messwerten.",
+   "aufgaben": [],
+   "status": "geplant",
+   "taetigkeit": "geplant ab Phase 4",
+   "erledigt": 0,
+   "fehler_7t": 0,
+   "zuletzt": null,
+   "letzter_erfolg": null
+  },
+  {
+   "name": "AUDIT",
+   "rolle": "Qualitätskontrolle",
+   "phase": 3,
+   "aufgabe": "Hält Bot, IRIS und dein Urteil getrennt, vergleicht sie und sammelt Fälle für dich.",
+   "aufgaben": [
+    "Deine Nachrichten an den Labor-Bot lesen",
+    "Sichtprüfungs-Runde für dich bauen",
+    "Urteile des Inhabers übernehmen"
+   ],
+   "erledigt": 7,
+   "fehler_7t": 1,
+   "warnungen_7t": 1,
+   "zuletzt": {
+    "aufgabe": "Deine Nachrichten an den Labor-Bot lesen",
+    "zeit": "2026-12-08T19:20:09+01:00",
+    "meldung": "keine neuen Nachrichten"
+   },
+   "letzter_erfolg": "2026-12-08T19:20:09+01:00",
+   "status": "bereit",
+   "taetigkeit": "wartet auf den nächsten Takt"
+  },
+  {
+   "name": "QUANT",
+   "rolle": "Backtests",
+   "phase": 2,
+   "aufgabe": "Rechnet Strategien reproduzierbar nach Kosten und gegen den Zufall.",
+   "aufgaben": [
+    "Gleichheitstest: rechnet der Pi wie der PC?"
+   ],
+   "erledigt": 0,
+   "fehler_7t": 0,
+   "warnungen_7t": 0,
+   "zuletzt": null,
+   "letzter_erfolg": null,
+   "status": "bereit",
+   "taetigkeit": "wartet auf den ersten Einsatz"
+  },
+  {
+   "name": "EVOLVE",
+   "rolle": "Verbesserung",
+   "phase": 6,
+   "aufgabe": "Sucht Ursachen von Fehlern und schlägt neue Ideen vor, geprüft auf unabhängigen Daten.",
+   "aufgaben": [],
+   "status": "geplant",
+   "taetigkeit": "geplant ab Phase 6",
+   "erledigt": 0,
+   "fehler_7t": 0,
+   "zuletzt": null,
+   "letzter_erfolg": null
+  },
+  {
+   "name": "FINN",
+   "rolle": "Kosten und Risiko",
+   "phase": 2,
+   "aufgabe": "Lässt nur freigegebene, kostenlose Verbindungen zu und sperrt bezahlte KI-Schnittstellen.",
+   "aufgaben": [
+    "Kosten und Verbindungen prüfen"
+   ],
+   "erledigt": 1,
+   "fehler_7t": 0,
+   "warnungen_7t": 0,
+   "zuletzt": {
+    "aufgabe": "Kosten und Verbindungen prüfen",
+    "zeit": "2026-12-08T18:27:13+01:00",
+    "meldung": "0 € zusätzliche Kosten; Sperre wirkt; Verbindungen in 30 Tagen: 1 Telegram; gesperrt: 0; offene Freigaben: 0"
+   },
+   "letzter_erfolg": "2026-12-08T18:27:13+01:00",
+   "status": "bereit",
+   "taetigkeit": "wartet auf den nächsten Takt"
+  },
+  {
+   "name": "GUARD",
+   "rolle": "Sicherheit",
+   "phase": 2,
+   "aufgabe": "Sichert die Daten, prüft Rechte und öffentliche Dateien, testet jeden neuen Code.",
+   "aufgaben": [
+    "Rechte, Sperren und Speicher prüfen",
+    "Pflichttests des neuen Codes",
+    "Datenbank sichern"
+   ],
+   "erledigt": 7,
+   "fehler_7t": 0,
+   "warnungen_7t": 0,
+   "zuletzt": {
+    "aufgabe": "Pflichttests des neuen Codes",
+    "zeit": "2026-12-08T18:50:40+01:00",
+    "meldung": "alle 4 Testgruppen grün"
+   },
+   "letzter_erfolg": "2026-12-08T18:50:40+01:00",
+   "status": "bereit",
+   "taetigkeit": "wartet auf den nächsten Takt"
+  },
+  {
+   "name": "PULSE",
+   "rolle": "Systemüberwachung",
+   "phase": 2,
+   "aufgabe": "Misst Temperatur, Speicher, Platte und ob der Bot läuft; schlägt Alarm.",
+   "aufgaben": [
+    "Systemwerte messen"
+   ],
+   "erledigt": 7,
+   "fehler_7t": 0,
+   "warnungen_7t": 0,
+   "zuletzt": {
+    "aufgabe": "Systemwerte messen",
+    "zeit": "2026-12-08T19:20:09+01:00",
+    "meldung": "48 °C, RAM frei 1,5 GB, Platte frei 22 GB, Bot läuft"
+   },
+   "letzter_erfolg": "2026-12-08T19:20:09+01:00",
+   "status": "bereit",
+   "taetigkeit": "wartet auf den nächsten Takt"
+  }
+ ],
+ "uebersicht": {
+  "muster_mit_erkennung": 2,
+  "erkennungen": [
+   "doppelboden",
+   "rechteck"
+  ],
+  "muster_im_katalog": 0,
+  "kandidaten": 140,
+  "iris_bewertet": 0,
+  "urteile_mensch": 140,
+  "backtests": 0,
+  "ideen": 12,
+  "ideen_n": 132
+ },
+ "system": {
+  "temperatur_c": 47.7,
+  "ram_frei_mb": 1512,
+  "ram_gesamt_mb": 3796,
+  "labor_ram_mb": 1291,
+  "platte_frei_gb": 22.28,
+  "labor_belegt_gb": 0.7,
+  "labor_gesamt_gb": 11.71,
+  "bot_aktiv": true,
+  "sicherung_alter_std": 0.9,
+  "laufzeit_t": 51.0
+ },
+ "kosten": {
+  "euro_monat": 0,
+  "verbindungen_30t": {
+   "GitHub": 2,
+   "Telegram": 7
+  },
+  "gesperrt_30t": 0,
+  "freigaben_offen": 0,
+  "hinweis": "Bezahlte KI-Schnittstellen sind technisch gesperrt."
+ },
+ "code": "971f6e47ecb7",
+ "selbsttest": {
+  "code": "971f6e47ecb7",
+  "zeit": "2026-12-08T18:50:40+01:00",
+  "ergebnisse": {
+   "lern_labor.tests.test_werkbank_v3": "grün",
+   "lern_labor.tests.test_werkbank_v3_analyse": "grün",
+   "lern_labor.tests.test_doppelboden": "grün",
+   "forschungsteam.tests.test_team": "grün"
+  }
+ },
+ "hinweis": "Nur echte Läufe aus der Datenbank des Teams. Mitarbeiter ohne Aufgabe stehen auf „geplant“."
+}

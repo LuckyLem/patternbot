@@ -1,8 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-08T20:52:30+00:00",
- "heartbeat": "2026-12-08T20:52:30+00:00",
- "market_open": true,
+ "updated": "2026-12-08T21:03:27+00:00",
+ "heartbeat": "2026-12-08T21:03:27+00:00",
+ "market_open": false,
  "account": {
   "start": 10000.0,
   "equity": 10008.09,

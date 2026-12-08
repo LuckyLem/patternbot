@@ -1,6 +1,30 @@
 {
- "stand": "2026-12-08T22:23:21+01:00",
+ "stand": "2026-12-08T23:29:49+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-08T23:29:48+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "info",
+   "text": "Tagesbericht: Tagesbericht Di 08.12.2026 geschrieben"
+  },
+  {
+   "zeit": "2026-12-08T23:29:48+01:00",
+   "mitarbeiter": "DATA",
+   "art": "warnung",
+   "text": "Frische Kurse ab Oktober 2026 laden: fehler (2. Versuch)"
+  },
+  {
+   "zeit": "2026-12-08T23:29:44+01:00",
+   "mitarbeiter": "DATA",
+   "art": "warnung",
+   "text": "Kerzen auf Lücken prüfen: fehler (2. Versuch)"
+  },
+  {
+   "zeit": "2026-12-08T23:29:32+01:00",
+   "mitarbeiter": "QUANT",
+   "art": "warnung",
+   "text": "Gleichheitstest: rechnet der Pi wie der PC?: fehler (1. Versuch)"
+  },
   {
    "zeit": "2026-12-08T22:23:20+01:00",
    "mitarbeiter": "DATA",

@@ -1,6 +1,24 @@
 {
- "stand": "2026-12-08T20:20:12+01:00",
+ "stand": "2026-12-08T21:20:12+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-08T20:42:00+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "info",
+   "text": "Team stellt sich in Telegram vor: vorgestellt, Beispielbild rechteck-1/b01"
+  },
+  {
+   "zeit": "2026-12-08T20:41:57+01:00",
+   "mitarbeiter": "GUARD",
+   "art": "info",
+   "text": "Pflichttests des neuen Codes: alle 4 Testgruppen grün"
+  },
+  {
+   "zeit": "2026-12-08T20:41:23+01:00",
+   "mitarbeiter": "GUARD",
+   "art": "info",
+   "text": "Rechte, Sperren und Speicher prüfen: alles in Ordnung (Code dba059850e63, neuer Code dba059850e63)"
+  },
   {
    "zeit": "2026-12-08T19:40:10+01:00",
    "mitarbeiter": "AUDIT",

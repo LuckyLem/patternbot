@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-08T20:20:12+01:00",
- "letzter_takt": "2026-12-08T20:20:09+01:00",
+ "stand": "2026-12-08T21:20:12+01:00",
+ "letzter_takt": "2026-12-08T21:20:09+01:00",
  "phase": "Phase 2 und 3 · Kern und erste Kette: frische Kurse ab Oktober 2026 → RADAR → PIXEL → Runde im Lernhub → dein Urteil über Telegram → AUDIT. IRIS, SCOUT, LEX und EVOLVE folgen in Phase 4 bis 6.",
  "pause": false,
  "mitarbeiter": [
@@ -15,17 +15,18 @@
     "Wochenbericht",
     "Monatsbericht",
     "Stand für die Seite hochladen",
+    "Team stellt sich in Telegram vor",
     "Nachrichten über Telegram schicken"
    ],
-   "erledigt": 2,
+   "erledigt": 5,
    "fehler_7t": 2,
    "warnungen_7t": 2,
    "zuletzt": {
-    "aufgabe": "Stand für die Seite hochladen",
-    "zeit": "2026-12-08T19:20:18+01:00",
-    "meldung": "hochgeladen (Commit 160a84e8)"
+    "aufgabe": "Nachrichten über Telegram schicken",
+    "zeit": "2026-12-08T20:42:04+01:00",
+    "meldung": "2 Nachricht(en) geschickt"
    },
-   "letzter_erfolg": "2026-12-08T19:20:18+01:00",
+   "letzter_erfolg": "2026-12-08T20:42:04+01:00",
    "status": "bereit",
    "taetigkeit": "wartet auf den nächsten Takt"
   },
@@ -127,15 +128,15 @@
     "Sichtprüfungs-Runde für dich bauen",
     "Urteile des Inhabers übernehmen"
    ],
-   "erledigt": 11,
+   "erledigt": 17,
    "fehler_7t": 2,
    "warnungen_7t": 2,
    "zuletzt": {
     "aufgabe": "Deine Nachrichten an den Labor-Bot lesen",
-    "zeit": "2026-12-08T20:20:09+01:00",
+    "zeit": "2026-12-08T21:20:09+01:00",
     "meldung": "keine neuen Nachrichten"
    },
-   "letzter_erfolg": "2026-12-08T20:20:09+01:00",
+   "letzter_erfolg": "2026-12-08T21:20:09+01:00",
    "status": "bereit",
    "taetigkeit": "wartet auf den nächsten Takt"
   },
@@ -198,15 +199,15 @@
     "Pflichttests des neuen Codes",
     "Datenbank sichern"
    ],
-   "erledigt": 7,
+   "erledigt": 9,
    "fehler_7t": 0,
    "warnungen_7t": 0,
    "zuletzt": {
     "aufgabe": "Pflichttests des neuen Codes",
-    "zeit": "2026-12-08T18:50:40+01:00",
+    "zeit": "2026-12-08T20:41:57+01:00",
     "meldung": "alle 4 Testgruppen grün"
    },
-   "letzter_erfolg": "2026-12-08T18:50:40+01:00",
+   "letzter_erfolg": "2026-12-08T20:41:57+01:00",
    "status": "bereit",
    "taetigkeit": "wartet auf den nächsten Takt"
   },
@@ -218,15 +219,15 @@
    "aufgaben": [
     "Systemwerte messen"
    ],
-   "erledigt": 13,
+   "erledigt": 19,
    "fehler_7t": 0,
    "warnungen_7t": 0,
    "zuletzt": {
     "aufgabe": "Systemwerte messen",
-    "zeit": "2026-12-08T20:20:09+01:00",
-    "meldung": "47 °C, RAM frei 1,8 GB, Platte frei 23 GB, Bot läuft"
+    "zeit": "2026-12-08T21:20:09+01:00",
+    "meldung": "44 °C, RAM frei 1,5 GB, Platte frei 22 GB, Bot läuft"
    },
-   "letzter_erfolg": "2026-12-08T20:20:09+01:00",
+   "letzter_erfolg": "2026-12-08T21:20:09+01:00",
    "status": "bereit",
    "taetigkeit": "wartet auf den nächsten Takt"
   }
@@ -246,31 +247,31 @@
   "ideen_n": 132
  },
  "system": {
-  "temperatur_c": 46.7,
-  "ram_frei_mb": 1858,
+  "temperatur_c": 43.8,
+  "ram_frei_mb": 1583,
   "ram_gesamt_mb": 3796,
-  "labor_ram_mb": 1292,
-  "platte_frei_gb": 22.61,
-  "labor_belegt_gb": 0.7,
+  "labor_ram_mb": 1422,
+  "platte_frei_gb": 21.85,
+  "labor_belegt_gb": 0.73,
   "labor_gesamt_gb": 11.71,
   "bot_aktiv": true,
-  "sicherung_alter_std": 1.9,
+  "sicherung_alter_std": 2.9,
   "laufzeit_t": 51.1
  },
  "kosten": {
   "euro_monat": 0,
   "verbindungen_30t": {
-   "GitHub": 3,
-   "Telegram": 12
+   "GitHub": 4,
+   "Telegram": 20
   },
   "gesperrt_30t": 0,
   "freigaben_offen": 0,
   "hinweis": "Bezahlte KI-Schnittstellen sind technisch gesperrt."
  },
- "code": "971f6e47ecb7",
+ "code": "dba059850e63",
  "selbsttest": {
-  "code": "971f6e47ecb7",
-  "zeit": "2026-12-08T18:50:40+01:00",
+  "code": "dba059850e63",
+  "zeit": "2026-12-08T20:41:57+01:00",
   "ergebnisse": {
    "lern_labor.tests.test_werkbank_v3": "grün",
    "lern_labor.tests.test_werkbank_v3_analyse": "grün",

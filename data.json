@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-08T15:43:32+00:00",
- "heartbeat": "2026-12-08T15:43:32+00:00",
+ "updated": "2026-12-08T15:54:28+00:00",
+ "heartbeat": "2026-12-08T15:54:28+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10005.06,
+  "equity": 10003.66,
   "last_equity": 10010.47,
-  "day_change": -5.41,
-  "total_change": 5.06
+  "day_change": -6.81,
+  "total_change": 3.66
  },
  "positions": [
   {
@@ -16,8 +16,8 @@
    "side": "long",
    "qty": 5,
    "entry": 352.27,
-   "current": 351.18,
-   "pl": -5.44
+   "current": 350.9,
+   "pl": -6.82
   }
  ],
  "trades": [
@@ -1463,17 +1463,17 @@
  ],
  "funnel": {
   "day": "2026-12-08",
-  "setups": 35,
+  "setups": 43,
   "orders": 1,
   "filled": 1,
   "unfilled": 0,
   "traded": 1,
   "coverage_from": "2026-12-08T14:50:12.936947+00:00",
   "rejected": {
-   "skip-chase": 6,
+   "skip-chase": 7,
    "skip-spread": 2,
    "skip-stale": 1,
-   "skip-vol": 25
+   "skip-vol": 32
   }
  },
  "funnel_days": [
@@ -1634,17 +1634,17 @@
   },
   {
    "day": "2026-12-08",
-   "setups": 35,
+   "setups": 43,
    "orders": 1,
    "filled": 1,
    "unfilled": 0,
    "traded": 1,
    "coverage_from": "2026-12-08T14:50:12.936947+00:00",
    "rejected": {
-    "skip-chase": 6,
+    "skip-chase": 7,
     "skip-spread": 2,
     "skip-stale": 1,
-    "skip-vol": 25
+    "skip-vol": 32
    }
   }
  ],

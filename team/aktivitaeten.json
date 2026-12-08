@@ -1,6 +1,30 @@
 {
- "stand": "2026-12-08T23:29:49+01:00",
+ "stand": "2026-12-09T00:39:28+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-09T00:39:28+01:00",
+   "mitarbeiter": "DATA",
+   "art": "warnung",
+   "text": "Frische Kurse ab Oktober 2026 laden: fehler (3. Versuch)"
+  },
+  {
+   "zeit": "2026-12-09T00:39:24+01:00",
+   "mitarbeiter": "DATA",
+   "art": "warnung",
+   "text": "Kerzen auf Lücken prüfen: fehler (3. Versuch)"
+  },
+  {
+   "zeit": "2026-12-09T00:39:12+01:00",
+   "mitarbeiter": "QUANT",
+   "art": "warnung",
+   "text": "Gleichheitstest: rechnet der Pi wie der PC?: fehler (2. Versuch)"
+  },
+  {
+   "zeit": "2026-12-08T23:29:54+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "info",
+   "text": "Stand für die Seite hochladen: hochgeladen (Commit 7cf8d655, 1 neue Berichte)"
+  },
   {
    "zeit": "2026-12-08T23:29:48+01:00",
    "mitarbeiter": "NOVA",

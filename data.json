@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-09T15:46:26+00:00",
- "heartbeat": "2026-12-09T15:46:26+00:00",
+ "updated": "2026-12-09T15:56:34+00:00",
+ "heartbeat": "2026-12-09T15:56:34+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9997.0,
+  "equity": 9994.9,
   "last_equity": 10008.04,
-  "day_change": -11.04,
-  "total_change": -3.0
+  "day_change": -13.14,
+  "total_change": -5.1
  },
  "positions": [
   {
@@ -16,16 +16,16 @@
    "side": "long",
    "qty": 18,
    "entry": 81.74,
-   "current": 81.32,
-   "pl": -7.64
+   "current": 81.27,
+   "pl": -8.54
   },
   {
    "symbol": "MSFT",
    "side": "short",
    "qty": 4,
    "entry": 460.53,
-   "current": 461.38,
-   "pl": -3.4
+   "current": 461.68,
+   "pl": -4.6
   }
  ],
  "trades": [

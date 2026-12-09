@@ -1,41 +1,16 @@
 {
  "version": 1,
- "updated": "2026-12-09T20:43:44+00:00",
- "heartbeat": "2026-12-09T20:43:44+00:00",
+ "updated": "2026-12-09T20:54:41+00:00",
+ "heartbeat": "2026-12-09T20:54:41+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9958.43,
+  "equity": 9945.31,
   "last_equity": 10008.04,
-  "day_change": -49.61,
-  "total_change": -41.57
+  "day_change": -62.73,
+  "total_change": -54.69
  },
- "positions": [
-  {
-   "symbol": "BSX",
-   "side": "short",
-   "qty": 46,
-   "entry": 43.28,
-   "current": 43.59,
-   "pl": -14.49
-  },
-  {
-   "symbol": "ITW",
-   "side": "short",
-   "qty": 7,
-   "entry": 282.22,
-   "current": 283.99,
-   "pl": -12.42
-  },
-  {
-   "symbol": "MSFT",
-   "side": "short",
-   "qty": 3,
-   "entry": 455.19,
-   "current": 456.5,
-   "pl": -3.94
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "symbol": "BSX",
@@ -43,19 +18,19 @@
    "side": "short",
    "day": "2026-12-09",
    "opened": "2026-12-09T20:01:20.822388+00:00",
-   "closed": null,
+   "closed": "2026-12-09T20:50:45.855705063+00:00",
    "entry": 43.28,
    "stop": 44.14,
    "target": 42.38,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 43.73,
+   "pnl": -20.7,
+   "r": -0.524,
+   "status": "closed",
+   "exit_source": "eod",
    "reason": "H&S neckline_break<43.47",
    "max_r": 0.33,
    "key": "t236",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -64,19 +39,19 @@
    "side": "short",
    "day": "2026-12-09",
    "opened": "2026-12-09T19:15:29.555781+00:00",
-   "closed": null,
+   "closed": "2026-12-09T20:50:53.884848433+00:00",
    "entry": 282.22,
    "stop": 286.1,
    "target": 278.51,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 284.84,
+   "pnl": -18.39,
+   "r": -0.677,
+   "status": "closed",
+   "exit_source": "eod",
    "reason": "H&S neckline_break<282.58",
    "max_r": 0.08,
    "key": "t235",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -106,19 +81,19 @@
    "side": "short",
    "day": "2026-12-09",
    "opened": "2026-12-09T19:15:25.981858+00:00",
-   "closed": null,
+   "closed": "2026-12-09T20:50:58.545983679+00:00",
    "entry": 455.19,
    "stop": 467.46,
    "target": 436.52,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 456.87,
+   "pnl": -5.03,
+   "r": -0.137,
+   "status": "closed",
+   "exit_source": "eod",
    "reason": "rectangle break<457.15",
    "max_r": 0.12,
    "key": "t233",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1299,13 +1274,13 @@
   }
  ],
  "stats": {
-  "n": 231,
-  "pnl": 16.76,
-  "winrate": 0.476,
-  "expectancy": -0.008,
-  "pf": 1.02,
+  "n": 234,
+  "pnl": -27.36,
+  "winrate": 0.47,
+  "expectancy": -0.014,
+  "pf": 0.97,
   "avg_win": 8.86,
-  "avg_loss": -7.98
+  "avg_loss": -8.15
  },
  "equity_curve": [
   {

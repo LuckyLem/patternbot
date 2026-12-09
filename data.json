@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-09T17:11:44+00:00",
- "heartbeat": "2026-12-09T17:11:44+00:00",
+ "updated": "2026-12-09T17:22:36+00:00",
+ "heartbeat": "2026-12-09T17:22:36+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9989.49,
+  "equity": 9990.13,
   "last_equity": 10008.04,
-  "day_change": -18.55,
-  "total_change": -10.51
+  "day_change": -17.91,
+  "total_change": -9.87
  },
  "positions": [
   {
@@ -16,24 +16,16 @@
    "side": "long",
    "qty": 114,
    "entry": 11.87,
-   "current": 11.79,
-   "pl": -8.55
-  },
-  {
-   "symbol": "DAL",
-   "side": "long",
-   "qty": 18,
-   "entry": 81.74,
-   "current": 80.59,
-   "pl": -20.78
+   "current": 11.84,
+   "pl": -3.99
   },
   {
    "symbol": "MSFT",
    "side": "short",
    "qty": 4,
    "entry": 460.53,
-   "current": 457.81,
-   "pl": 10.86
+   "current": 457.91,
+   "pl": 10.48
   }
  ],
  "trades": [
@@ -74,7 +66,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "H&S neckline_break<463.14",
-   "max_r": 0.28,
+   "max_r": 0.31,
    "key": "t231",
    "detail": false,
    "ai_verdict": null
@@ -85,19 +77,19 @@
    "side": "long",
    "day": "2026-12-09",
    "opened": "2026-12-09T15:15:28.604896+00:00",
-   "closed": null,
+   "closed": "2026-12-09T17:16:30.903586584+00:00",
    "entry": 81.74,
    "stop": 79.01,
    "target": 85.03,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 80.39,
+   "pnl": -24.4,
+   "r": -0.496,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "inverse_H&S neckline_break>81.54",
    "max_r": 0.1,
    "key": "t230",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1299,13 +1291,13 @@
   }
  ],
  "stats": {
-  "n": 227,
-  "pnl": 35.37,
-  "winrate": 0.476,
-  "expectancy": -0.005,
-  "pf": 1.04,
+  "n": 228,
+  "pnl": 10.97,
+  "winrate": 0.474,
+  "expectancy": -0.007,
+  "pf": 1.01,
   "avg_win": 8.79,
-  "avg_loss": -7.74
+  "avg_loss": -7.88
  },
  "equity_curve": [
   {
@@ -1479,7 +1471,7 @@
  ],
  "funnel": {
   "day": "2026-12-09",
-  "setups": 49,
+  "setups": 53,
   "orders": 3,
   "filled": 3,
   "unfilled": 0,
@@ -1491,7 +1483,7 @@
    "skip-rs": 1,
    "skip-spread": 1,
    "skip-stale": 3,
-   "skip-vol": 37
+   "skip-vol": 41
   }
  },
  "funnel_days": [
@@ -1653,7 +1645,7 @@
   },
   {
    "day": "2026-12-09",
-   "setups": 49,
+   "setups": 53,
    "orders": 3,
    "filled": 3,
    "unfilled": 0,
@@ -1665,7 +1657,7 @@
     "skip-rs": 1,
     "skip-spread": 1,
     "skip-stale": 3,
-    "skip-vol": 37
+    "skip-vol": 41
    }
   }
  ],

@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-09T19:39:39+00:00",
- "heartbeat": "2026-12-09T19:39:39+00:00",
+ "updated": "2026-12-09T19:50:32+00:00",
+ "heartbeat": "2026-12-09T19:50:32+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9985.71,
+  "equity": 10004.44,
   "last_equity": 10008.04,
-  "day_change": -22.33,
-  "total_change": -14.29
+  "day_change": -3.6,
+  "total_change": 4.44
  },
  "positions": [
   {
@@ -16,24 +16,24 @@
    "side": "short",
    "qty": 43,
    "entry": 46.17,
-   "current": 46.41,
-   "pl": -10.33
+   "current": 46.22,
+   "pl": -2.16
   },
   {
    "symbol": "ITW",
    "side": "short",
    "qty": 7,
    "entry": 282.22,
-   "current": 283.52,
-   "pl": -9.13
+   "current": 282.55,
+   "pl": -2.31
   },
   {
    "symbol": "MSFT",
    "side": "short",
    "qty": 3,
    "entry": 455.19,
-   "current": 456.79,
-   "pl": -4.8
+   "current": 455.3,
+   "pl": -0.32
   }
  ],
  "trades": [

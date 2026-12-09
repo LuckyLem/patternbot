@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-09T18:35:28+00:00",
- "heartbeat": "2026-12-09T18:35:28+00:00",
+ "updated": "2026-12-09T18:46:34+00:00",
+ "heartbeat": "2026-12-09T18:46:34+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
@@ -10,16 +10,7 @@
   "day_change": 1.18,
   "total_change": 9.22
  },
- "positions": [
-  {
-   "symbol": "AAL",
-   "side": "long",
-   "qty": 114,
-   "entry": 11.87,
-   "current": 12.0,
-   "pl": 14.82
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "symbol": "AAL",
@@ -27,19 +18,19 @@
    "side": "long",
    "day": "2026-12-09",
    "opened": "2026-12-09T16:45:31.197487+00:00",
-   "closed": null,
+   "closed": "2026-12-09T18:46:31.339544557+00:00",
    "entry": 11.87,
    "stop": 11.47,
    "target": 12.42,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 12.0,
+   "pnl": 14.82,
+   "r": 0.323,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "inverse_H&S neckline_break>11.82",
-   "max_r": 0.32,
+   "max_r": 0.42,
    "key": "t232",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1283,12 +1274,12 @@
   }
  ],
  "stats": {
-  "n": 229,
-  "pnl": 21.73,
-  "winrate": 0.476,
-  "expectancy": -0.006,
-  "pf": 1.02,
-  "avg_win": 8.81,
+  "n": 230,
+  "pnl": 36.55,
+  "winrate": 0.478,
+  "expectancy": -0.004,
+  "pf": 1.04,
+  "avg_win": 8.86,
   "avg_loss": -7.88
  },
  "equity_curve": [

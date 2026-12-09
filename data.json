@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-09T17:33:31+00:00",
- "heartbeat": "2026-12-09T17:33:31+00:00",
+ "updated": "2026-12-09T17:43:36+00:00",
+ "heartbeat": "2026-12-09T17:43:36+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9993.94,
+  "equity": 9994.97,
   "last_equity": 10008.04,
-  "day_change": -14.1,
-  "total_change": -6.06
+  "day_change": -13.07,
+  "total_change": -5.03
  },
  "positions": [
   {
@@ -16,16 +16,8 @@
    "side": "long",
    "qty": 114,
    "entry": 11.87,
-   "current": 11.86,
-   "pl": -1.14
-  },
-  {
-   "symbol": "MSFT",
-   "side": "short",
-   "qty": 4,
-   "entry": 460.53,
-   "current": 457.67,
-   "pl": 11.44
+   "current": 11.88,
+   "pl": 1.14
   }
  ],
  "trades": [
@@ -45,7 +37,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "inverse_H&S neckline_break>11.82",
-   "max_r": 0.01,
+   "max_r": 0.05,
    "key": "t232",
    "detail": false,
    "ai_verdict": null
@@ -56,19 +48,19 @@
    "side": "short",
    "day": "2026-12-09",
    "opened": "2026-12-09T15:30:29.130371+00:00",
-   "closed": null,
+   "closed": "2026-12-09T17:34:34.183720478+00:00",
    "entry": 460.53,
    "stop": 471.22,
    "target": 448.5,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 457.84,
+   "pnl": 10.76,
+   "r": 0.252,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "H&S neckline_break<463.14",
    "max_r": 0.31,
    "key": "t231",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1291,12 +1283,12 @@
   }
  ],
  "stats": {
-  "n": 228,
-  "pnl": 10.97,
-  "winrate": 0.474,
-  "expectancy": -0.007,
-  "pf": 1.01,
-  "avg_win": 8.79,
+  "n": 229,
+  "pnl": 21.73,
+  "winrate": 0.476,
+  "expectancy": -0.006,
+  "pf": 1.02,
+  "avg_win": 8.81,
   "avg_loss": -7.88
  },
  "equity_curve": [

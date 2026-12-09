@@ -1,42 +1,63 @@
 {
  "version": 1,
- "updated": "2026-12-09T19:50:32+00:00",
- "heartbeat": "2026-12-09T19:50:32+00:00",
+ "updated": "2026-12-09T20:01:30+00:00",
+ "heartbeat": "2026-12-09T20:01:30+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10004.44,
+  "equity": 9979.9,
   "last_equity": 10008.04,
-  "day_change": -3.6,
-  "total_change": 4.44
+  "day_change": -28.14,
+  "total_change": -20.1
  },
  "positions": [
   {
-   "symbol": "BAC",
+   "symbol": "BSX",
    "side": "short",
-   "qty": 43,
-   "entry": 46.17,
-   "current": 46.22,
-   "pl": -2.16
+   "qty": 46,
+   "entry": 43.28,
+   "current": 43.31,
+   "pl": -1.38
   },
   {
    "symbol": "ITW",
    "side": "short",
    "qty": 7,
    "entry": 282.22,
-   "current": 282.55,
-   "pl": -2.31
+   "current": 283.53,
+   "pl": -9.2
   },
   {
    "symbol": "MSFT",
    "side": "short",
    "qty": 3,
    "entry": 455.19,
-   "current": 455.3,
-   "pl": -0.32
+   "current": 454.84,
+   "pl": 1.05
   }
  ],
  "trades": [
+  {
+   "symbol": "BSX",
+   "pattern": "HeadShouldersTop",
+   "side": "short",
+   "day": "2026-12-09",
+   "opened": "2026-12-09T20:01:20.822388+00:00",
+   "closed": null,
+   "entry": 43.28,
+   "stop": 44.14,
+   "target": 42.38,
+   "exit": null,
+   "pnl": null,
+   "r": null,
+   "status": "open",
+   "exit_source": null,
+   "reason": "H&S neckline_break<43.47",
+   "max_r": null,
+   "key": "t236",
+   "detail": false,
+   "ai_verdict": null
+  },
   {
    "symbol": "ITW",
    "pattern": "HeadShouldersTop",
@@ -64,19 +85,19 @@
    "side": "short",
    "day": "2026-12-09",
    "opened": "2026-12-09T19:15:27.198461+00:00",
-   "closed": null,
+   "closed": "2026-12-09T19:59:59.722987640+00:00",
    "entry": 46.17,
    "stop": 46.64,
    "target": 45.41,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 46.63,
+   "pnl": -19.79,
+   "r": -0.986,
+   "status": "closed",
+   "exit_source": "sl",
    "reason": "desc_triangle break<46.22",
    "max_r": 0.25,
    "key": "t234",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1275,37 +1296,16 @@
    "key": "t177",
    "detail": true,
    "ai_verdict": null
-  },
-  {
-   "symbol": "ZTS",
-   "pattern": "Rectangle",
-   "side": "long",
-   "day": "2026-11-18",
-   "opened": "2026-11-18T19:45:27.609754+00:00",
-   "closed": "2026-11-18T20:51:29.899525136+00:00",
-   "entry": 85.7,
-   "stop": 83.9,
-   "target": 88.78,
-   "exit": 85.64,
-   "pnl": -1.38,
-   "r": -0.033,
-   "status": "closed",
-   "exit_source": "eod",
-   "reason": "rectangle break>85.53",
-   "max_r": 0.46,
-   "key": "t176",
-   "detail": true,
-   "ai_verdict": null
   }
  ],
  "stats": {
-  "n": 230,
-  "pnl": 36.55,
-  "winrate": 0.478,
-  "expectancy": -0.004,
-  "pf": 1.04,
+  "n": 231,
+  "pnl": 16.76,
+  "winrate": 0.476,
+  "expectancy": -0.008,
+  "pf": 1.02,
   "avg_win": 8.86,
-  "avg_loss": -7.88
+  "avg_loss": -7.98
  },
  "equity_curve": [
   {
@@ -1479,20 +1479,21 @@
  ],
  "funnel": {
   "day": "2026-12-09",
-  "setups": 122,
-  "orders": 6,
-  "filled": 6,
+  "setups": 126,
+  "orders": 7,
+  "filled": 7,
   "unfilled": 0,
-  "traded": 6,
+  "traded": 7,
   "coverage_from": "2026-12-09T14:50:15.583041+00:00",
   "rejected": {
    "skip-chase": 2,
+   "skip-dup": 1,
    "skip-market": 3,
    "skip-rr": 2,
    "skip-rs": 11,
-   "skip-spread": 8,
+   "skip-spread": 9,
    "skip-stale": 3,
-   "skip-vol": 87
+   "skip-vol": 88
   }
  },
  "funnel_days": [
@@ -1654,20 +1655,21 @@
   },
   {
    "day": "2026-12-09",
-   "setups": 122,
-   "orders": 6,
-   "filled": 6,
+   "setups": 126,
+   "orders": 7,
+   "filled": 7,
    "unfilled": 0,
-   "traded": 6,
+   "traded": 7,
    "coverage_from": "2026-12-09T14:50:15.583041+00:00",
    "rejected": {
     "skip-chase": 2,
+    "skip-dup": 1,
     "skip-market": 3,
     "skip-rr": 2,
     "skip-rs": 11,
-    "skip-spread": 8,
+    "skip-spread": 9,
     "skip-stale": 3,
-    "skip-vol": 87
+    "skip-vol": 88
    }
   }
  ],

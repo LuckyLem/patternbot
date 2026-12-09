@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-09T17:01:29+00:00",
- "heartbeat": "2026-12-09T17:01:29+00:00",
+ "updated": "2026-12-09T17:11:44+00:00",
+ "heartbeat": "2026-12-09T17:11:44+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9994.95,
+  "equity": 9989.49,
   "last_equity": 10008.04,
-  "day_change": -13.09,
-  "total_change": -5.05
+  "day_change": -18.55,
+  "total_change": -10.51
  },
  "positions": [
   {
@@ -16,24 +16,24 @@
    "side": "long",
    "qty": 114,
    "entry": 11.87,
-   "current": 11.82,
-   "pl": -5.13
+   "current": 11.79,
+   "pl": -8.55
   },
   {
    "symbol": "DAL",
    "side": "long",
    "qty": 18,
    "entry": 81.74,
-   "current": 80.72,
-   "pl": -18.44
+   "current": 80.59,
+   "pl": -20.78
   },
   {
    "symbol": "MSFT",
    "side": "short",
    "qty": 4,
    "entry": 460.53,
-   "current": 457.88,
-   "pl": 10.58
+   "current": 457.81,
+   "pl": 10.86
   }
  ],
  "trades": [
@@ -74,7 +74,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "H&S neckline_break<463.14",
-   "max_r": 0.25,
+   "max_r": 0.28,
    "key": "t231",
    "detail": false,
    "ai_verdict": null

@@ -1,6 +1,36 @@
 {
- "stand": "2026-12-09T22:10:12+01:00",
+ "stand": "2026-12-10T00:18:35+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-10T00:18:34+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "info",
+   "text": "Tagesbericht: Tagesbericht Do 10.12.2026 geschrieben"
+  },
+  {
+   "zeit": "2026-12-10T00:18:32+01:00",
+   "mitarbeiter": "QUANT",
+   "art": "info",
+   "text": "Gleichheitstest: rechnet der Pi wie der PC?: bestanden: 13.293 von 13.293 Trades gleich (50 nur Vorzeichen der Null), 60 Min."
+  },
+  {
+   "zeit": "2026-12-09T23:18:12+01:00",
+   "mitarbeiter": "PIXEL",
+   "art": "info",
+   "text": "Bilder im Moment der Entscheidung bauen: 6833 Bilder gebaut, Hash geprüft"
+  },
+  {
+   "zeit": "2026-12-09T23:16:58+01:00",
+   "mitarbeiter": "RADAR",
+   "art": "info",
+   "text": "Muster auf frischen Kursen suchen: 48 Handelstag(e) 2026-10-01 bis 2026-12-08: 5476 Kandidaten intraday, 1357 auf Tageskerzen; gesamt 6833"
+  },
+  {
+   "zeit": "2026-12-09T23:02:46+01:00",
+   "mitarbeiter": "DATA",
+   "art": "info",
+   "text": "Frische Kurse ab Oktober 2026 laden: frische Kurse bis 2026-12-08: Tageskerzen für 1454 Werte, 4080 neue Tage 1-Min (die 50 und SPY)"
+  },
   {
    "zeit": "2026-12-09T18:10:09+01:00",
    "mitarbeiter": "AUDIT",

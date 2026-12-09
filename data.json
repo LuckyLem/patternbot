@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-09T15:56:34+00:00",
- "heartbeat": "2026-12-09T15:56:34+00:00",
+ "updated": "2026-12-09T16:07:35+00:00",
+ "heartbeat": "2026-12-09T16:07:35+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9994.9,
+  "equity": 9993.2,
   "last_equity": 10008.04,
-  "day_change": -13.14,
-  "total_change": -5.1
+  "day_change": -14.84,
+  "total_change": -6.8
  },
  "positions": [
   {
@@ -16,16 +16,16 @@
    "side": "long",
    "qty": 18,
    "entry": 81.74,
-   "current": 81.27,
-   "pl": -8.54
+   "current": 80.96,
+   "pl": -14.12
   },
   {
    "symbol": "MSFT",
    "side": "short",
    "qty": 4,
    "entry": 460.53,
-   "current": 461.68,
-   "pl": -4.6
+   "current": 460.71,
+   "pl": -0.72
   }
  ],
  "trades": [
@@ -1471,7 +1471,7 @@
  ],
  "funnel": {
   "day": "2026-12-09",
-  "setups": 31,
+  "setups": 36,
   "orders": 2,
   "filled": 2,
   "unfilled": 0,
@@ -1483,7 +1483,7 @@
    "skip-rs": 1,
    "skip-spread": 1,
    "skip-stale": 2,
-   "skip-vol": 21
+   "skip-vol": 26
   }
  },
  "funnel_days": [
@@ -1645,7 +1645,7 @@
   },
   {
    "day": "2026-12-09",
-   "setups": 31,
+   "setups": 36,
    "orders": 2,
    "filled": 2,
    "unfilled": 0,
@@ -1657,7 +1657,7 @@
     "skip-rs": 1,
     "skip-spread": 1,
     "skip-stale": 2,
-    "skip-vol": 21
+    "skip-vol": 26
    }
   }
  ],

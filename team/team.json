@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-09T20:10:12+01:00",
- "letzter_takt": "2026-12-09T20:10:09+01:00",
+ "stand": "2026-12-09T21:10:12+01:00",
+ "letzter_takt": "2026-12-09T21:10:09+01:00",
  "phase": "Phase 2 und 3 · Kern und erste Kette: frische Kurse ab Oktober 2026 → RADAR → PIXEL → Runde im Lernhub → dein Urteil über Telegram → AUDIT. IRIS, SCOUT, LEX und EVOLVE folgen in Phase 4 bis 6.",
  "pause": false,
  "mitarbeiter": [
@@ -18,15 +18,15 @@
     "Team stellt sich in Telegram vor",
     "Nachrichten über Telegram schicken"
    ],
-   "erledigt": 34,
+   "erledigt": 35,
    "fehler_7t": 2,
    "warnungen_7t": 2,
    "zuletzt": {
     "aufgabe": "Stand für die Seite hochladen",
-    "zeit": "2026-12-09T19:10:17+01:00",
-    "meldung": "hochgeladen (Commit 80d25fcd)"
+    "zeit": "2026-12-09T20:10:17+01:00",
+    "meldung": "hochgeladen (Commit 8f515d77)"
    },
-   "letzter_erfolg": "2026-12-09T19:10:17+01:00",
+   "letzter_erfolg": "2026-12-09T20:10:17+01:00",
    "status": "bereit",
    "taetigkeit": "wartet auf den nächsten Takt"
   },
@@ -132,15 +132,15 @@
     "Sichtprüfungs-Runde für dich bauen",
     "Urteile des Inhabers übernehmen"
    ],
-   "erledigt": 142,
+   "erledigt": 148,
    "fehler_7t": 3,
    "warnungen_7t": 3,
    "zuletzt": {
     "aufgabe": "Deine Nachrichten an den Labor-Bot lesen",
-    "zeit": "2026-12-09T20:10:09+01:00",
+    "zeit": "2026-12-09T21:10:09+01:00",
     "meldung": "keine neuen Nachrichten"
    },
-   "letzter_erfolg": "2026-12-09T20:10:09+01:00",
+   "letzter_erfolg": "2026-12-09T21:10:09+01:00",
    "status": "bereit",
    "taetigkeit": "wartet auf den nächsten Takt"
   },
@@ -223,15 +223,15 @@
    "aufgaben": [
     "Systemwerte messen"
    ],
-   "erledigt": 144,
+   "erledigt": 150,
    "fehler_7t": 0,
    "warnungen_7t": 0,
    "zuletzt": {
     "aufgabe": "Systemwerte messen",
-    "zeit": "2026-12-09T20:10:09+01:00",
+    "zeit": "2026-12-09T21:10:09+01:00",
     "meldung": "45 °C, RAM frei 2,1 GB, Platte frei 20 GB, Bot läuft"
    },
-   "letzter_erfolg": "2026-12-09T20:10:09+01:00",
+   "letzter_erfolg": "2026-12-09T21:10:09+01:00",
    "status": "bereit",
    "taetigkeit": "wartet auf den nächsten Takt"
   }
@@ -252,21 +252,21 @@
  },
  "system": {
   "temperatur_c": 45.3,
-  "ram_frei_mb": 2179,
+  "ram_frei_mb": 2178,
   "ram_gesamt_mb": 3796,
-  "labor_ram_mb": 835,
+  "labor_ram_mb": 837,
   "platte_frei_gb": 20.4,
   "labor_belegt_gb": 2.85,
   "labor_gesamt_gb": 11.71,
   "bot_aktiv": true,
-  "sicherung_alter_std": 16.7,
+  "sicherung_alter_std": 17.7,
   "laufzeit_t": 52.1
  },
  "kosten": {
   "euro_monat": 0,
   "verbindungen_30t": {
-   "GitHub": 26,
-   "Telegram": 153
+   "GitHub": 27,
+   "Telegram": 159
   },
   "gesperrt_30t": 0,
   "freigaben_offen": 0,

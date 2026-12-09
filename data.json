@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-09T19:28:40+00:00",
- "heartbeat": "2026-12-09T19:28:40+00:00",
+ "updated": "2026-12-09T19:39:39+00:00",
+ "heartbeat": "2026-12-09T19:39:39+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 10014.87,
+  "equity": 9985.71,
   "last_equity": 10008.04,
-  "day_change": 6.83,
-  "total_change": 14.87
+  "day_change": -22.33,
+  "total_change": -14.29
  },
  "positions": [
   {
@@ -16,24 +16,24 @@
    "side": "short",
    "qty": 43,
    "entry": 46.17,
-   "current": 46.07,
-   "pl": 4.29
+   "current": 46.41,
+   "pl": -10.33
   },
   {
    "symbol": "ITW",
    "side": "short",
    "qty": 7,
    "entry": 282.22,
-   "current": 282.35,
-   "pl": -0.94
+   "current": 283.52,
+   "pl": -9.13
   },
   {
    "symbol": "MSFT",
    "side": "short",
    "qty": 3,
    "entry": 455.19,
-   "current": 454.48,
-   "pl": 2.13
+   "current": 456.79,
+   "pl": -4.8
   }
  ],
  "trades": [
@@ -95,7 +95,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break<457.15",
-   "max_r": 0.08,
+   "max_r": 0.09,
    "key": "t233",
    "detail": false,
    "ai_verdict": null
@@ -1479,7 +1479,7 @@
  ],
  "funnel": {
   "day": "2026-12-09",
-  "setups": 108,
+  "setups": 122,
   "orders": 6,
   "filled": 6,
   "unfilled": 0,
@@ -1489,10 +1489,10 @@
    "skip-chase": 2,
    "skip-market": 3,
    "skip-rr": 2,
-   "skip-rs": 8,
-   "skip-spread": 7,
+   "skip-rs": 11,
+   "skip-spread": 8,
    "skip-stale": 3,
-   "skip-vol": 77
+   "skip-vol": 87
   }
  },
  "funnel_days": [
@@ -1654,7 +1654,7 @@
   },
   {
    "day": "2026-12-09",
-   "setups": 108,
+   "setups": 122,
    "orders": 6,
    "filled": 6,
    "unfilled": 0,
@@ -1664,10 +1664,10 @@
     "skip-chase": 2,
     "skip-market": 3,
     "skip-rr": 2,
-    "skip-rs": 8,
-    "skip-spread": 7,
+    "skip-rs": 11,
+    "skip-spread": 8,
     "skip-stale": 3,
-    "skip-vol": 77
+    "skip-vol": 87
    }
   }
  ],

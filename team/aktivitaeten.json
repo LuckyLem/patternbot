@@ -1,6 +1,30 @@
 {
- "stand": "2026-12-09T16:10:10+01:00",
+ "stand": "2026-12-09T17:10:12+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-09T17:00:18+01:00",
+   "mitarbeiter": "DATA",
+   "art": "info",
+   "text": "Kerzen auf Lücken prüfen: 1-Min: 152 Werte, die 50 der Werkbank 50 von 50 lückenlos, Lücken gesamt 0 Tage; Tageskerzen: 1507 von 1507 Werte; kein Tag aus dem Prüftopf"
+  },
+  {
+   "zeit": "2026-12-09T17:00:09+01:00",
+   "mitarbeiter": "AUDIT",
+   "art": "info",
+   "text": "Deine Nachrichten an den Labor-Bot lesen: 1 Nachricht(en) von dir verarbeitet"
+  },
+  {
+   "zeit": "2026-12-09T16:51:41+01:00",
+   "mitarbeiter": "GUARD",
+   "art": "info",
+   "text": "Pflichttests des neuen Codes: alle 4 Testgruppen grün"
+  },
+  {
+   "zeit": "2026-12-09T16:50:10+01:00",
+   "mitarbeiter": "GUARD",
+   "art": "info",
+   "text": "Rechte, Sperren und Speicher prüfen: alles in Ordnung (Code e2949ce02c7e, neuer Code e2949ce02c7e)"
+  },
   {
    "zeit": "2026-12-09T07:40:17+01:00",
    "mitarbeiter": "AUDIT",

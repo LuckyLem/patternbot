@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-10T15:49:32+00:00",
- "heartbeat": "2026-12-10T15:49:32+00:00",
+ "updated": "2026-12-10T15:59:45+00:00",
+ "heartbeat": "2026-12-10T15:59:45+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9932.08,
+  "equity": 9945.25,
   "last_equity": 9945.05,
-  "day_change": -12.97,
-  "total_change": -67.92
+  "day_change": 0.2,
+  "total_change": -54.75
  },
  "positions": [
   {
@@ -16,24 +16,24 @@
    "side": "short",
    "qty": 6,
    "entry": 308.81,
-   "current": 308.12,
-   "pl": 4.08
+   "current": 306.61,
+   "pl": 13.17
   },
   {
    "symbol": "SLB",
    "side": "short",
    "qty": 35,
    "entry": 47.0,
-   "current": 47.27,
-   "pl": -9.32
+   "current": 47.29,
+   "pl": -10.19
   },
   {
    "symbol": "USB",
    "side": "short",
    "qty": 32,
    "entry": 54.31,
-   "current": 54.55,
-   "pl": -7.74
+   "current": 54.4,
+   "pl": -2.78
   }
  ],
  "trades": [

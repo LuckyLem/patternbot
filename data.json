@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-10T16:42:44+00:00",
- "heartbeat": "2026-12-10T16:42:44+00:00",
+ "updated": "2026-12-10T16:53:35+00:00",
+ "heartbeat": "2026-12-10T16:53:35+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9962.24,
+  "equity": 9950.13,
   "last_equity": 9945.05,
-  "day_change": 17.19,
-  "total_change": -37.76
+  "day_change": 5.08,
+  "total_change": -49.87
  },
  "positions": [
   {
@@ -16,24 +16,24 @@
    "side": "short",
    "qty": 6,
    "entry": 308.81,
-   "current": 305.67,
-   "pl": 18.81
+   "current": 306.81,
+   "pl": 12.0
   },
   {
    "symbol": "SLB",
    "side": "short",
    "qty": 35,
    "entry": 47.0,
-   "current": 47.13,
-   "pl": -4.77
+   "current": 47.2,
+   "pl": -6.87
   },
   {
    "symbol": "USB",
    "side": "short",
    "qty": 32,
    "entry": 54.31,
-   "current": 54.21,
-   "pl": 3.14
+   "current": 54.31,
+   "pl": -0.06
   }
  ],
  "trades": [
@@ -1479,7 +1479,7 @@
  ],
  "funnel": {
   "day": "2026-12-10",
-  "setups": 80,
+  "setups": 87,
   "orders": 3,
   "filled": 3,
   "unfilled": 0,
@@ -1491,7 +1491,7 @@
    "skip-rr": 1,
    "skip-rs": 4,
    "skip-spread": 5,
-   "skip-vol": 59
+   "skip-vol": 66
   }
  },
  "funnel_days": [
@@ -1654,7 +1654,7 @@
   },
   {
    "day": "2026-12-10",
-   "setups": 80,
+   "setups": 87,
    "orders": 3,
    "filled": 3,
    "unfilled": 0,
@@ -1666,7 +1666,7 @@
     "skip-rr": 1,
     "skip-rs": 4,
     "skip-spread": 5,
-    "skip-vol": 59
+    "skip-vol": 66
    }
   }
  ],

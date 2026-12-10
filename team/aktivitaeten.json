@@ -1,6 +1,24 @@
 {
- "stand": "2026-12-10T21:20:10+01:00",
+ "stand": "2026-12-10T22:30:11+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-10T22:30:11+01:00",
+   "mitarbeiter": "PIXEL",
+   "art": "info",
+   "text": "Bilder im Moment der Entscheidung bauen: 121 Bilder gebaut, Hash geprüft"
+  },
+  {
+   "zeit": "2026-12-10T22:30:02+01:00",
+   "mitarbeiter": "RADAR",
+   "art": "info",
+   "text": "Muster auf frischen Kursen suchen: 1 Handelstag(e) 2026-12-09 bis 2026-12-09: 99 Kandidaten intraday, 22 auf Tageskerzen; gesamt 6954"
+  },
+  {
+   "zeit": "2026-12-10T22:22:23+01:00",
+   "mitarbeiter": "DATA",
+   "art": "info",
+   "text": "Frische Kurse ab Oktober 2026 laden: frische Kurse bis 2026-12-09: Tageskerzen für 1454 Werte, 51 neue Tage 1-Min (die 50 und SPY)"
+  },
   {
    "zeit": "2026-12-10T07:40:14+01:00",
    "mitarbeiter": "AUDIT",

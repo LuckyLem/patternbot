@@ -1,6 +1,18 @@
 {
- "stand": "2026-12-10T07:20:10+01:00",
+ "stand": "2026-12-10T08:20:10+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-10T07:40:14+01:00",
+   "mitarbeiter": "AUDIT",
+   "art": "info",
+   "text": "Urteile des Inhabers übernehmen: 4 Runden, 140 Urteile des Inhabers übernommen (110 ja); gesamt 140; Runde doppelboden-1 läuft"
+  },
+  {
+   "zeit": "2026-12-10T07:30:07+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "info",
+   "text": "Ideen-Register übernehmen: 12 Ideen (5 verworfen, 1 läuft, 6 geplant), N = 132"
+  },
   {
    "zeit": "2026-12-10T06:00:01+01:00",
    "mitarbeiter": "FINN",

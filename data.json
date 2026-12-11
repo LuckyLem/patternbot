@@ -1,17 +1,47 @@
 {
  "version": 1,
- "updated": "2026-12-11T14:51:09+00:00",
- "heartbeat": "2026-12-11T14:51:09+00:00",
+ "updated": "2026-12-11T15:01:25+00:00",
+ "heartbeat": "2026-12-11T15:01:25+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9949.74,
+  "equity": 9949.42,
   "last_equity": 9949.74,
-  "day_change": 0.0,
-  "total_change": -50.26
+  "day_change": -0.32,
+  "total_change": -50.58
  },
- "positions": [],
+ "positions": [
+  {
+   "symbol": "UBER",
+   "side": "short",
+   "qty": 32,
+   "entry": 60.47,
+   "current": 60.48,
+   "pl": -0.32
+  }
+ ],
  "trades": [
+  {
+   "symbol": "UBER",
+   "pattern": "HeadShouldersTop",
+   "side": "short",
+   "day": "2026-12-11",
+   "opened": "2026-12-11T15:00:29.311876+00:00",
+   "closed": null,
+   "entry": 60.47,
+   "stop": 61.5,
+   "target": 59.18,
+   "exit": null,
+   "pnl": null,
+   "r": null,
+   "status": "open",
+   "exit_source": null,
+   "reason": "H&S neckline_break<60.78",
+   "max_r": null,
+   "key": "t241",
+   "detail": false,
+   "ai_verdict": null
+  },
   {
    "symbol": "WFC",
    "pattern": "Rectangle",
@@ -1250,27 +1280,6 @@
    "key": "t182",
    "detail": true,
    "ai_verdict": null
-  },
-  {
-   "symbol": "NVDA",
-   "pattern": "Rectangle",
-   "side": "short",
-   "day": "2026-11-19",
-   "opened": "2026-11-19T17:15:26.668415+00:00",
-   "closed": "2026-11-19T19:16:28.659848373+00:00",
-   "entry": 148.58,
-   "stop": 155.24,
-   "target": 139.83,
-   "exit": 148.35,
-   "pnl": 1.6,
-   "r": 0.034,
-   "status": "closed",
-   "exit_source": "time_stop",
-   "reason": "rectangle break<150.10",
-   "max_r": 0.1,
-   "key": "t181",
-   "detail": true,
-   "ai_verdict": null
   }
  ],
  "stats": {
@@ -1458,14 +1467,16 @@
  ],
  "funnel": {
   "day": "2026-12-11",
-  "setups": 2,
-  "orders": 0,
-  "filled": 0,
+  "setups": 15,
+  "orders": 1,
+  "filled": 1,
   "unfilled": 0,
-  "traded": 0,
+  "traded": 1,
   "coverage_from": "2026-12-11T14:50:15.313168+00:00",
   "rejected": {
-   "skip-chase": 2
+   "skip-chase": 4,
+   "skip-dup": 2,
+   "skip-vol": 8
   }
  },
  "funnel_days": [
@@ -1631,14 +1642,16 @@
   },
   {
    "day": "2026-12-11",
-   "setups": 2,
-   "orders": 0,
-   "filled": 0,
+   "setups": 15,
+   "orders": 1,
+   "filled": 1,
    "unfilled": 0,
-   "traded": 0,
+   "traded": 1,
    "coverage_from": "2026-12-11T14:50:15.313168+00:00",
    "rejected": {
-    "skip-chase": 2
+    "skip-chase": 4,
+    "skip-dup": 2,
+    "skip-vol": 8
    }
   }
  ],

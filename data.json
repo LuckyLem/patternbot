@@ -1,25 +1,16 @@
 {
  "version": 1,
- "updated": "2026-12-11T16:57:29+00:00",
- "heartbeat": "2026-12-11T16:57:29+00:00",
+ "updated": "2026-12-11T17:07:38+00:00",
+ "heartbeat": "2026-12-11T17:07:38+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9954.22,
+  "equity": 9955.18,
   "last_equity": 9949.74,
-  "day_change": 4.48,
-  "total_change": -45.78
+  "day_change": 5.44,
+  "total_change": -44.82
  },
- "positions": [
-  {
-   "symbol": "UBER",
-   "side": "short",
-   "qty": 32,
-   "entry": 60.47,
-   "current": 60.33,
-   "pl": 4.48
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "symbol": "UBER",
@@ -27,19 +18,19 @@
    "side": "short",
    "day": "2026-12-11",
    "opened": "2026-12-11T15:00:29.311876+00:00",
-   "closed": null,
+   "closed": "2026-12-11T17:01:30.540937168+00:00",
    "entry": 60.47,
    "stop": 61.5,
    "target": 59.18,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 60.3,
+   "pnl": 5.44,
+   "r": 0.166,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "H&S neckline_break<60.78",
    "max_r": 0.55,
    "key": "t241",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1283,12 +1274,12 @@
   }
  ],
  "stats": {
-  "n": 238,
-  "pnl": -22.51,
-  "winrate": 0.471,
-  "expectancy": -0.012,
+  "n": 239,
+  "pnl": -17.07,
+  "winrate": 0.473,
+  "expectancy": -0.011,
   "pf": 0.98,
-  "avg_win": 8.86,
+  "avg_win": 8.83,
   "avg_loss": -8.12
  },
  "equity_curve": [
@@ -1467,7 +1458,7 @@
  ],
  "funnel": {
   "day": "2026-12-11",
-  "setups": 38,
+  "setups": 43,
   "orders": 1,
   "filled": 1,
   "unfilled": 0,
@@ -1478,7 +1469,7 @@
    "skip-dup": 2,
    "skip-market": 1,
    "skip-rr": 2,
-   "skip-vol": 28
+   "skip-vol": 33
   }
  },
  "funnel_days": [
@@ -1644,7 +1635,7 @@
   },
   {
    "day": "2026-12-11",
-   "setups": 38,
+   "setups": 43,
    "orders": 1,
    "filled": 1,
    "unfilled": 0,
@@ -1655,7 +1646,7 @@
     "skip-dup": 2,
     "skip-market": 1,
     "skip-rr": 2,
-    "skip-vol": 28
+    "skip-vol": 33
    }
   }
  ],

@@ -1,14 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-12T18:59:43+00:00",
- "heartbeat": "2026-12-12T18:59:43+00:00",
+ "updated": "2026-12-12T19:10:36+00:00",
+ "heartbeat": "2026-12-12T19:10:36+00:00",
  "market_open": false,
  "account": {
-  "start": 10000.0,
-  "equity": 9955.13,
-  "last_equity": 9955.13,
-  "day_change": 0.0,
-  "total_change": -44.87
+  "start": 10000.0
  },
  "positions": [],
  "trades": [

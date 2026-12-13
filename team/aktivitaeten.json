@@ -1,6 +1,36 @@
 {
- "stand": "2026-12-13T21:50:09+01:00",
+ "stand": "2026-12-13T22:40:10+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-13T22:40:09+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "info",
+   "text": "Tagesbericht: Tagesbericht So 13.12.2026 geschrieben"
+  },
+  {
+   "zeit": "2026-12-13T22:22:46+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "warnung",
+   "text": "Nachrichten über Telegram schicken: fehler (2. Versuch)"
+  },
+  {
+   "zeit": "2026-12-13T22:22:31+01:00",
+   "mitarbeiter": "DATA",
+   "art": "info",
+   "text": "Frische Kurse ab Oktober 2026 laden: frische Kurse bis 2026-12-11: Tageskerzen für 1454 Werte, 0 neue Tage 1-Min (die 50 und SPY)"
+  },
+  {
+   "zeit": "2026-12-13T22:00:41+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "warnung",
+   "text": "Nachrichten über Telegram schicken: fehler (1. Versuch)"
+  },
+  {
+   "zeit": "2026-12-13T22:00:25+01:00",
+   "mitarbeiter": "AUDIT",
+   "art": "warnung",
+   "text": "Deine Nachrichten an den Labor-Bot lesen: fehler (3. Versuch)"
+  },
   {
    "zeit": "2026-12-13T21:20:25+01:00",
    "mitarbeiter": "AUDIT",

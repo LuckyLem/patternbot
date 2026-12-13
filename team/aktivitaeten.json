@@ -1,6 +1,12 @@
 {
- "stand": "2026-12-13T03:50:10+01:00",
+ "stand": "2026-12-13T04:50:10+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-13T04:01:41+01:00",
+   "mitarbeiter": "GUARD",
+   "art": "info",
+   "text": "Pflichttests des neuen Codes: alle 4 Testgruppen grün"
+  },
   {
    "zeit": "2026-12-13T03:40:10+01:00",
    "mitarbeiter": "GUARD",

@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-14T21:02:25+00:00",
- "heartbeat": "2026-12-14T21:02:25+00:00",
+ "updated": "2026-12-14T21:05:39+00:00",
+ "heartbeat": "2026-12-14T21:05:39+00:00",
  "market_open": false,
  "account": {
   "start": 10000.0,
@@ -1661,6 +1661,14 @@
   "universe": 150
  },
  "review": {
+  "title": "Tagesreview 2026-12-14",
+  "kind": "daily",
+  "day": "2026-12-14",
+  "markdown": "# Tagesreview 2026-12-14\n\n_Erstellt 2026-12-14 21:05 UTC | Datenbasis: Handelstag 2026-12-14 | 4 Trade(s) erfasst_\n\n## 1. Zahlen\n\n| Kennzahl | Wert | Gesund? |\n|---|---|---|\n| Abgeschlossene Trades | 4 | zu wenig fuer ein Urteil |\n| Trefferquote | 50% | - |\n| Ergebnis | +0.03 $ | OK |\n| Durchschn. Gewinn / Verlust | +22.00 / -21.98 $ | OK Gewinner groesser |\n| Profitfaktor | 1.00 | grenzwertig |\n| **Erwartungswert je Trade** | **+0.17R** | OK positiv |\n| Ergebnis nach Kosten (0,03R Long / 0,05R Short) | -4.49 $ (+0.53R, Kosten 4.52 $) | NEGATIV |\n| **Erwartungswert nach Kosten** | **+0.13R** | OK >= +0,10R |\n\n> **4 Trades sind statistisch noch kein Urteil.** Aussagekraeftig wird es ab ca. 60. Alles hier ist Beobachtung, noch kein Beweis.\n\n## 2. Aufschluesselung\n\n**Nach Pattern**\n\n| | Trades | Gewinner | Ergebnis | Durchschn. R |\n|---|---|---|---|---|\n| InverseHeadShoulders | 3 | 1 | -26.63 $ | -0.26 |\n| DescendingTriangle | 1 | 1 | +26.66 $ | +1.44 |\n\n**Nach Ausstiegsgrund**\n\n| | Trades | Gewinner | Ergebnis | Durchschn. R |\n|---|---|---|---|---|\n| Zeit-Stop (Pattern-Zeitfenster abgelaufen) | 3 | 1 | -26.63 $ | -0.26 |\n| Ziel erreicht (Take-Profit beim Broker) | 1 | 1 | +26.66 $ | +1.44 |\n\n**Nach Richtung**\n\n| | Trades | Gewinner | Ergebnis | Durchschn. R |\n|---|---|---|---|---|\n| Long | 3 | 1 | -26.63 $ | -0.26 |\n| Short | 1 | 1 | +26.66 $ | +1.44 |\n\n## 3. Jeder einzelne Trade\n\n#### GOOGL - InverseHeadShoulders (LONG)\n\n- **Warum eingestiegen:** inverse_H&S neckline_break>272.51\n- **Plan:** Einstieg 274.06 | Stop 266.59 | Ziel 282.88 | 5 Stueck\n- **Warum ausgestiegen:** Zeit-Stop (Pattern-Zeitfenster abgelaufen)\n- **Ergebnis:** Ausstieg 269.61 | **-22.25 $** | -0.60R\n- **Haltedauer:** 120 Minuten\n\n#### GOOG - InverseHeadShoulders (LONG)\n\n- **Warum eingestiegen:** inverse_H&S neckline_break>268.75\n- **Plan:** Einstieg 270.37 | Stop 262.71 | Ziel 278.36 | 5 Stueck\n- **Warum ausgestiegen:** Zeit-Stop (Pattern-Zeitfenster abgelaufen)\n- **Ergebnis:** Ausstieg 266.03 | **-21.71 $** | -0.57R\n- **Haltedauer:** 120 Minuten\n\n#### BAC - DescendingTriangle (SHORT)\n\n- **Warum eingestiegen:** desc_triangle break<45.32\n- **Plan:** Einstieg 45.32 | Stop 45.75 | Ziel 44.70 | 43 Stueck\n- **Warum ausgestiegen:** Ziel erreicht (Take-Profit beim Broker)\n- **Ergebnis:** Ausstieg 44.70 | **+26.66 $** | +1.44R\n- **Haltedauer:** 94 Minuten\n- Hoechststand im Trade: +1.44R\n\n#### BSX - InverseHeadShoulders (LONG)\n\n- **Warum eingestiegen:** inverse_H&S neckline_break>44.88\n- **Plan:** Einstieg 45.18 | Stop 43.88 | Ziel 47.20 | 34 Stueck\n- **Warum ausgestiegen:** Zeit-Stop (Pattern-Zeitfenster abgelaufen)\n- **Ergebnis:** Ausstieg 45.69 | **+17.33 $** | +0.39R\n- **Haltedauer:** 121 Minuten\n- Hoechststand im Trade: +0.72R\n\n## 4. Filter\n\n**Was der Bot bewusst NICHT gehandelt hat** (die Filter sind die halbe Strategie)\n\n| Filter | Abgelehnt | Warum |\n|---|---|---|\n| `skip-vol` | 104 | zu wenig Volumen beim Ausbruch (Ausbrueche ohne Volumen scheitern meist) |\n| `skip-chase` | 7 | Preis war schon aus der Einstiegszone gelaufen (kein Hinterherjagen) |\n| `skip-spread` | 6 | - |\n| `skip-market` | 3 | - |\n| `skip-dup` | 2 | - |\n| `skip-rr` | 2 | - |\n| `skip-stale` | 1 | Signal war zu alt (Pattern nicht mehr gueltig) |\n\n## 5. Bewertung\n\n### Was funktioniert hat\n\n- _Nichts mit genug Datenpunkten (mind. 3 Trades) war klar positiv._\n\n### Was nicht funktioniert hat\n\n- **InverseHeadShoulders** war negativ (3 Trades, -26.63 $) - beobachten, noch nicht abschalten\n",
+  "headline": "4 Trade(s), +0.03 $. Statistisch noch kein Urteil - aussagekraeftig ab ca. 60.",
+  "ai": false
+ },
+ "review_week": {
   "title": "Wochenreview 2026-12-11",
   "kind": "weekly",
   "day": "2026-12-11",

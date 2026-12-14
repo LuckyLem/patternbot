@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-14T15:51:38+00:00",
- "heartbeat": "2026-12-14T15:51:38+00:00",
+ "updated": "2026-12-14T16:02:32+00:00",
+ "heartbeat": "2026-12-14T16:02:32+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9961.21,
+  "equity": 9971.84,
   "last_equity": 9955.13,
-  "day_change": 6.08,
-  "total_change": -38.79
+  "day_change": 16.71,
+  "total_change": -28.16
  },
  "positions": [
   {
@@ -16,32 +16,32 @@
    "side": "short",
    "qty": 43,
    "entry": 45.32,
-   "current": 44.96,
-   "pl": 15.48
+   "current": 44.95,
+   "pl": 16.12
   },
   {
    "symbol": "BSX",
    "side": "long",
    "qty": 34,
    "entry": 45.18,
-   "current": 45.56,
-   "pl": 13.15
+   "current": 45.83,
+   "pl": 22.16
   },
   {
    "symbol": "GOOG",
    "side": "long",
    "qty": 5,
    "entry": 270.37,
-   "current": 268.08,
-   "pl": -11.45
+   "current": 268.11,
+   "pl": -11.32
   },
   {
    "symbol": "GOOGL",
    "side": "long",
    "qty": 5,
    "entry": 274.06,
-   "current": 271.84,
-   "pl": -11.1
+   "current": 271.99,
+   "pl": -10.38
   }
  ],
  "trades": [
@@ -1487,7 +1487,7 @@
  ],
  "funnel": {
   "day": "2026-12-14",
-  "setups": 38,
+  "setups": 41,
   "orders": 4,
   "filled": 4,
   "unfilled": 0,
@@ -1499,7 +1499,7 @@
    "skip-rr": 2,
    "skip-spread": 4,
    "skip-stale": 1,
-   "skip-vol": 19
+   "skip-vol": 22
   }
  },
  "funnel_days": [
@@ -1668,7 +1668,7 @@
   },
   {
    "day": "2026-12-14",
-   "setups": 38,
+   "setups": 41,
    "orders": 4,
    "filled": 4,
    "unfilled": 0,
@@ -1680,7 +1680,7 @@
     "skip-rr": 2,
     "skip-spread": 4,
     "skip-stale": 1,
-    "skip-vol": 19
+    "skip-vol": 22
    }
   }
  ],

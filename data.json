@@ -1,25 +1,16 @@
 {
  "version": 1,
- "updated": "2026-12-14T16:55:41+00:00",
- "heartbeat": "2026-12-14T16:55:41+00:00",
+ "updated": "2026-12-14T17:06:33+00:00",
+ "heartbeat": "2026-12-14T17:06:33+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9954.89,
+  "equity": 9955.16,
   "last_equity": 9955.13,
-  "day_change": -0.24,
-  "total_change": -45.11
+  "day_change": 0.03,
+  "total_change": -44.84
  },
- "positions": [
-  {
-   "symbol": "BSX",
-   "side": "long",
-   "qty": 34,
-   "entry": 45.18,
-   "current": 45.69,
-   "pl": 17.4
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "symbol": "BSX",
@@ -27,19 +18,19 @@
    "side": "long",
    "day": "2026-12-14",
    "opened": "2026-12-14T15:00:36.039987+00:00",
-   "closed": null,
+   "closed": "2026-12-14T17:01:31.283823455+00:00",
    "entry": 45.18,
    "stop": 43.88,
    "target": 47.2,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 45.69,
+   "pnl": 17.33,
+   "r": 0.393,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "inverse_H&S neckline_break>44.88",
    "max_r": 0.72,
    "key": "t245",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1283,12 +1274,12 @@
   }
  ],
  "stats": {
-  "n": 242,
-  "pnl": -34.37,
-  "winrate": 0.471,
-  "expectancy": -0.01,
-  "pf": 0.97,
-  "avg_win": 8.99,
+  "n": 243,
+  "pnl": -17.04,
+  "winrate": 0.473,
+  "expectancy": -0.008,
+  "pf": 0.98,
+  "avg_win": 9.06,
   "avg_loss": -8.34
  },
  "equity_curve": [
@@ -1463,7 +1454,7 @@
  ],
  "funnel": {
   "day": "2026-12-14",
-  "setups": 57,
+  "setups": 62,
   "orders": 4,
   "filled": 4,
   "unfilled": 0,
@@ -1472,10 +1463,11 @@
   "rejected": {
    "skip-chase": 6,
    "skip-dup": 2,
+   "skip-market": 1,
    "skip-rr": 2,
    "skip-spread": 4,
    "skip-stale": 1,
-   "skip-vol": 38
+   "skip-vol": 42
   }
  },
  "funnel_days": [
@@ -1644,7 +1636,7 @@
   },
   {
    "day": "2026-12-14",
-   "setups": 57,
+   "setups": 62,
    "orders": 4,
    "filled": 4,
    "unfilled": 0,
@@ -1653,10 +1645,11 @@
    "rejected": {
     "skip-chase": 6,
     "skip-dup": 2,
+    "skip-market": 1,
     "skip-rr": 2,
     "skip-spread": 4,
     "skip-stale": 1,
-    "skip-vol": 38
+    "skip-vol": 42
    }
   }
  ],

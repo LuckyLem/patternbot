@@ -1,47 +1,39 @@
 {
  "version": 1,
- "updated": "2026-12-14T16:34:36+00:00",
- "heartbeat": "2026-12-14T16:34:36+00:00",
+ "updated": "2026-12-14T16:44:50+00:00",
+ "heartbeat": "2026-12-14T16:44:50+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9978.8,
+  "equity": 9974.46,
   "last_equity": 9955.13,
-  "day_change": 23.67,
-  "total_change": -21.2
+  "day_change": 19.33,
+  "total_change": -25.54
  },
  "positions": [
-  {
-   "symbol": "BAC",
-   "side": "short",
-   "qty": 43,
-   "entry": 45.32,
-   "current": 44.7,
-   "pl": 26.88
-  },
   {
    "symbol": "BSX",
    "side": "long",
    "qty": 34,
    "entry": 45.18,
-   "current": 45.95,
-   "pl": 26.24
+   "current": 45.84,
+   "pl": 22.5
   },
   {
    "symbol": "GOOG",
    "side": "long",
    "qty": 5,
    "entry": 270.37,
-   "current": 267.36,
-   "pl": -15.05
+   "current": 267.31,
+   "pl": -15.3
   },
   {
    "symbol": "GOOGL",
    "side": "long",
    "qty": 5,
    "entry": 274.06,
-   "current": 271.17,
-   "pl": -14.45
+   "current": 271.08,
+   "pl": -14.9
   }
  ],
  "trades": [
@@ -72,19 +64,19 @@
    "side": "short",
    "day": "2026-12-14",
    "opened": "2026-12-14T15:00:34.026318+00:00",
-   "closed": null,
+   "closed": "2026-12-14T16:34:40.027730556+00:00",
    "entry": 45.32,
    "stop": 45.75,
    "target": 44.7,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 44.7,
+   "pnl": 26.66,
+   "r": 1.44,
+   "status": "closed",
+   "exit_source": "tp",
    "reason": "desc_triangle break<45.32",
    "max_r": 1.44,
    "key": "t244",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1307,12 +1299,12 @@
   }
  ],
  "stats": {
-  "n": 239,
-  "pnl": -17.07,
-  "winrate": 0.473,
-  "expectancy": -0.011,
-  "pf": 0.98,
-  "avg_win": 8.83,
+  "n": 240,
+  "pnl": 9.59,
+  "winrate": 0.475,
+  "expectancy": -0.005,
+  "pf": 1.01,
+  "avg_win": 8.99,
   "avg_loss": -8.12
  },
  "equity_curve": [

@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-14T16:44:50+00:00",
- "heartbeat": "2026-12-14T16:44:50+00:00",
+ "updated": "2026-12-14T16:55:41+00:00",
+ "heartbeat": "2026-12-14T16:55:41+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9974.46,
+  "equity": 9954.89,
   "last_equity": 9955.13,
-  "day_change": 19.33,
-  "total_change": -25.54
+  "day_change": -0.24,
+  "total_change": -45.11
  },
  "positions": [
   {
@@ -16,24 +16,8 @@
    "side": "long",
    "qty": 34,
    "entry": 45.18,
-   "current": 45.84,
-   "pl": 22.5
-  },
-  {
-   "symbol": "GOOG",
-   "side": "long",
-   "qty": 5,
-   "entry": 270.37,
-   "current": 267.31,
-   "pl": -15.3
-  },
-  {
-   "symbol": "GOOGL",
-   "side": "long",
-   "qty": 5,
-   "entry": 274.06,
-   "current": 271.08,
-   "pl": -14.9
+   "current": 45.69,
+   "pl": 17.4
   }
  ],
  "trades": [
@@ -85,19 +69,19 @@
    "side": "long",
    "day": "2026-12-14",
    "opened": "2026-12-14T14:50:26.418405+00:00",
-   "closed": null,
+   "closed": "2026-12-14T16:50:39.872738542+00:00",
    "entry": 270.37,
    "stop": 262.71,
    "target": 278.36,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 266.03,
+   "pnl": -21.71,
+   "r": -0.567,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "inverse_H&S neckline_break>268.75",
    "max_r": null,
    "key": "t243",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -106,19 +90,19 @@
    "side": "long",
    "day": "2026-12-14",
    "opened": "2026-12-14T14:50:25.782539+00:00",
-   "closed": null,
+   "closed": "2026-12-14T16:50:35.163334331+00:00",
    "entry": 274.06,
    "stop": 266.59,
    "target": 282.88,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 269.61,
+   "pnl": -22.25,
+   "r": -0.596,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "inverse_H&S neckline_break>272.51",
    "max_r": null,
    "key": "t242",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1299,13 +1283,13 @@
   }
  ],
  "stats": {
-  "n": 240,
-  "pnl": 9.59,
-  "winrate": 0.475,
-  "expectancy": -0.005,
-  "pf": 1.01,
+  "n": 242,
+  "pnl": -34.37,
+  "winrate": 0.471,
+  "expectancy": -0.01,
+  "pf": 0.97,
   "avg_win": 8.99,
-  "avg_loss": -8.12
+  "avg_loss": -8.34
  },
  "equity_curve": [
   {
@@ -1479,7 +1463,7 @@
  ],
  "funnel": {
   "day": "2026-12-14",
-  "setups": 53,
+  "setups": 57,
   "orders": 4,
   "filled": 4,
   "unfilled": 0,
@@ -1491,7 +1475,7 @@
    "skip-rr": 2,
    "skip-spread": 4,
    "skip-stale": 1,
-   "skip-vol": 34
+   "skip-vol": 38
   }
  },
  "funnel_days": [
@@ -1660,7 +1644,7 @@
   },
   {
    "day": "2026-12-14",
-   "setups": 53,
+   "setups": 57,
    "orders": 4,
    "filled": 4,
    "unfilled": 0,
@@ -1672,7 +1656,7 @@
     "skip-rr": 2,
     "skip-spread": 4,
     "skip-stale": 1,
-    "skip-vol": 34
+    "skip-vol": 38
    }
   }
  ],

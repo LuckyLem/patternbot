@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-14T15:08:36+00:00",
- "heartbeat": "2026-12-14T15:08:36+00:00",
+ "updated": "2026-12-14T15:19:35+00:00",
+ "heartbeat": "2026-12-14T15:19:35+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9952.94,
+  "equity": 9963.83,
   "last_equity": 9955.13,
-  "day_change": -2.19,
-  "total_change": -47.06
+  "day_change": 8.7,
+  "total_change": -36.17
  },
  "positions": [
   {
@@ -16,32 +16,32 @@
    "side": "short",
    "qty": 43,
    "entry": 45.32,
-   "current": 45.34,
-   "pl": -0.86
+   "current": 45.27,
+   "pl": 2.15
   },
   {
    "symbol": "BSX",
    "side": "long",
    "qty": 34,
    "entry": 45.18,
-   "current": 45.39,
-   "pl": 7.2
+   "current": 45.59,
+   "pl": 14.0
   },
   {
    "symbol": "GOOG",
    "side": "long",
    "qty": 5,
    "entry": 270.37,
-   "current": 269.55,
-   "pl": -4.12
+   "current": 269.57,
+   "pl": -4.0
   },
   {
    "symbol": "GOOGL",
    "side": "long",
    "qty": 5,
    "entry": 274.06,
-   "current": 273.28,
-   "pl": -3.9
+   "current": 273.36,
+   "pl": -3.5
   }
  ],
  "trades": [
@@ -61,7 +61,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "inverse_H&S neckline_break>44.88",
-   "max_r": 0.17,
+   "max_r": 0.38,
    "key": "t245",
    "detail": false,
    "ai_verdict": null
@@ -82,7 +82,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "desc_triangle break<45.32",
-   "max_r": 0.06,
+   "max_r": 0.35,
    "key": "t244",
    "detail": false,
    "ai_verdict": null
@@ -1487,7 +1487,7 @@
  ],
  "funnel": {
   "day": "2026-12-14",
-  "setups": 18,
+  "setups": 25,
   "orders": 4,
   "filled": 4,
   "unfilled": 0,
@@ -1495,9 +1495,11 @@
   "coverage_from": "2026-12-14T14:50:26.089561+00:00",
   "rejected": {
    "skip-chase": 5,
+   "skip-dup": 1,
    "skip-rr": 2,
-   "skip-spread": 3,
-   "skip-vol": 4
+   "skip-spread": 4,
+   "skip-stale": 1,
+   "skip-vol": 8
   }
  },
  "funnel_days": [
@@ -1666,7 +1668,7 @@
   },
   {
    "day": "2026-12-14",
-   "setups": 18,
+   "setups": 25,
    "orders": 4,
    "filled": 4,
    "unfilled": 0,
@@ -1674,9 +1676,11 @@
    "coverage_from": "2026-12-14T14:50:26.089561+00:00",
    "rejected": {
     "skip-chase": 5,
+    "skip-dup": 1,
     "skip-rr": 2,
-    "skip-spread": 3,
-    "skip-vol": 4
+    "skip-spread": 4,
+    "skip-stale": 1,
+    "skip-vol": 8
    }
   }
  ],

@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-14T16:02:32+00:00",
- "heartbeat": "2026-12-14T16:02:32+00:00",
+ "updated": "2026-12-14T16:12:46+00:00",
+ "heartbeat": "2026-12-14T16:12:46+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9971.84,
+  "equity": 9976.43,
   "last_equity": 9955.13,
-  "day_change": 16.71,
-  "total_change": -28.16
+  "day_change": 21.3,
+  "total_change": -23.57
  },
  "positions": [
   {
@@ -16,32 +16,32 @@
    "side": "short",
    "qty": 43,
    "entry": 45.32,
-   "current": 44.95,
-   "pl": 16.12
+   "current": 44.94,
+   "pl": 16.55
   },
   {
    "symbol": "BSX",
    "side": "long",
    "qty": 34,
    "entry": 45.18,
-   "current": 45.83,
-   "pl": 22.16
+   "current": 45.88,
+   "pl": 23.69
   },
   {
    "symbol": "GOOG",
    "side": "long",
    "qty": 5,
    "entry": 270.37,
-   "current": 268.11,
-   "pl": -11.32
+   "current": 268.38,
+   "pl": -9.95
   },
   {
    "symbol": "GOOGL",
    "side": "long",
    "qty": 5,
    "entry": 274.06,
-   "current": 271.99,
-   "pl": -10.38
+   "current": 272.26,
+   "pl": -9.0
   }
  ],
  "trades": [

@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-14T15:19:35+00:00",
- "heartbeat": "2026-12-14T15:19:35+00:00",
+ "updated": "2026-12-14T15:29:50+00:00",
+ "heartbeat": "2026-12-14T15:29:50+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9963.83,
+  "equity": 9976.52,
   "last_equity": 9955.13,
-  "day_change": 8.7,
-  "total_change": -36.17
+  "day_change": 21.39,
+  "total_change": -23.48
  },
  "positions": [
   {
@@ -16,32 +16,32 @@
    "side": "short",
    "qty": 43,
    "entry": 45.32,
-   "current": 45.27,
-   "pl": 2.15
+   "current": 45.17,
+   "pl": 6.45
   },
   {
    "symbol": "BSX",
    "side": "long",
    "qty": 34,
    "entry": 45.18,
-   "current": 45.59,
-   "pl": 14.0
+   "current": 45.92,
+   "pl": 25.39
   },
   {
    "symbol": "GOOG",
    "side": "long",
    "qty": 5,
    "entry": 270.37,
-   "current": 269.57,
-   "pl": -4.0
+   "current": 269.29,
+   "pl": -5.42
   },
   {
    "symbol": "GOOGL",
    "side": "long",
    "qty": 5,
    "entry": 274.06,
-   "current": 273.36,
-   "pl": -3.5
+   "current": 273.1,
+   "pl": -4.8
   }
  ],
  "trades": [
@@ -61,7 +61,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "inverse_H&S neckline_break>44.88",
-   "max_r": 0.38,
+   "max_r": 0.58,
    "key": "t245",
    "detail": false,
    "ai_verdict": null

@@ -1,0 +1,1583 @@
+{
+ "stand": "2026-12-15T16:40:10+01:00",
+ "hinweis": "Feste Regeln, kein Sprachmodell (was ein Name genau meint und ob zwei Namen dasselbe Muster sind, klärt erst LEX):\n* die Kategorien „Chart patterns“ und „Candlestick patterns“ der englischen Wikipedia: jede Seite ein Fund;\n* der Artikel „Chart pattern“: die nummerierten Listen (klassische, harmonische und Kerzenmuster);\n* der Artikel „Candlestick pattern“: der fett gesetzte Name am Anfang jeder Beschreibung in den Tabellen.\nZusammengelegt werden nur Schreibweisen desselben Namens (groß/klein, Klammerzusatz, „pattern“, Mehrzahl am Ende).\nReihenfolge für LEX: erst die Chartmuster (dafür ist die Werkbank gebaut), dann die harmonischen, dann die Kerzenmuster;\ninnerhalb davon die meisten Fundstellen zuerst, dann der Name. Rechteck und Doppelboden stehen schon in der Werkbank\n(Zustand „bekannt“). Ein Fund bleibt in der Liste, auch wenn er später aus Wikipedia verschwindet.",
+ "muster": [
+  {
+   "rang": 1,
+   "schluessel": "flag and pennant",
+   "name": "Flag and pennant",
+   "namen": [
+    "Flag and pennant patterns",
+    "Flag and Pennant"
+   ],
+   "familie": "chart",
+   "zustand": "neu",
+   "fundstellen": 2,
+   "quellen": [
+    {
+     "titel": "Flag and pennant patterns",
+     "url": "https://en.wikipedia.org/wiki/Flag_and_pennant_patterns",
+     "art": "Wikipedia-Seite"
+    },
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 2,
+   "schluessel": "head and shoulder",
+   "name": "Head and shoulders",
+   "namen": [
+    "Head and shoulders (chart pattern)",
+    "Head and Shoulders"
+   ],
+   "familie": "chart",
+   "zustand": "neu",
+   "fundstellen": 2,
+   "quellen": [
+    {
+     "titel": "Head and shoulders (chart pattern)",
+     "url": "https://en.wikipedia.org/wiki/Head_and_shoulders_%28chart_pattern%29",
+     "art": "Wikipedia-Seite"
+    },
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 3,
+   "schluessel": "triangle",
+   "name": "Triangle",
+   "namen": [
+    "Triangle (chart pattern)",
+    "Triangle"
+   ],
+   "familie": "chart",
+   "zustand": "neu",
+   "fundstellen": 2,
+   "quellen": [
+    {
+     "titel": "Triangle (chart pattern)",
+     "url": "https://en.wikipedia.org/wiki/Triangle_%28chart_pattern%29",
+     "art": "Wikipedia-Seite"
+    },
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 4,
+   "schluessel": "broadening top",
+   "name": "Broadening top",
+   "namen": [
+    "Broadening top"
+   ],
+   "familie": "chart",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Broadening top",
+     "url": "https://en.wikipedia.org/wiki/Broadening_top",
+     "art": "Wikipedia-Seite"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 5,
+   "schluessel": "channel",
+   "name": "Channel",
+   "namen": [
+    "Channel"
+   ],
+   "familie": "chart",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 6,
+   "schluessel": "cup and handle",
+   "name": "Cup and handle",
+   "namen": [
+    "Cup and handle"
+   ],
+   "familie": "chart",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Cup and handle",
+     "url": "https://en.wikipedia.org/wiki/Cup_and_handle",
+     "art": "Wikipedia-Seite"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 7,
+   "schluessel": "cup with handle",
+   "name": "Cup with Handle",
+   "namen": [
+    "Cup with Handle"
+   ],
+   "familie": "chart",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 8,
+   "schluessel": "double top and double bottom",
+   "name": "Double top and double bottom",
+   "namen": [
+    "Double top and double bottom"
+   ],
+   "familie": "chart",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Double top and double bottom",
+     "url": "https://en.wikipedia.org/wiki/Double_top_and_double_bottom",
+     "art": "Wikipedia-Seite"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 9,
+   "schluessel": "double top reversal",
+   "name": "Double Top Reversal",
+   "namen": [
+    "Double Top Reversal"
+   ],
+   "familie": "chart",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 10,
+   "schluessel": "gap",
+   "name": "Gap",
+   "namen": [
+    "Gap (chart pattern)"
+   ],
+   "familie": "chart",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Gap (chart pattern)",
+     "url": "https://en.wikipedia.org/wiki/Gap_%28chart_pattern%29",
+     "art": "Wikipedia-Seite"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 11,
+   "schluessel": "island reversal",
+   "name": "Island reversal",
+   "namen": [
+    "Island reversal"
+   ],
+   "familie": "chart",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Island reversal",
+     "url": "https://en.wikipedia.org/wiki/Island_reversal",
+     "art": "Wikipedia-Seite"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 12,
+   "schluessel": "key reversal bar",
+   "name": "Key Reversal Bar",
+   "namen": [
+    "Key Reversal Bar"
+   ],
+   "familie": "chart",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 13,
+   "schluessel": "triple bottom reversal",
+   "name": "Triple Bottom Reversal",
+   "namen": [
+    "Triple Bottom Reversal"
+   ],
+   "familie": "chart",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 14,
+   "schluessel": "triple top and triple bottom",
+   "name": "Triple top and triple bottom",
+   "namen": [
+    "Triple top and triple bottom"
+   ],
+   "familie": "chart",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Triple top and triple bottom",
+     "url": "https://en.wikipedia.org/wiki/Triple_top_and_triple_bottom",
+     "art": "Wikipedia-Seite"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 15,
+   "schluessel": "triple top reversal",
+   "name": "Triple Top Reversal",
+   "namen": [
+    "Triple Top Reversal"
+   ],
+   "familie": "chart",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 16,
+   "schluessel": "wedge",
+   "name": "Wedge",
+   "namen": [
+    "Wedge pattern"
+   ],
+   "familie": "chart",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Wedge pattern",
+     "url": "https://en.wikipedia.org/wiki/Wedge_pattern",
+     "art": "Wikipedia-Seite"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 17,
+   "schluessel": "3 drive",
+   "name": "3 Drives",
+   "namen": [
+    "3 Drives"
+   ],
+   "familie": "harmonisch",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 18,
+   "schluessel": "5 0",
+   "name": "5-0",
+   "namen": [
+    "5-0"
+   ],
+   "familie": "harmonisch",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 19,
+   "schluessel": "ab=cd",
+   "name": "AB=CD",
+   "namen": [
+    "AB=CD"
+   ],
+   "familie": "harmonisch",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 20,
+   "schluessel": "bat",
+   "name": "Bat",
+   "namen": [
+    "Bat"
+   ],
+   "familie": "harmonisch",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 21,
+   "schluessel": "butterfly",
+   "name": "Butterfly",
+   "namen": [
+    "Butterfly"
+   ],
+   "familie": "harmonisch",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 22,
+   "schluessel": "crab",
+   "name": "Crab",
+   "namen": [
+    "Crab"
+   ],
+   "familie": "harmonisch",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 23,
+   "schluessel": "deep crab",
+   "name": "Deep Crab",
+   "namen": [
+    "Deep Crab"
+   ],
+   "familie": "harmonisch",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 24,
+   "schluessel": "gartley",
+   "name": "Gartley",
+   "namen": [
+    "Gartley"
+   ],
+   "familie": "harmonisch",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 25,
+   "schluessel": "shark",
+   "name": "Shark",
+   "namen": [
+    "Shark"
+   ],
+   "familie": "harmonisch",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 26,
+   "schluessel": "doji",
+   "name": "Doji",
+   "namen": [
+    "Doji"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 3,
+   "quellen": [
+    {
+     "titel": "Doji",
+     "url": "https://en.wikipedia.org/wiki/Doji",
+     "art": "Wikipedia-Seite"
+    },
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    },
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 27,
+   "schluessel": "evening doji star",
+   "name": "Evening doji star",
+   "namen": [
+    "Evening doji star",
+    "Evening Doji Star"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 2,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    },
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 28,
+   "schluessel": "morning doji star",
+   "name": "Morning doji star",
+   "namen": [
+    "Morning doji star",
+    "Morning Doji Star"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 2,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    },
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 29,
+   "schluessel": "morning star",
+   "name": "Morning star",
+   "namen": [
+    "Morning star (candlestick pattern)",
+    "Morning Star"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 2,
+   "quellen": [
+    {
+     "titel": "Morning star (candlestick pattern)",
+     "url": "https://en.wikipedia.org/wiki/Morning_star_%28candlestick_pattern%29",
+     "art": "Wikipedia-Seite"
+    },
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 30,
+   "schluessel": "three black crow",
+   "name": "Three black crows",
+   "namen": [
+    "Three black crows"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 2,
+   "quellen": [
+    {
+     "titel": "Three black crows",
+     "url": "https://en.wikipedia.org/wiki/Three_black_crows",
+     "art": "Wikipedia-Seite"
+    },
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 31,
+   "schluessel": "three white soldier",
+   "name": "Three white soldiers",
+   "namen": [
+    "Three white soldiers",
+    "Three White Soldiers"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 2,
+   "quellen": [
+    {
+     "titel": "Three white soldiers",
+     "url": "https://en.wikipedia.org/wiki/Three_white_soldiers",
+     "art": "Wikipedia-Seite"
+    },
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 32,
+   "schluessel": "tweezer bottom",
+   "name": "Tweezer bottom",
+   "namen": [
+    "Tweezer bottom",
+    "Tweezer Bottoms"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 2,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    },
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 33,
+   "schluessel": "tweezer top",
+   "name": "Tweezer top",
+   "namen": [
+    "Tweezer top",
+    "Tweezer Tops"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 2,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    },
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 34,
+   "schluessel": "bearish 3 method formation",
+   "name": "Bearish 3-Method Formation",
+   "namen": [
+    "Bearish 3-Method Formation"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 35,
+   "schluessel": "bearish harami",
+   "name": "Bearish Harami",
+   "namen": [
+    "Bearish Harami"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 36,
+   "schluessel": "bearish harami cross",
+   "name": "Bearish Harami Cross",
+   "namen": [
+    "Bearish Harami Cross"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 37,
+   "schluessel": "big black candle",
+   "name": "Big Black Candle",
+   "namen": [
+    "Big Black Candle"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 38,
+   "schluessel": "big white candle",
+   "name": "Big White Candle",
+   "namen": [
+    "Big White Candle"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 39,
+   "schluessel": "black body",
+   "name": "Black Body",
+   "namen": [
+    "Black Body"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 40,
+   "schluessel": "bullish 3 method formation",
+   "name": "Bullish 3-Method Formation",
+   "namen": [
+    "Bullish 3-Method Formation"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 41,
+   "schluessel": "bullish harami",
+   "name": "Bullish Harami",
+   "namen": [
+    "Bullish Harami"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 42,
+   "schluessel": "bullish harami cross",
+   "name": "Bullish Harami Cross",
+   "namen": [
+    "Bullish Harami Cross"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 43,
+   "schluessel": "dark cloud cover",
+   "name": "Dark Cloud Cover",
+   "namen": [
+    "Dark Cloud Cover"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 44,
+   "schluessel": "darth maul",
+   "name": "Darth Maul",
+   "namen": [
+    "Darth Maul"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 45,
+   "schluessel": "doji star",
+   "name": "Doji Star",
+   "namen": [
+    "Doji Star"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 46,
+   "schluessel": "dragonfly doji",
+   "name": "Dragonfly Doji",
+   "namen": [
+    "Dragonfly Doji"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 47,
+   "schluessel": "engulfing",
+   "name": "Engulfing",
+   "namen": [
+    "Engulfing"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 48,
+   "schluessel": "engulfing bearish line",
+   "name": "Engulfing Bearish Line",
+   "namen": [
+    "Engulfing Bearish Line"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 49,
+   "schluessel": "engulfing bullish",
+   "name": "Engulfing Bullish",
+   "namen": [
+    "Engulfing Bullish"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 50,
+   "schluessel": "evening star",
+   "name": "Evening Star",
+   "namen": [
+    "Evening Star"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 51,
+   "schluessel": "falling window",
+   "name": "Falling Window",
+   "namen": [
+    "Falling Window"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 52,
+   "schluessel": "gravestone doji",
+   "name": "Gravestone Doji",
+   "namen": [
+    "Gravestone Doji"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 53,
+   "schluessel": "hammer",
+   "name": "Hammer",
+   "namen": [
+    "Hammer"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 54,
+   "schluessel": "hanging man",
+   "name": "Hanging Man",
+   "namen": [
+    "Hanging Man"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 55,
+   "schluessel": "harami",
+   "name": "Harami",
+   "namen": [
+    "Harami (candlestick pattern)"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Harami (candlestick pattern)",
+     "url": "https://en.wikipedia.org/wiki/Harami_%28candlestick_pattern%29",
+     "art": "Wikipedia-Seite"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 56,
+   "schluessel": "hikkake",
+   "name": "Hikkake",
+   "namen": [
+    "Hikkake pattern"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Hikkake pattern",
+     "url": "https://en.wikipedia.org/wiki/Hikkake_pattern",
+     "art": "Wikipedia-Seite"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 57,
+   "schluessel": "hogscraper candlestick",
+   "name": "Hogscraper candlestick",
+   "namen": [
+    "Hogscraper candlestick"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Hogscraper candlestick",
+     "url": "https://en.wikipedia.org/wiki/Hogscraper_candlestick",
+     "art": "Wikipedia-Seite"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 58,
+   "schluessel": "inside bar",
+   "name": "Inside bar",
+   "namen": [
+    "Inside bar"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 59,
+   "schluessel": "inverted hammer",
+   "name": "Inverted Hammer",
+   "namen": [
+    "Inverted Hammer"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 60,
+   "schluessel": "judas candle",
+   "name": "Judas Candle",
+   "namen": [
+    "Judas Candle"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 61,
+   "schluessel": "long lower shadow",
+   "name": "Long Lower Shadow",
+   "namen": [
+    "Long Lower Shadow"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 62,
+   "schluessel": "long upper shadow",
+   "name": "Long Upper Shadow",
+   "namen": [
+    "Long Upper Shadow"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 63,
+   "schluessel": "long legged doji",
+   "name": "Long-Legged Doji",
+   "namen": [
+    "Long-Legged Doji"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 64,
+   "schluessel": "marubozu",
+   "name": "Marubozu",
+   "namen": [
+    "Marubozu"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 65,
+   "schluessel": "on neckline",
+   "name": "On Neckline",
+   "namen": [
+    "On Neckline"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 66,
+   "schluessel": "piercing line",
+   "name": "Piercing Line",
+   "namen": [
+    "Piercing Line"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 67,
+   "schluessel": "pin bar",
+   "name": "Pin bar",
+   "namen": [
+    "Pin bar"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 68,
+   "schluessel": "rising window",
+   "name": "Rising Window",
+   "namen": [
+    "Rising Window"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 69,
+   "schluessel": "shaven bottom",
+   "name": "Shaven Bottom",
+   "namen": [
+    "Shaven Bottom"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 70,
+   "schluessel": "shaven head",
+   "name": "Shaven Head",
+   "namen": [
+    "Shaven Head"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 71,
+   "schluessel": "shooting star",
+   "name": "Shooting Star",
+   "namen": [
+    "Shooting Star"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 72,
+   "schluessel": "spinning top",
+   "name": "Spinning Top",
+   "namen": [
+    "Spinning Top"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 73,
+   "schluessel": "white body",
+   "name": "White Body",
+   "namen": [
+    "White Body"
+   ],
+   "familie": "kerze",
+   "zustand": "neu",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Candlestick pattern",
+     "url": "https://en.wikipedia.org/wiki/Candlestick_pattern",
+     "art": "Wikipedia-Tabelle"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": null
+  },
+  {
+   "rang": 74,
+   "schluessel": "double bottom reversal",
+   "name": "Double Bottom Reversal",
+   "namen": [
+    "Double Bottom Reversal"
+   ],
+   "familie": "chart",
+   "zustand": "bekannt",
+   "fundstellen": 1,
+   "quellen": [
+    {
+     "titel": "Chart pattern",
+     "url": "https://en.wikipedia.org/wiki/Chart_pattern",
+     "art": "Wikipedia-Liste"
+    }
+   ],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": "ist der Doppelboden der Werkbank"
+  },
+  {
+   "rang": 75,
+   "schluessel": "doppelboden",
+   "name": "Doppelboden",
+   "namen": [
+    "Doppelboden"
+   ],
+   "familie": "chart",
+   "zustand": "bekannt",
+   "fundstellen": 0,
+   "quellen": [],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": "in der Werkbank (Doppelboden)"
+  },
+  {
+   "rang": 76,
+   "schluessel": "rechteck",
+   "name": "Rechteck",
+   "namen": [
+    "Rechteck"
+   ],
+   "familie": "chart",
+   "zustand": "bekannt",
+   "fundstellen": 0,
+   "quellen": [],
+   "gefunden": "2026-12-15T16:31:43+01:00",
+   "bemerkung": "in der Werkbank (Rechteck v1)"
+  }
+ ]
+}

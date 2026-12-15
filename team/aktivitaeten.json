@@ -1,6 +1,30 @@
 {
- "stand": "2026-12-15T15:40:10+01:00",
+ "stand": "2026-12-15T16:40:10+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-15T16:31:45+01:00",
+   "mitarbeiter": "SCOUT",
+   "art": "info",
+   "text": "Musternamen suchen und die Musterliste führen: 73 neue Musternamen; Liste 76, davon 73 offen für LEX"
+  },
+  {
+   "zeit": "2026-12-15T16:31:45+01:00",
+   "mitarbeiter": "SCOUT",
+   "art": "info",
+   "text": "73 neue Musternamen, Liste jetzt 76"
+  },
+  {
+   "zeit": "2026-12-15T16:31:43+01:00",
+   "mitarbeiter": "GUARD",
+   "art": "info",
+   "text": "Pflichttests des neuen Codes: alle 4 Testgruppen grün"
+  },
+  {
+   "zeit": "2026-12-15T16:30:10+01:00",
+   "mitarbeiter": "GUARD",
+   "art": "info",
+   "text": "Rechte, Sperren und Speicher prüfen: alles in Ordnung (Code ca2d4fcc6004, neuer Code ca2d4fcc6004)"
+  },
   {
    "zeit": "2026-12-15T07:40:15+01:00",
    "mitarbeiter": "AUDIT",

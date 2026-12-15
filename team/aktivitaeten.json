@@ -1,6 +1,36 @@
 {
- "stand": "2026-12-15T21:40:12+01:00",
+ "stand": "2026-12-15T23:10:50+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-15T23:10:49+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "info",
+   "text": "Tagesbericht: Tagesbericht Di 15.12.2026 geschrieben"
+  },
+  {
+   "zeit": "2026-12-15T23:10:47+01:00",
+   "mitarbeiter": "QUANT",
+   "art": "info",
+   "text": "Baukasten-Nachweis: Doppelboden aus der Beschreibung = Modul?: bestanden: 42.567 Muster, 30.365 von 30.365 Trades gleich, 40 Min."
+  },
+  {
+   "zeit": "2026-12-15T22:30:31+01:00",
+   "mitarbeiter": "PIXEL",
+   "art": "info",
+   "text": "Bilder im Moment der Entscheidung bauen: 129 Bilder gebaut, Hash geprüft"
+  },
+  {
+   "zeit": "2026-12-15T22:30:24+01:00",
+   "mitarbeiter": "RADAR",
+   "art": "info",
+   "text": "Muster auf frischen Kursen suchen: 1 Handelstag(e) 2026-12-14 bis 2026-12-14: 99 Kandidaten intraday, 30 auf Tageskerzen; gesamt 7410"
+  },
+  {
+   "zeit": "2026-12-15T22:22:35+01:00",
+   "mitarbeiter": "DATA",
+   "art": "info",
+   "text": "Frische Kurse ab Oktober 2026 laden: frische Kurse bis 2026-12-14: Tageskerzen für 1454 Werte, 51 neue Tage 1-Min (die 50 und SPY)"
+  },
   {
    "zeit": "2026-12-15T17:02:16+01:00",
    "mitarbeiter": "GUARD",

@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-15T15:56:42+00:00",
- "heartbeat": "2026-12-15T15:56:42+00:00",
+ "updated": "2026-12-15T16:07:39+00:00",
+ "heartbeat": "2026-12-15T16:07:39+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9946.79,
+  "equity": 9919.58,
   "last_equity": 9955.02,
-  "day_change": -8.23,
-  "total_change": -53.21
+  "day_change": -35.44,
+  "total_change": -80.42
  },
  "positions": [
   {
@@ -16,24 +16,24 @@
    "side": "short",
    "qty": 3,
    "entry": 406.96,
-   "current": 409.48,
-   "pl": -7.57
+   "current": 412.24,
+   "pl": -15.85
   },
   {
    "symbol": "HCA",
    "side": "short",
    "qty": 4,
    "entry": 474.73,
-   "current": 471.16,
-   "pl": 14.28
+   "current": 471.82,
+   "pl": 11.64
   },
   {
    "symbol": "MU",
    "side": "short",
    "qty": 2,
    "entry": 757.24,
-   "current": 764.71,
-   "pl": -14.94
+   "current": 772.86,
+   "pl": -31.23
   }
  ],
  "trades": [
@@ -53,7 +53,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "H&S neckline_break<475.83",
-   "max_r": 0.45,
+   "max_r": 0.55,
    "key": "t248",
    "detail": false,
    "ai_verdict": null
@@ -1475,7 +1475,7 @@
  ],
  "funnel": {
   "day": "2026-12-15",
-  "setups": 44,
+  "setups": 49,
   "orders": 3,
   "filled": 3,
   "unfilled": 0,
@@ -1484,7 +1484,7 @@
   "rejected": {
    "skip-rs": 1,
    "skip-spread": 2,
-   "skip-vol": 38
+   "skip-vol": 43
   }
  },
  "funnel_days": [
@@ -1653,7 +1653,7 @@
   },
   {
    "day": "2026-12-15",
-   "setups": 44,
+   "setups": 49,
    "orders": 3,
    "filled": 3,
    "unfilled": 0,
@@ -1662,7 +1662,7 @@
    "rejected": {
     "skip-rs": 1,
     "skip-spread": 2,
-    "skip-vol": 38
+    "skip-vol": 43
    }
   }
  ],

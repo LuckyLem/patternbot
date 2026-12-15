@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-15T15:46:29+00:00",
- "heartbeat": "2026-12-15T15:46:29+00:00",
+ "updated": "2026-12-15T15:56:42+00:00",
+ "heartbeat": "2026-12-15T15:56:42+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9946.65,
+  "equity": 9946.79,
   "last_equity": 9955.02,
-  "day_change": -8.37,
-  "total_change": -53.35
+  "day_change": -8.23,
+  "total_change": -53.21
  },
  "positions": [
   {
@@ -16,24 +16,24 @@
    "side": "short",
    "qty": 3,
    "entry": 406.96,
-   "current": 408.89,
-   "pl": -5.81
+   "current": 409.48,
+   "pl": -7.57
   },
   {
    "symbol": "HCA",
    "side": "short",
    "qty": 4,
    "entry": 474.73,
-   "current": 473.06,
-   "pl": 6.66
+   "current": 471.16,
+   "pl": 14.28
   },
   {
    "symbol": "MU",
    "side": "short",
    "qty": 2,
    "entry": 757.24,
-   "current": 761.85,
-   "pl": -9.22
+   "current": 764.71,
+   "pl": -14.94
   }
  ],
  "trades": [
@@ -53,7 +53,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "H&S neckline_break<475.83",
-   "max_r": 0.27,
+   "max_r": 0.45,
    "key": "t248",
    "detail": false,
    "ai_verdict": null

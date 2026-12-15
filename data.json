@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-15T16:18:32+00:00",
- "heartbeat": "2026-12-15T16:18:32+00:00",
+ "updated": "2026-12-15T16:28:43+00:00",
+ "heartbeat": "2026-12-15T16:28:43+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9923.19,
+  "equity": 9916.89,
   "last_equity": 9955.02,
-  "day_change": -31.83,
-  "total_change": -76.81
+  "day_change": -38.13,
+  "total_change": -83.11
  },
  "positions": [
   {
@@ -16,24 +16,24 @@
    "side": "short",
    "qty": 3,
    "entry": 406.96,
-   "current": 412.48,
-   "pl": -16.57
+   "current": 413.82,
+   "pl": -20.59
   },
   {
    "symbol": "HCA",
    "side": "short",
    "qty": 4,
    "entry": 474.73,
-   "current": 471.76,
-   "pl": 11.88
+   "current": 471.42,
+   "pl": 13.24
   },
   {
    "symbol": "MU",
    "side": "short",
    "qty": 2,
    "entry": 757.24,
-   "current": 770.69,
-   "pl": -26.9
+   "current": 772.63,
+   "pl": -30.78
   }
  ],
  "trades": [

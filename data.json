@@ -1,25 +1,16 @@
 {
  "version": 1,
- "updated": "2026-12-16T17:24:30+00:00",
- "heartbeat": "2026-12-16T17:24:30+00:00",
+ "updated": "2026-12-16T17:34:33+00:00",
+ "heartbeat": "2026-12-16T17:34:33+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9880.86,
+  "equity": 9881.41,
   "last_equity": 9933.79,
-  "day_change": -52.93,
-  "total_change": -119.14
+  "day_change": -52.38,
+  "total_change": -118.59
  },
- "positions": [
-  {
-   "symbol": "MSFT",
-   "side": "short",
-   "qty": 4,
-   "entry": 420.05,
-   "current": 423.56,
-   "pl": -14.03
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "symbol": "MSFT",
@@ -27,19 +18,19 @@
    "side": "short",
    "day": "2026-12-16",
    "opened": "2026-12-16T15:30:34.671481+00:00",
-   "closed": null,
+   "closed": "2026-12-16T17:31:31.040589679+00:00",
    "entry": 420.05,
    "stop": 428.81,
    "target": 406.77,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 423.42,
+   "pnl": -13.48,
+   "r": -0.385,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "rectangle break<421.46",
    "max_r": 0.14,
    "key": "t254",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1283,13 +1274,13 @@
   }
  ],
  "stats": {
-  "n": 251,
-  "pnl": -77.02,
-  "winrate": 0.466,
-  "expectancy": -0.014,
-  "pf": 0.93,
+  "n": 252,
+  "pnl": -90.5,
+  "winrate": 0.464,
+  "expectancy": -0.015,
+  "pf": 0.92,
   "avg_win": 9.18,
-  "avg_loss": -8.65
+  "avg_loss": -8.69
  },
  "equity_curve": [
   {
@@ -1463,7 +1454,7 @@
  ],
  "funnel": {
   "day": "2026-12-16",
-  "setups": 66,
+  "setups": 71,
   "orders": 5,
   "filled": 5,
   "unfilled": 0,
@@ -1475,7 +1466,7 @@
    "skip-maxopen": 18,
    "skip-rs": 6,
    "skip-spread": 8,
-   "skip-vol": 23
+   "skip-vol": 28
   }
  },
  "funnel_days": [
@@ -1644,7 +1635,7 @@
   },
   {
    "day": "2026-12-16",
-   "setups": 66,
+   "setups": 71,
    "orders": 5,
    "filled": 5,
    "unfilled": 0,
@@ -1656,7 +1647,7 @@
     "skip-maxopen": 18,
     "skip-rs": 6,
     "skip-spread": 8,
-    "skip-vol": 23
+    "skip-vol": 28
    }
   }
  ],

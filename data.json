@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-16T15:07:36+00:00",
- "heartbeat": "2026-12-16T15:07:36+00:00",
+ "updated": "2026-12-16T15:18:32+00:00",
+ "heartbeat": "2026-12-16T15:18:32+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9927.72,
+  "equity": 9914.41,
   "last_equity": 9933.79,
-  "day_change": -6.07,
-  "total_change": -72.28
+  "day_change": -19.38,
+  "total_change": -85.59
  },
  "positions": [
   {
@@ -16,32 +16,32 @@
    "side": "short",
    "qty": 10,
    "entry": 191.08,
-   "current": 190.64,
-   "pl": 4.4
+   "current": 190.96,
+   "pl": 1.25
   },
   {
    "symbol": "GOOG",
    "side": "short",
    "qty": 7,
    "entry": 258.4,
-   "current": 257.89,
-   "pl": 3.55
+   "current": 258.83,
+   "pl": -3.0
   },
   {
    "symbol": "JNJ",
    "side": "short",
    "qty": 7,
    "entry": 253.34,
-   "current": 254.63,
-   "pl": -9.03
+   "current": 254.59,
+   "pl": -8.71
   },
   {
    "symbol": "SYK",
    "side": "short",
    "qty": 6,
    "entry": 289.91,
-   "current": 290.74,
-   "pl": -4.98
+   "current": 291.39,
+   "pl": -8.91
   }
  ],
  "trades": [
@@ -82,7 +82,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break<191.34",
-   "max_r": 0.12,
+   "max_r": 0.13,
    "key": "t252",
    "detail": false,
    "ai_verdict": null
@@ -1487,7 +1487,7 @@
  ],
  "funnel": {
   "day": "2026-12-16",
-  "setups": 34,
+  "setups": 37,
   "orders": 4,
   "filled": 4,
   "unfilled": 0,
@@ -1497,8 +1497,8 @@
    "skip-chase": 5,
    "skip-dup": 1,
    "skip-rs": 6,
-   "skip-spread": 7,
-   "skip-vol": 11
+   "skip-spread": 8,
+   "skip-vol": 13
   }
  },
  "funnel_days": [
@@ -1667,7 +1667,7 @@
   },
   {
    "day": "2026-12-16",
-   "setups": 34,
+   "setups": 37,
    "orders": 4,
    "filled": 4,
    "unfilled": 0,
@@ -1677,8 +1677,8 @@
     "skip-chase": 5,
     "skip-dup": 1,
     "skip-rs": 6,
-    "skip-spread": 7,
-    "skip-vol": 11
+    "skip-spread": 8,
+    "skip-vol": 13
    }
   }
  ],

@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-16T15:59:40+00:00",
- "heartbeat": "2026-12-16T15:59:40+00:00",
+ "updated": "2026-12-16T16:09:42+00:00",
+ "heartbeat": "2026-12-16T16:09:42+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9921.7,
+  "equity": 9933.31,
   "last_equity": 9933.79,
-  "day_change": -12.09,
-  "total_change": -78.3
+  "day_change": -0.48,
+  "total_change": -66.69
  },
  "positions": [
   {
@@ -16,40 +16,40 @@
    "side": "short",
    "qty": 10,
    "entry": 191.08,
-   "current": 191.29,
-   "pl": -2.1
+   "current": 191.36,
+   "pl": -2.8
   },
   {
    "symbol": "GOOG",
    "side": "short",
    "qty": 7,
    "entry": 258.4,
-   "current": 257.29,
-   "pl": 7.78
+   "current": 256.84,
+   "pl": 10.93
   },
   {
    "symbol": "JNJ",
    "side": "short",
    "qty": 7,
    "entry": 253.34,
-   "current": 255.5,
-   "pl": -15.12
+   "current": 254.81,
+   "pl": -10.29
   },
   {
    "symbol": "MSFT",
    "side": "short",
    "qty": 4,
    "entry": 420.05,
-   "current": 420.0,
-   "pl": 0.2
+   "current": 419.3,
+   "pl": 3.0
   },
   {
    "symbol": "SYK",
    "side": "short",
    "qty": 6,
    "entry": 289.91,
-   "current": 290.38,
-   "pl": -2.85
+   "current": 290.1,
+   "pl": -1.11
   }
  ],
  "trades": [
@@ -153,7 +153,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break<258.81",
-   "max_r": 0.44,
+   "max_r": 0.54,
    "key": "t250",
    "detail": false,
    "ai_verdict": null
@@ -1495,7 +1495,7 @@
  ],
  "funnel": {
   "day": "2026-12-16",
-  "setups": 43,
+  "setups": 47,
   "orders": 5,
   "filled": 5,
   "unfilled": 0,
@@ -1504,7 +1504,7 @@
   "rejected": {
    "skip-chase": 5,
    "skip-dup": 1,
-   "skip-maxopen": 5,
+   "skip-maxopen": 9,
    "skip-rs": 6,
    "skip-spread": 8,
    "skip-vol": 13
@@ -1676,7 +1676,7 @@
   },
   {
    "day": "2026-12-16",
-   "setups": 43,
+   "setups": 47,
    "orders": 5,
    "filled": 5,
    "unfilled": 0,
@@ -1685,7 +1685,7 @@
    "rejected": {
     "skip-chase": 5,
     "skip-dup": 1,
-    "skip-maxopen": 5,
+    "skip-maxopen": 9,
     "skip-rs": 6,
     "skip-spread": 8,
     "skip-vol": 13

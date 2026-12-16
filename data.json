@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-16T15:38:40+00:00",
- "heartbeat": "2026-12-16T15:38:40+00:00",
+ "updated": "2026-12-16T15:49:35+00:00",
+ "heartbeat": "2026-12-16T15:49:35+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9919.69,
+  "equity": 9931.64,
   "last_equity": 9933.79,
-  "day_change": -14.1,
-  "total_change": -80.31
+  "day_change": -2.15,
+  "total_change": -68.36
  },
  "positions": [
   {
@@ -16,40 +16,40 @@
    "side": "short",
    "qty": 10,
    "entry": 191.08,
-   "current": 191.02,
-   "pl": 0.6
+   "current": 191.0,
+   "pl": 0.8
   },
   {
    "symbol": "GOOG",
    "side": "short",
    "qty": 7,
    "entry": 258.4,
-   "current": 257.0,
-   "pl": 9.78
+   "current": 256.58,
+   "pl": 12.75
   },
   {
    "symbol": "JNJ",
    "side": "short",
    "qty": 7,
    "entry": 253.34,
-   "current": 255.45,
-   "pl": -14.77
+   "current": 255.52,
+   "pl": -15.26
   },
   {
    "symbol": "MSFT",
    "side": "short",
    "qty": 4,
    "entry": 420.05,
-   "current": 420.94,
-   "pl": -3.58
+   "current": 419.35,
+   "pl": 2.8
   },
   {
    "symbol": "SYK",
    "side": "short",
    "qty": 6,
    "entry": 289.91,
-   "current": 290.94,
-   "pl": -6.16
+   "current": 290.45,
+   "pl": -3.24
   }
  ],
  "trades": [
@@ -69,7 +69,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break<421.46",
-   "max_r": null,
+   "max_r": 0.08,
    "key": "t254",
    "detail": false,
    "ai_verdict": null
@@ -153,7 +153,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break<258.81",
-   "max_r": 0.33,
+   "max_r": 0.44,
    "key": "t250",
    "detail": false,
    "ai_verdict": null
@@ -1495,7 +1495,7 @@
  ],
  "funnel": {
   "day": "2026-12-16",
-  "setups": 39,
+  "setups": 43,
   "orders": 5,
   "filled": 5,
   "unfilled": 0,
@@ -1504,7 +1504,7 @@
   "rejected": {
    "skip-chase": 5,
    "skip-dup": 1,
-   "skip-maxopen": 1,
+   "skip-maxopen": 5,
    "skip-rs": 6,
    "skip-spread": 8,
    "skip-vol": 13
@@ -1676,7 +1676,7 @@
   },
   {
    "day": "2026-12-16",
-   "setups": 39,
+   "setups": 43,
    "orders": 5,
    "filled": 5,
    "unfilled": 0,
@@ -1685,7 +1685,7 @@
    "rejected": {
     "skip-chase": 5,
     "skip-dup": 1,
-    "skip-maxopen": 1,
+    "skip-maxopen": 5,
     "skip-rs": 6,
     "skip-spread": 8,
     "skip-vol": 13

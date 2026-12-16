@@ -1,34 +1,92 @@
 {
  "version": 1,
- "updated": "2026-12-16T14:57:20+00:00",
- "heartbeat": "2026-12-16T14:57:20+00:00",
+ "updated": "2026-12-16T15:07:36+00:00",
+ "heartbeat": "2026-12-16T15:07:36+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9940.83,
+  "equity": 9927.72,
   "last_equity": 9933.79,
-  "day_change": 7.04,
-  "total_change": -59.17
+  "day_change": -6.07,
+  "total_change": -72.28
  },
  "positions": [
+  {
+   "symbol": "CVX",
+   "side": "short",
+   "qty": 10,
+   "entry": 191.08,
+   "current": 190.64,
+   "pl": 4.4
+  },
   {
    "symbol": "GOOG",
    "side": "short",
    "qty": 7,
    "entry": 258.4,
-   "current": 257.47,
-   "pl": 6.55
+   "current": 257.89,
+   "pl": 3.55
   },
   {
    "symbol": "JNJ",
    "side": "short",
    "qty": 7,
    "entry": 253.34,
-   "current": 253.27,
-   "pl": 0.49
+   "current": 254.63,
+   "pl": -9.03
+  },
+  {
+   "symbol": "SYK",
+   "side": "short",
+   "qty": 6,
+   "entry": 289.91,
+   "current": 290.74,
+   "pl": -4.98
   }
  ],
  "trades": [
+  {
+   "symbol": "SYK",
+   "pattern": "DescendingTriangle",
+   "side": "short",
+   "day": "2026-12-16",
+   "opened": "2026-12-16T15:00:36.107380+00:00",
+   "closed": null,
+   "entry": 289.91,
+   "stop": 293.28,
+   "target": 286.01,
+   "exit": null,
+   "pnl": null,
+   "r": null,
+   "status": "open",
+   "exit_source": null,
+   "reason": "desc_triangle break<291.26",
+   "max_r": 0.02,
+   "key": "t253",
+   "detail": false,
+   "ai_verdict": null
+  },
+  {
+   "symbol": "CVX",
+   "pattern": "Rectangle",
+   "side": "short",
+   "day": "2026-12-16",
+   "opened": "2026-12-16T15:00:33.711600+00:00",
+   "closed": null,
+   "entry": 191.08,
+   "stop": 194.61,
+   "target": 184.79,
+   "exit": null,
+   "pnl": null,
+   "r": null,
+   "status": "open",
+   "exit_source": null,
+   "reason": "rectangle break<191.34",
+   "max_r": 0.12,
+   "key": "t252",
+   "detail": false,
+   "ai_verdict": null
+  },
   {
    "symbol": "JNJ",
    "pattern": "Rectangle",
@@ -66,7 +124,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break<258.81",
-   "max_r": 0.23,
+   "max_r": 0.31,
    "key": "t250",
    "detail": false,
    "ai_verdict": null
@@ -1246,48 +1304,6 @@
    "key": "t194",
    "detail": true,
    "ai_verdict": null
-  },
-  {
-   "symbol": "IR",
-   "pattern": "AscendingTriangle",
-   "side": "long",
-   "day": "2026-11-30",
-   "opened": "2026-11-30T16:15:29.541586+00:00",
-   "closed": "2026-11-30T18:16:27.786237263+00:00",
-   "entry": 85.77,
-   "stop": 84.43,
-   "target": 88.4,
-   "exit": 86.12,
-   "pnl": 8.05,
-   "r": 0.26,
-   "status": "closed",
-   "exit_source": "time_stop",
-   "reason": "asc_triangle break>85.67",
-   "max_r": 0.49,
-   "key": "t193",
-   "detail": true,
-   "ai_verdict": null
-  },
-  {
-   "symbol": "NOW",
-   "pattern": "HeadShouldersTop",
-   "side": "short",
-   "day": "2026-11-30",
-   "opened": "2026-11-30T14:50:25.721523+00:00",
-   "closed": "2026-11-30T16:50:33.619435657+00:00",
-   "entry": 90.81,
-   "stop": 93.25,
-   "target": 88.34,
-   "exit": 90.85,
-   "pnl": -0.72,
-   "r": -0.016,
-   "status": "closed",
-   "exit_source": "time_stop",
-   "reason": "H&S neckline_break<91.44",
-   "max_r": 0.33,
-   "key": "t192",
-   "detail": true,
-   "ai_verdict": null
   }
  ],
  "stats": {
@@ -1471,17 +1487,18 @@
  ],
  "funnel": {
   "day": "2026-12-16",
-  "setups": 21,
-  "orders": 2,
-  "filled": 2,
+  "setups": 34,
+  "orders": 4,
+  "filled": 4,
   "unfilled": 0,
-  "traded": 2,
+  "traded": 4,
   "coverage_from": "2026-12-16T14:50:16.662347+00:00",
   "rejected": {
-   "skip-chase": 4,
-   "skip-rs": 4,
-   "skip-spread": 2,
-   "skip-vol": 9
+   "skip-chase": 5,
+   "skip-dup": 1,
+   "skip-rs": 6,
+   "skip-spread": 7,
+   "skip-vol": 11
   }
  },
  "funnel_days": [
@@ -1650,17 +1667,18 @@
   },
   {
    "day": "2026-12-16",
-   "setups": 21,
-   "orders": 2,
-   "filled": 2,
+   "setups": 34,
+   "orders": 4,
+   "filled": 4,
    "unfilled": 0,
-   "traded": 2,
+   "traded": 4,
    "coverage_from": "2026-12-16T14:50:16.662347+00:00",
    "rejected": {
-    "skip-chase": 4,
-    "skip-rs": 4,
-    "skip-spread": 2,
-    "skip-vol": 9
+    "skip-chase": 5,
+    "skip-dup": 1,
+    "skip-rs": 6,
+    "skip-spread": 7,
+    "skip-vol": 11
    }
   }
  ],

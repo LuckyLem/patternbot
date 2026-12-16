@@ -1,17 +1,76 @@
 {
  "version": 1,
- "updated": "2026-12-16T14:46:24+00:00",
- "heartbeat": "2026-12-16T14:46:24+00:00",
+ "updated": "2026-12-16T14:57:20+00:00",
+ "heartbeat": "2026-12-16T14:57:20+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9933.79,
+  "equity": 9940.83,
   "last_equity": 9933.79,
-  "day_change": 0.0,
-  "total_change": -66.21
+  "day_change": 7.04,
+  "total_change": -59.17
  },
- "positions": [],
+ "positions": [
+  {
+   "symbol": "GOOG",
+   "side": "short",
+   "qty": 7,
+   "entry": 258.4,
+   "current": 257.47,
+   "pl": 6.55
+  },
+  {
+   "symbol": "JNJ",
+   "side": "short",
+   "qty": 7,
+   "entry": 253.34,
+   "current": 253.27,
+   "pl": 0.49
+  }
+ ],
  "trades": [
+  {
+   "symbol": "JNJ",
+   "pattern": "Rectangle",
+   "side": "short",
+   "day": "2026-12-16",
+   "opened": "2026-12-16T14:50:17.751364+00:00",
+   "closed": null,
+   "entry": 253.34,
+   "stop": 258.33,
+   "target": 247.18,
+   "exit": null,
+   "pnl": null,
+   "r": null,
+   "status": "open",
+   "exit_source": null,
+   "reason": "rectangle break<254.61",
+   "max_r": 0.06,
+   "key": "t251",
+   "detail": false,
+   "ai_verdict": null
+  },
+  {
+   "symbol": "GOOG",
+   "pattern": "Rectangle",
+   "side": "short",
+   "day": "2026-12-16",
+   "opened": "2026-12-16T14:50:16.974509+00:00",
+   "closed": null,
+   "entry": 258.4,
+   "stop": 262.66,
+   "target": 251.1,
+   "exit": null,
+   "pnl": null,
+   "r": null,
+   "status": "open",
+   "exit_source": null,
+   "reason": "rectangle break<258.81",
+   "max_r": 0.23,
+   "key": "t250",
+   "detail": false,
+   "ai_verdict": null
+  },
   {
    "symbol": "UBER",
    "pattern": "DescendingTriangle",
@@ -1229,48 +1288,6 @@
    "key": "t192",
    "detail": true,
    "ai_verdict": null
-  },
-  {
-   "symbol": "DHR",
-   "pattern": "AscendingTriangle",
-   "side": "long",
-   "day": "2026-11-30",
-   "opened": "2026-11-30T14:50:25.014456+00:00",
-   "closed": "2026-11-30T16:51:35.948194425+00:00",
-   "entry": 229.59,
-   "stop": 225.41,
-   "target": 233.79,
-   "exit": 227.87,
-   "pnl": -13.76,
-   "r": -0.412,
-   "status": "closed",
-   "exit_source": "time_stop",
-   "reason": "asc_triangle break>229.25",
-   "max_r": 0.03,
-   "key": "t191",
-   "detail": true,
-   "ai_verdict": null
-  },
-  {
-   "symbol": "ICE",
-   "pattern": "Rectangle",
-   "side": "long",
-   "day": "2026-11-25",
-   "opened": "2026-11-25T17:30:29.114049+00:00",
-   "closed": "2026-11-25T19:31:27.931199594+00:00",
-   "entry": 176.43,
-   "stop": 174.03,
-   "target": 180.29,
-   "exit": 177.12,
-   "pnl": 7.59,
-   "r": 0.287,
-   "status": "closed",
-   "exit_source": "time_stop",
-   "reason": "rectangle break>176.12",
-   "max_r": 0.48,
-   "key": "t190",
-   "detail": true,
-   "ai_verdict": null
   }
  ],
  "stats": {
@@ -1453,42 +1470,21 @@
   }
  ],
  "funnel": {
-  "day": "2026-12-15",
-  "setups": 137,
-  "orders": 4,
-  "filled": 4,
+  "day": "2026-12-16",
+  "setups": 21,
+  "orders": 2,
+  "filled": 2,
   "unfilled": 0,
-  "traded": 4,
-  "coverage_from": "2026-12-15T14:50:17.132661+00:00",
+  "traded": 2,
+  "coverage_from": "2026-12-16T14:50:16.662347+00:00",
   "rejected": {
-   "skip-chase": 1,
-   "skip-dup": 1,
-   "skip-market": 1,
-   "skip-rs": 2,
-   "skip-spread": 5,
-   "skip-stale": 1,
-   "skip-vol": 122
+   "skip-chase": 4,
+   "skip-rs": 4,
+   "skip-spread": 2,
+   "skip-vol": 9
   }
  },
  "funnel_days": [
-  {
-   "day": "2026-12-02",
-   "setups": 140,
-   "orders": 9,
-   "filled": 9,
-   "unfilled": 0,
-   "traded": 9,
-   "coverage_from": "2026-12-02T14:50:13.372626+00:00",
-   "rejected": {
-    "skip-chase": 3,
-    "skip-dup": 8,
-    "skip-rr": 2,
-    "skip-rs": 3,
-    "skip-spread": 4,
-    "skip-stale": 1,
-    "skip-vol": 110
-   }
-  },
   {
    "day": "2026-12-03",
    "setups": 101,
@@ -1650,6 +1646,21 @@
     "skip-spread": 5,
     "skip-stale": 1,
     "skip-vol": 122
+   }
+  },
+  {
+   "day": "2026-12-16",
+   "setups": 21,
+   "orders": 2,
+   "filled": 2,
+   "unfilled": 0,
+   "traded": 2,
+   "coverage_from": "2026-12-16T14:50:16.662347+00:00",
+   "rejected": {
+    "skip-chase": 4,
+    "skip-rs": 4,
+    "skip-spread": 2,
+    "skip-vol": 9
    }
   }
  ],

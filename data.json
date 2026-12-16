@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-16T16:41:38+00:00",
- "heartbeat": "2026-12-16T16:41:38+00:00",
+ "updated": "2026-12-16T16:52:40+00:00",
+ "heartbeat": "2026-12-16T16:52:40+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9909.03,
+  "equity": 9883.26,
   "last_equity": 9933.79,
-  "day_change": -24.76,
-  "total_change": -90.97
+  "day_change": -50.53,
+  "total_change": -116.74
  },
  "positions": [
   {
@@ -16,40 +16,24 @@
    "side": "short",
    "qty": 10,
    "entry": 191.08,
-   "current": 191.25,
-   "pl": -1.75
-  },
-  {
-   "symbol": "GOOG",
-   "side": "short",
-   "qty": 7,
-   "entry": 258.4,
-   "current": 257.91,
-   "pl": 3.45
-  },
-  {
-   "symbol": "JNJ",
-   "side": "short",
-   "qty": 7,
-   "entry": 253.34,
-   "current": 254.19,
-   "pl": -5.95
+   "current": 191.28,
+   "pl": -2.0
   },
   {
    "symbol": "MSFT",
    "side": "short",
    "qty": 4,
    "entry": 420.05,
-   "current": 422.24,
-   "pl": -8.76
+   "current": 424.61,
+   "pl": -18.22
   },
   {
    "symbol": "SYK",
    "side": "short",
    "qty": 6,
    "entry": 289.91,
-   "current": 291.89,
-   "pl": -11.91
+   "current": 292.68,
+   "pl": -16.59
   }
  ],
  "trades": [
@@ -122,19 +106,19 @@
    "side": "short",
    "day": "2026-12-16",
    "opened": "2026-12-16T14:50:17.751364+00:00",
-   "closed": null,
+   "closed": "2026-12-16T16:50:42.486312348+00:00",
    "entry": 253.34,
    "stop": 258.33,
    "target": 247.18,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 254.55,
+   "pnl": -8.47,
+   "r": -0.243,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "rectangle break<254.61",
    "max_r": 0.06,
    "key": "t251",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -143,19 +127,19 @@
    "side": "short",
    "day": "2026-12-16",
    "opened": "2026-12-16T14:50:16.974509+00:00",
-   "closed": null,
+   "closed": "2026-12-16T16:50:37.656530858+00:00",
    "entry": 258.4,
    "stop": 262.66,
    "target": 251.1,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 259.15,
+   "pnl": -5.25,
+   "r": -0.176,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "rectangle break<258.81",
    "max_r": 0.54,
    "key": "t250",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1315,13 +1299,13 @@
   }
  ],
  "stats": {
-  "n": 247,
-  "pnl": -38.12,
-  "winrate": 0.474,
-  "expectancy": -0.008,
-  "pf": 0.97,
+  "n": 249,
+  "pnl": -51.84,
+  "winrate": 0.47,
+  "expectancy": -0.009,
+  "pf": 0.95,
   "avg_win": 9.18,
-  "avg_loss": -8.62
+  "avg_loss": -8.59
  },
  "equity_curve": [
   {
@@ -1495,7 +1479,7 @@
  ],
  "funnel": {
   "day": "2026-12-16",
-  "setups": 54,
+  "setups": 56,
   "orders": 5,
   "filled": 5,
   "unfilled": 0,
@@ -1504,7 +1488,7 @@
   "rejected": {
    "skip-chase": 5,
    "skip-dup": 1,
-   "skip-maxopen": 16,
+   "skip-maxopen": 18,
    "skip-rs": 6,
    "skip-spread": 8,
    "skip-vol": 13
@@ -1676,7 +1660,7 @@
   },
   {
    "day": "2026-12-16",
-   "setups": 54,
+   "setups": 56,
    "orders": 5,
    "filled": 5,
    "unfilled": 0,
@@ -1685,7 +1669,7 @@
    "rejected": {
     "skip-chase": 5,
     "skip-dup": 1,
-    "skip-maxopen": 16,
+    "skip-maxopen": 18,
     "skip-rs": 6,
     "skip-spread": 8,
     "skip-vol": 13

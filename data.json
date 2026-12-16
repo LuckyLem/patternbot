@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-16T15:49:35+00:00",
- "heartbeat": "2026-12-16T15:49:35+00:00",
+ "updated": "2026-12-16T15:59:40+00:00",
+ "heartbeat": "2026-12-16T15:59:40+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9931.64,
+  "equity": 9921.7,
   "last_equity": 9933.79,
-  "day_change": -2.15,
-  "total_change": -68.36
+  "day_change": -12.09,
+  "total_change": -78.3
  },
  "positions": [
   {
@@ -16,40 +16,40 @@
    "side": "short",
    "qty": 10,
    "entry": 191.08,
-   "current": 191.0,
-   "pl": 0.8
+   "current": 191.29,
+   "pl": -2.1
   },
   {
    "symbol": "GOOG",
    "side": "short",
    "qty": 7,
    "entry": 258.4,
-   "current": 256.58,
-   "pl": 12.75
+   "current": 257.29,
+   "pl": 7.78
   },
   {
    "symbol": "JNJ",
    "side": "short",
    "qty": 7,
    "entry": 253.34,
-   "current": 255.52,
-   "pl": -15.26
+   "current": 255.5,
+   "pl": -15.12
   },
   {
    "symbol": "MSFT",
    "side": "short",
    "qty": 4,
    "entry": 420.05,
-   "current": 419.35,
-   "pl": 2.8
+   "current": 420.0,
+   "pl": 0.2
   },
   {
    "symbol": "SYK",
    "side": "short",
    "qty": 6,
    "entry": 289.91,
-   "current": 290.45,
-   "pl": -3.24
+   "current": 290.38,
+   "pl": -2.85
   }
  ],
  "trades": [

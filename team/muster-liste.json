@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T20:40:10+01:00",
+ "stand": "2026-12-17T21:40:10+01:00",
  "hinweis": "Feste Regeln, kein Sprachmodell (was ein Name genau meint und ob zwei Namen dasselbe Muster sind, klärt erst LEX):\n* die Kategorien „Chart patterns“ und „Candlestick patterns“ der englischen Wikipedia: jede Seite ein Fund;\n* der Artikel „Chart pattern“: die nummerierten Listen (klassische, harmonische und Kerzenmuster);\n* der Artikel „Candlestick pattern“: der fett gesetzte Name am Anfang jeder Beschreibung in den Tabellen.\nZusammengelegt werden nur Schreibweisen desselben Namens (groß/klein, Klammerzusatz, „pattern“, Mehrzahl am Ende).\nReihenfolge für LEX: erst die Chartmuster (dafür ist die Werkbank gebaut), dann die harmonischen, dann die Kerzenmuster;\ninnerhalb davon die meisten Fundstellen zuerst, dann der Name. Rechteck und Doppelboden stehen schon in der Werkbank\n(Zustand „bekannt“). Ein Fund bleibt in der Liste, auch wenn er später aus Wikipedia verschwindet.",
  "muster": [
   {

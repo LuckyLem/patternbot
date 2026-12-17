@@ -1,8 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-17T14:26:39+00:00",
- "heartbeat": "2026-12-17T14:26:39+00:00",
- "market_open": false,
+ "updated": "2026-12-17T14:37:33+00:00",
+ "heartbeat": "2026-12-17T14:37:33+00:00",
+ "market_open": true,
  "account": {
   "start": 10000.0,
   "equity": 9881.21,
@@ -1283,10 +1283,6 @@
   "avg_loss": -8.69
  },
  "equity_curve": [
-  {
-   "date": "2026-10-16",
-   "equity": 9939.98
-  },
   {
    "date": "2026-10-19",
    "equity": 9911.2

@@ -1,6 +1,30 @@
 {
- "stand": "2026-12-17T21:40:10+01:00",
+ "stand": "2026-12-17T22:40:10+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-17T22:40:10+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "info",
+   "text": "Tagesbericht: Tagesbericht Do 17.12.2026 geschrieben"
+  },
+  {
+   "zeit": "2026-12-17T22:30:14+01:00",
+   "mitarbeiter": "PIXEL",
+   "art": "info",
+   "text": "Bilder im Moment der Entscheidung bauen: 113 Bilder gebaut, Hash geprüft"
+  },
+  {
+   "zeit": "2026-12-17T22:30:07+01:00",
+   "mitarbeiter": "RADAR",
+   "art": "info",
+   "text": "Muster auf frischen Kursen suchen: 1 Handelstag(e) 2026-12-16 bis 2026-12-16: 75 Kandidaten intraday, 38 auf Tageskerzen; gesamt 7681"
+  },
+  {
+   "zeit": "2026-12-17T22:22:13+01:00",
+   "mitarbeiter": "DATA",
+   "art": "info",
+   "text": "Frische Kurse ab Oktober 2026 laden: frische Kurse bis 2026-12-16: Tageskerzen für 1454 Werte, 51 neue Tage 1-Min (die 50 und SPY)"
+  },
   {
    "zeit": "2026-12-17T07:40:15+01:00",
    "mitarbeiter": "AUDIT",

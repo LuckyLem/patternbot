@@ -1,8 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-18T20:57:34+00:00",
- "heartbeat": "2026-12-18T20:57:34+00:00",
- "market_open": true,
+ "updated": "2026-12-18T21:05:30+00:00",
+ "heartbeat": "2026-12-18T21:05:30+00:00",
+ "market_open": false,
  "account": {
   "start": 10000.0,
   "equity": 9881.21,
@@ -1656,10 +1656,10 @@
   "universe": 150
  },
  "review": {
-  "title": "Tagesreview 2026-12-17",
+  "title": "Tagesreview 2026-12-18",
   "kind": "daily",
-  "day": "2026-12-17",
-  "markdown": "# Tagesreview 2026-12-17\n\n_Erstellt 2026-12-17 21:05 UTC | Datenbasis: Handelstag 2026-12-17 | 0 Trade(s) erfasst_\n\n## 1. Zahlen\n\n_Keine abgeschlossenen Trades in diesem Zeitraum._\n\n## 2. Aufschluesselung\n\n_Keine Daten._\n\n## 3. Jeder einzelne Trade\n\n_Keine Trades in diesem Zeitraum._\n\n## 4. Filter\n\n**Was der Bot bewusst NICHT gehandelt hat** (die Filter sind die halbe Strategie)\n\n| Filter | Abgelehnt | Warum |\n|---|---|---|\n| `skip-vol` | 264 | zu wenig Volumen beim Ausbruch (Ausbrueche ohne Volumen scheitern meist) |\n| `skip-spread` | 19 | - |\n| `skip-maxopen` | 18 | - |\n| `skip-rs` | 17 | relative Staerke/Schwaeche passte nicht zum Markt |\n| `skip-market` | 7 | - |\n| `skip-chase` | 6 | Preis war schon aus der Einstiegszone gelaufen (kein Hinterherjagen) |\n| `skip-dup` | 2 | - |\n| `skip-stale` | 2 | Signal war zu alt (Pattern nicht mehr gueltig) |\n\n## 5. Bewertung\n\n_Zu wenig Daten._\n",
+  "day": "2026-12-18",
+  "markdown": "# Tagesreview 2026-12-18\n\n_Erstellt 2026-12-18 21:05 UTC | Datenbasis: Handelstag 2026-12-18 | 0 Trade(s) erfasst_\n\n## 1. Zahlen\n\n_Keine abgeschlossenen Trades in diesem Zeitraum._\n\n## 2. Aufschluesselung\n\n_Keine Daten._\n\n## 3. Jeder einzelne Trade\n\n_Keine Trades in diesem Zeitraum._\n\n## 4. Filter\n\n**Was der Bot bewusst NICHT gehandelt hat** (die Filter sind die halbe Strategie)\n\n| Filter | Abgelehnt | Warum |\n|---|---|---|\n| `skip-vol` | 191 | zu wenig Volumen beim Ausbruch (Ausbrueche ohne Volumen scheitern meist) |\n| `skip-spread` | 20 | - |\n| `skip-maxopen` | 18 | - |\n| `skip-rs` | 15 | relative Staerke/Schwaeche passte nicht zum Markt |\n| `skip-chase` | 11 | Preis war schon aus der Einstiegszone gelaufen (kein Hinterherjagen) |\n| `skip-market` | 6 | - |\n| `skip-stale` | 2 | Signal war zu alt (Pattern nicht mehr gueltig) |\n| `skip-dup` | 1 | - |\n\n## 5. Bewertung\n\n_Zu wenig Daten._\n",
   "headline": "Keine abgeschlossenen Trades in diesem Zeitraum.",
   "ai": false
  },

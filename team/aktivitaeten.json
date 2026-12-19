@@ -1,6 +1,12 @@
 {
- "stand": "2026-12-19T22:40:10+01:00",
+ "stand": "2026-12-19T23:40:10+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-19T22:40:16+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "info",
+   "text": "Stand für die Seite hochladen: hochgeladen (Commit 151a6f20, 1 neue Berichte)"
+  },
   {
    "zeit": "2026-12-19T22:40:10+01:00",
    "mitarbeiter": "NOVA",

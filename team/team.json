@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-20T03:40:06+01:00",
- "letzter_takt": "2026-12-20T03:40:04+01:00",
+ "stand": "2026-12-20T04:40:15+01:00",
+ "letzter_takt": "2026-12-20T04:40:13+01:00",
  "phase": "Muster-Fließband, Stufe 1: SCOUT sucht Musternamen und führt die Musterliste. Der Baukasten steht: ein Muster wird als Beschreibung (Regeln als Text) gebaut statt als neuer Code; QUANT weist nach, dass der Doppelboden aus der Beschreibung genau dasselbe findet wie das handgeschriebene Modul. Als Nächstes: LEX (ein Muster pro Tag ab 0 Uhr) → PIXEL → RADAR → AUDIT → QUANT → NOVA entscheidet und stellt dir die guten vor. Nebenbei läuft die Beobachtung von Rechteck und Doppelboden auf frischen Kursen.",
  "pause": false,
  "mitarbeiter": [
@@ -18,15 +18,15 @@
     "Team stellt sich in Telegram vor",
     "Nachrichten über Telegram schicken"
    ],
-   "erledigt": 326,
+   "erledigt": 327,
    "fehler_7t": 2,
    "warnungen_7t": 2,
    "zuletzt": {
     "aufgabe": "Stand für die Seite hochladen",
-    "zeit": "2026-12-20T02:40:16+01:00",
-    "meldung": "hochgeladen (Commit bb96c9dd)"
+    "zeit": "2026-12-20T03:40:11+01:00",
+    "meldung": "hochgeladen (Commit 6d1fe629)"
    },
-   "letzter_erfolg": "2026-12-20T02:40:16+01:00",
+   "letzter_erfolg": "2026-12-20T03:40:11+01:00",
    "status": "bereit",
    "taetigkeit": "wartet auf den nächsten Takt"
   },
@@ -147,15 +147,15 @@
     "Sichtprüfungs-Runde für dich bauen",
     "Urteile des Inhabers übernehmen"
    ],
-   "erledigt": 1484,
+   "erledigt": 1490,
    "fehler_7t": 3,
    "warnungen_7t": 3,
    "zuletzt": {
     "aufgabe": "Deine Nachrichten an den Labor-Bot lesen",
-    "zeit": "2026-12-20T03:40:05+01:00",
+    "zeit": "2026-12-20T04:40:14+01:00",
     "meldung": "keine neuen Nachrichten"
    },
-   "letzter_erfolg": "2026-12-20T03:40:05+01:00",
+   "letzter_erfolg": "2026-12-20T04:40:14+01:00",
    "status": "bereit",
    "taetigkeit": "wartet auf den nächsten Takt"
   },
@@ -223,15 +223,15 @@
     "Pflichttests des neuen Codes",
     "Datenbank sichern"
    ],
-   "erledigt": 40,
+   "erledigt": 41,
    "fehler_7t": 0,
    "warnungen_7t": 0,
    "zuletzt": {
-    "aufgabe": "Rechte, Sperren und Speicher prüfen",
-    "zeit": "2026-12-20T03:40:05+01:00",
-    "meldung": "alles in Ordnung (Code e37052128af9)"
+    "aufgabe": "Pflichttests des neuen Codes",
+    "zeit": "2026-12-20T04:02:09+01:00",
+    "meldung": "alle 5 Testgruppen grün"
    },
-   "letzter_erfolg": "2026-12-20T03:40:05+01:00",
+   "letzter_erfolg": "2026-12-20T04:02:09+01:00",
    "status": "bereit",
    "taetigkeit": "wartet auf den nächsten Takt"
   },
@@ -243,15 +243,15 @@
    "aufgaben": [
     "Systemwerte messen"
    ],
-   "erledigt": 1618,
+   "erledigt": 1624,
    "fehler_7t": 0,
    "warnungen_7t": 0,
    "zuletzt": {
     "aufgabe": "Systemwerte messen",
-    "zeit": "2026-12-20T03:40:05+01:00",
+    "zeit": "2026-12-20T04:40:14+01:00",
     "meldung": "46 °C, RAM frei 1,6 GB, Platte frei 20 GB, Bot läuft"
    },
-   "letzter_erfolg": "2026-12-20T03:40:05+01:00",
+   "letzter_erfolg": "2026-12-20T04:40:14+01:00",
    "status": "bereit",
    "taetigkeit": "wartet auf den nächsten Takt"
   }
@@ -272,21 +272,21 @@
  },
  "system": {
   "temperatur_c": 45.8,
-  "ram_frei_mb": 1630,
+  "ram_frei_mb": 1669,
   "ram_gesamt_mb": 3796,
-  "labor_ram_mb": 1358,
+  "labor_ram_mb": 1333,
   "platte_frei_gb": 20.02,
   "labor_belegt_gb": 3.14,
   "labor_gesamt_gb": 11.71,
   "bot_aktiv": true,
-  "sicherung_alter_std": 0.2,
+  "sicherung_alter_std": 1.2,
   "laufzeit_t": 62.4
  },
  "kosten": {
   "euro_monat": 0,
   "verbindungen_30t": {
-   "GitHub": 275,
-   "Telegram": 1517,
+   "GitHub": 276,
+   "Telegram": 1523,
    "Alpaca-Kursdaten": 16,
    "Wikipedia": 20
   },
@@ -297,7 +297,7 @@
  "code": "e37052128af9",
  "selbsttest": {
   "code": "e37052128af9",
-  "zeit": "2026-12-15T17:02:16+01:00",
+  "zeit": "2026-12-20T04:02:09+01:00",
   "ergebnisse": {
    "lern_labor.tests.test_werkbank_v3": "grün",
    "lern_labor.tests.test_werkbank_v3_analyse": "grün",

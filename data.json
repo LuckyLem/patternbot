@@ -1,25 +1,16 @@
 {
  "version": 1,
- "updated": "2026-12-21T20:43:31+00:00",
- "heartbeat": "2026-12-21T20:43:31+00:00",
+ "updated": "2026-12-21T20:54:31+00:00",
+ "heartbeat": "2026-12-21T20:54:31+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9883.49,
+  "equity": 9881.33,
   "last_equity": 9881.21,
-  "day_change": 2.28,
-  "total_change": -116.51
+  "day_change": 0.12,
+  "total_change": -118.67
  },
- "positions": [
-  {
-   "symbol": "ROK",
-   "side": "short",
-   "qty": 4,
-   "entry": 397.13,
-   "current": 396.56,
-   "pl": 2.28
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "symbol": "ROK",
@@ -27,19 +18,19 @@
    "side": "short",
    "day": "2026-12-21",
    "opened": "2026-12-21T20:00:36.120762+00:00",
-   "closed": null,
+   "closed": "2026-12-21T20:51:31.962663490+00:00",
    "entry": 397.13,
    "stop": 403.3,
    "target": 390.7,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 397.1,
+   "pnl": 0.12,
+   "r": 0.005,
+   "status": "closed",
+   "exit_source": "eod",
    "reason": "desc_triangle break<397.63",
    "max_r": 0.18,
    "key": "t255",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1283,12 +1274,12 @@
   }
  ],
  "stats": {
-  "n": 252,
-  "pnl": -90.5,
-  "winrate": 0.464,
+  "n": 253,
+  "pnl": -90.38,
+  "winrate": 0.466,
   "expectancy": -0.015,
   "pf": 0.92,
-  "avg_win": 9.18,
+  "avg_win": 9.1,
   "avg_loss": -8.69
  },
  "equity_curve": [

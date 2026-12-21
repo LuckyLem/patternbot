@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-21T21:05:30+00:00",
- "heartbeat": "2026-12-21T21:05:30+00:00",
+ "updated": "2026-12-21T21:05:37+00:00",
+ "heartbeat": "2026-12-21T21:05:37+00:00",
  "market_open": false,
  "account": {
   "start": 10000.0,
@@ -1653,6 +1653,14 @@
   "universe": 150
  },
  "review": {
+  "title": "Tagesreview 2026-12-21",
+  "kind": "daily",
+  "day": "2026-12-21",
+  "markdown": "# Tagesreview 2026-12-21\n\n_Erstellt 2026-12-21 21:05 UTC | Datenbasis: Handelstag 2026-12-21 | 1 Trade(s) erfasst_\n\n## 1. Zahlen\n\n| Kennzahl | Wert | Gesund? |\n|---|---|---|\n| Abgeschlossene Trades | 1 | zu wenig fuer ein Urteil |\n| Trefferquote | 100% | - |\n| Ergebnis | +0.12 $ | OK |\n| Durchschn. Gewinn / Verlust | +0.12 / -0.00 $ | OK Gewinner groesser |\n| **Erwartungswert je Trade** | **+0.00R** | OK positiv |\n| Ergebnis nach Kosten (0,03R Long / 0,05R Short) | -1.11 $ (-0.05R, Kosten 1.23 $) | NEGATIV |\n| **Erwartungswert nach Kosten** | **-0.05R** | NEGATIV |\n\n> **1 Trades sind statistisch noch kein Urteil.** Aussagekraeftig wird es ab ca. 60. Alles hier ist Beobachtung, noch kein Beweis.\n\n## 2. Aufschluesselung\n\n**Nach Pattern**\n\n| | Trades | Gewinner | Ergebnis | Durchschn. R |\n|---|---|---|---|---|\n| DescendingTriangle | 1 | 1 | +0.12 $ | +0.00 |\n\n**Nach Ausstiegsgrund**\n\n| | Trades | Gewinner | Ergebnis | Durchschn. R |\n|---|---|---|---|---|\n| Tagesende-Glattstellung | 1 | 1 | +0.12 $ | +0.00 |\n\n**Nach Richtung**\n\n| | Trades | Gewinner | Ergebnis | Durchschn. R |\n|---|---|---|---|---|\n| Short | 1 | 1 | +0.12 $ | +0.00 |\n\n## 3. Jeder einzelne Trade\n\n#### ROK - DescendingTriangle (SHORT)\n\n- **Warum eingestiegen:** desc_triangle break<397.63\n- **Plan:** Einstieg 397.13 | Stop 403.30 | Ziel 390.70 | 4 Stueck\n- **Warum ausgestiegen:** Tagesende-Glattstellung\n- **Ergebnis:** Ausstieg 397.10 | **+0.12 $** | +0.00R\n- **Haltedauer:** 51 Minuten\n- Hoechststand im Trade: +0.18R\n\n## 4. Filter\n\n**Was der Bot bewusst NICHT gehandelt hat** (die Filter sind die halbe Strategie)\n\n| Filter | Abgelehnt | Warum |\n|---|---|---|\n| `skip-vol` | 106 | zu wenig Volumen beim Ausbruch (Ausbrueche ohne Volumen scheitern meist) |\n| `skip-spread` | 5 | - |\n| `skip-stale` | 4 | Signal war zu alt (Pattern nicht mehr gueltig) |\n| `skip-chase` | 1 | Preis war schon aus der Einstiegszone gelaufen (kein Hinterherjagen) |\n| `skip-rr` | 1 | - |\n| `skip-rs` | 1 | relative Staerke/Schwaeche passte nicht zum Markt |\n\n## 5. Bewertung\n\n### Was funktioniert hat\n\n- _Nichts mit genug Datenpunkten (mind. 3 Trades) war klar positiv._\n\n### Was nicht funktioniert hat\n\n- _Keine wiederkehrenden Probleme erkennbar._\n",
+  "headline": "1 Trade(s), +0.12 $. Statistisch noch kein Urteil - aussagekraeftig ab ca. 60.",
+  "ai": false
+ },
+ "review_week": {
   "title": "Wochenreview 2026-12-18",
   "kind": "weekly",
   "day": "2026-12-18",

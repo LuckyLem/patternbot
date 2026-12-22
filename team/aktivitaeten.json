@@ -1,6 +1,12 @@
 {
- "stand": "2026-12-22T05:40:01+01:00",
+ "stand": "2026-12-22T06:40:10+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-22T06:00:10+01:00",
+   "mitarbeiter": "FINN",
+   "art": "info",
+   "text": "Kosten und Verbindungen prüfen: 0 € zusätzliche Kosten; Sperre wirkt; Verbindungen in 30 Tagen: 18 Alpaca-Kursdaten, 326 GitHub, 1821 Telegram, 28 Wikipedia; gesperrt: 0; offene Freigaben: 0"
+  },
   {
    "zeit": "2026-12-22T03:40:10+01:00",
    "mitarbeiter": "GUARD",

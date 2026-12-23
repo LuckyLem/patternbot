@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-23T21:05:29+00:00",
- "heartbeat": "2026-12-23T21:05:29+00:00",
+ "updated": "2026-12-23T21:05:34+00:00",
+ "heartbeat": "2026-12-23T21:05:34+00:00",
  "market_open": false,
  "account": {
   "start": 10000.0,
@@ -1649,11 +1649,11 @@
   "universe": 150
  },
  "review": {
-  "title": "Tagesreview 2026-12-22",
+  "title": "Tagesreview 2026-12-23",
   "kind": "daily",
-  "day": "2026-12-22",
-  "markdown": "# Tagesreview 2026-12-22\n\n_Erstellt 2026-12-22 21:05 UTC | Datenbasis: Handelstag 2026-12-22 | 2 Trade(s) erfasst_\n\n## 1. Zahlen\n\n| Kennzahl | Wert | Gesund? |\n|---|---|---|\n| Abgeschlossene Trades | 2 | zu wenig fuer ein Urteil |\n| Trefferquote | 50% | - |\n| Ergebnis | -1.05 $ | NEGATIV |\n| Durchschn. Gewinn / Verlust | +5.19 / -6.24 $ | PROBLEM Verlierer groesser |\n| Profitfaktor | 0.83 | NEGATIV <1,0 |\n| **Erwartungswert je Trade** | **-0.04R** | NEGATIV |\n| Ergebnis nach Kosten (0,03R Long / 0,05R Short) | -2.56 $ (-0.15R, Kosten 1.51 $) | NEGATIV |\n| **Erwartungswert nach Kosten** | **-0.07R** | NEGATIV |\n\n> **2 Trades sind statistisch noch kein Urteil.** Aussagekraeftig wird es ab ca. 60. Alles hier ist Beobachtung, noch kein Beweis.\n\n## 2. Aufschluesselung\n\n**Nach Pattern**\n\n| | Trades | Gewinner | Ergebnis | Durchschn. R |\n|---|---|---|---|---|\n| Rectangle | 2 | 1 | -1.05 $ | -0.04 |\n\n**Nach Ausstiegsgrund**\n\n| | Trades | Gewinner | Ergebnis | Durchschn. R |\n|---|---|---|---|---|\n| Zeit-Stop (Pattern-Zeitfenster abgelaufen) | 2 | 1 | -1.05 $ | -0.04 |\n\n**Nach Richtung**\n\n| | Trades | Gewinner | Ergebnis | Durchschn. R |\n|---|---|---|---|---|\n| Long | 2 | 1 | -1.05 $ | -0.04 |\n\n## 3. Jeder einzelne Trade\n\n#### AMZN - Rectangle (LONG)\n\n- **Warum eingestiegen:** rectangle break>269.64\n- **Plan:** Einstieg 270.66 | Stop 266.73 | Ziel 275.46 | 7 Stueck\n- **Warum ausgestiegen:** Zeit-Stop (Pattern-Zeitfenster abgelaufen)\n- **Ergebnis:** Ausstieg 271.40 | **+5.19 $** | +0.19R\n- **Haltedauer:** 120 Minuten\n- Hoechststand im Trade: +0.38R\n\n#### VZ - Rectangle (LONG)\n\n- **Warum eingestiegen:** rectangle break>50.35\n- **Plan:** Einstieg 50.40 | Stop 49.82 | Ziel 51.42 | 39 Stueck\n- **Warum ausgestiegen:** Zeit-Stop (Pattern-Zeitfenster abgelaufen)\n- **Ergebnis:** Ausstieg 50.24 | **-6.24 $** | -0.27R\n- **Haltedauer:** 121 Minuten\n- Hoechststand im Trade: +0.09R\n\n## 4. Filter\n\n**Was der Bot bewusst NICHT gehandelt hat** (die Filter sind die halbe Strategie)\n\n| Filter | Abgelehnt | Warum |\n|---|---|---|\n| `skip-vol` | 188 | zu wenig Volumen beim Ausbruch (Ausbrueche ohne Volumen scheitern meist) |\n| `skip-spread` | 8 | - |\n| `skip-chase` | 5 | Preis war schon aus der Einstiegszone gelaufen (kein Hinterherjagen) |\n| `skip-stale` | 5 | Signal war zu alt (Pattern nicht mehr gueltig) |\n| `skip-rr` | 3 | - |\n| `skip-rs` | 1 | relative Staerke/Schwaeche passte nicht zum Markt |\n\n## 5. Bewertung\n\n### Was funktioniert hat\n\n- _Nichts mit genug Datenpunkten (mind. 3 Trades) war klar positiv._\n\n### Was nicht funktioniert hat\n\n- _Keine wiederkehrenden Probleme erkennbar._\n",
-  "headline": "2 Trade(s), -1.05 $. Statistisch noch kein Urteil - aussagekraeftig ab ca. 60.",
+  "day": "2026-12-23",
+  "markdown": "# Tagesreview 2026-12-23\n\n_Erstellt 2026-12-23 21:05 UTC | Datenbasis: Handelstag 2026-12-23 | 0 Trade(s) erfasst_\n\n## 1. Zahlen\n\n_Keine abgeschlossenen Trades in diesem Zeitraum._\n\n## 2. Aufschluesselung\n\n_Keine Daten._\n\n## 3. Jeder einzelne Trade\n\n_Keine Trades in diesem Zeitraum._\n\n## 4. Filter\n\n**Was der Bot bewusst NICHT gehandelt hat** (die Filter sind die halbe Strategie)\n\n| Filter | Abgelehnt | Warum |\n|---|---|---|\n| `skip-vol` | 270 | zu wenig Volumen beim Ausbruch (Ausbrueche ohne Volumen scheitern meist) |\n| `skip-spread` | 13 | - |\n| `skip-chase` | 8 | Preis war schon aus der Einstiegszone gelaufen (kein Hinterherjagen) |\n| `skip-stale` | 7 | Signal war zu alt (Pattern nicht mehr gueltig) |\n| `skip-rr` | 4 | - |\n| `skip-rs` | 3 | relative Staerke/Schwaeche passte nicht zum Markt |\n\n## 5. Bewertung\n\n_Zu wenig Daten._\n",
+  "headline": "Keine abgeschlossenen Trades in diesem Zeitraum.",
   "ai": false
  },
  "review_week": {

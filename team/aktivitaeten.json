@@ -1,6 +1,18 @@
 {
- "stand": "2026-12-24T22:40:17+01:00",
+ "stand": "2026-12-24T23:40:08+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-24T23:20:17+01:00",
+   "mitarbeiter": "DATA",
+   "art": "warnung",
+   "text": "Frische Kurse ab Oktober 2026 laden: fehler (3. Versuch)"
+  },
+  {
+   "zeit": "2026-12-24T22:40:23+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "info",
+   "text": "Stand für die Seite hochladen: hochgeladen (Commit f47f9645, 1 neue Berichte)"
+  },
   {
    "zeit": "2026-12-24T22:40:16+01:00",
    "mitarbeiter": "NOVA",

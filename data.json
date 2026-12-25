@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-25T21:05:30+00:00",
- "heartbeat": "2026-12-25T21:05:30+00:00",
+ "updated": "2026-12-25T21:05:35+00:00",
+ "heartbeat": "2026-12-25T21:05:35+00:00",
  "market_open": false,
  "account": {
   "start": 10000.0,
@@ -1647,10 +1647,10 @@
   "universe": 150
  },
  "review": {
-  "title": "Tagesreview 2026-12-24",
+  "title": "Tagesreview 2026-12-25",
   "kind": "daily",
-  "day": "2026-12-24",
-  "markdown": "# Tagesreview 2026-12-24\n\n_Erstellt 2026-12-24 21:05 UTC | Datenbasis: Handelstag 2026-12-24 | 0 Trade(s) erfasst_\n\n## 1. Zahlen\n\n_Keine abgeschlossenen Trades in diesem Zeitraum._\n\n## 2. Aufschluesselung\n\n_Keine Daten._\n\n## 3. Jeder einzelne Trade\n\n_Keine Trades in diesem Zeitraum._\n\n## 4. Filter\n\n**Was der Bot bewusst NICHT gehandelt hat** (die Filter sind die halbe Strategie)\n\n| Filter | Abgelehnt | Warum |\n|---|---|---|\n| `skip-vol` | 195 | zu wenig Volumen beim Ausbruch (Ausbrueche ohne Volumen scheitern meist) |\n| `skip-spread` | 10 | - |\n| `skip-chase` | 7 | Preis war schon aus der Einstiegszone gelaufen (kein Hinterherjagen) |\n| `skip-rs` | 6 | relative Staerke/Schwaeche passte nicht zum Markt |\n| `skip-rr` | 3 | - |\n| `skip-stale` | 3 | Signal war zu alt (Pattern nicht mehr gueltig) |\n\n## 5. Bewertung\n\n_Zu wenig Daten._\n",
+  "day": "2026-12-25",
+  "markdown": "# Tagesreview 2026-12-25\n\n_Erstellt 2026-12-25 21:05 UTC | Datenbasis: Handelstag 2026-12-25 | 0 Trade(s) erfasst_\n\n## 1. Zahlen\n\n_Keine abgeschlossenen Trades in diesem Zeitraum._\n\n## 2. Aufschluesselung\n\n_Keine Daten._\n\n## 3. Jeder einzelne Trade\n\n_Keine Trades in diesem Zeitraum._\n\n## 4. Filter\n\n**Was der Bot bewusst NICHT gehandelt hat** (die Filter sind die halbe Strategie)\n\n| Filter | Abgelehnt | Warum |\n|---|---|---|\n| `skip-vol` | 113 | zu wenig Volumen beim Ausbruch (Ausbrueche ohne Volumen scheitern meist) |\n| `skip-spread` | 7 | - |\n| `skip-rs` | 6 | relative Staerke/Schwaeche passte nicht zum Markt |\n| `skip-chase` | 3 | Preis war schon aus der Einstiegszone gelaufen (kein Hinterherjagen) |\n| `skip-stale` | 2 | Signal war zu alt (Pattern nicht mehr gueltig) |\n| `skip-rr` | 1 | - |\n\n## 5. Bewertung\n\n_Zu wenig Daten._\n",
   "headline": "Keine abgeschlossenen Trades in diesem Zeitraum.",
   "ai": false
  },

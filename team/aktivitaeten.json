@@ -1,6 +1,18 @@
 {
- "stand": "2026-12-26T22:00:10+01:00",
+ "stand": "2026-12-26T22:40:10+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2026-12-26T22:40:10+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "info",
+   "text": "Tagesbericht: Tagesbericht Sa 26.12.2026 geschrieben"
+  },
+  {
+   "zeit": "2026-12-26T22:22:20+01:00",
+   "mitarbeiter": "DATA",
+   "art": "info",
+   "text": "Frische Kurse ab Oktober 2026 laden: frische Kurse bis 2026-12-24: Tageskerzen für 1454 Werte, 0 neue Tage 1-Min (die 50 und SPY)"
+  },
   {
    "zeit": "2026-12-26T09:00:16+01:00",
    "mitarbeiter": "NOVA",

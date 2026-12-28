@@ -1,25 +1,16 @@
 {
  "version": 1,
- "updated": "2026-12-28T20:39:30+00:00",
- "heartbeat": "2026-12-28T20:39:30+00:00",
+ "updated": "2026-12-28T20:49:34+00:00",
+ "heartbeat": "2026-12-28T20:49:34+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9887.37,
+  "equity": 9885.54,
   "last_equity": 9880.14,
-  "day_change": 7.23,
-  "total_change": -112.63
+  "day_change": 5.4,
+  "total_change": -114.46
  },
- "positions": [
-  {
-   "symbol": "AVGO",
-   "side": "long",
-   "qty": 4,
-   "entry": 401.06,
-   "current": 402.87,
-   "pl": 7.23
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "symbol": "AVGO",
@@ -27,19 +18,19 @@
    "side": "long",
    "day": "2026-12-28",
    "opened": "2026-12-28T18:45:27.166254+00:00",
-   "closed": null,
+   "closed": "2026-12-28T20:46:31.788009104+00:00",
    "entry": 401.06,
    "stop": 397.11,
    "target": 405.56,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 402.41,
+   "pnl": 5.4,
+   "r": 0.342,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "asc_triangle break>400.67",
    "max_r": 0.56,
    "key": "t258",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1283,12 +1274,12 @@
   }
  ],
  "stats": {
-  "n": 255,
-  "pnl": -91.43,
-  "winrate": 0.467,
-  "expectancy": -0.015,
-  "pf": 0.92,
-  "avg_win": 9.07,
+  "n": 256,
+  "pnl": -86.03,
+  "winrate": 0.469,
+  "expectancy": -0.014,
+  "pf": 0.93,
+  "avg_win": 9.04,
   "avg_loss": -8.67
  },
  "equity_curve": [

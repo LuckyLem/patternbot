@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-28T18:21:33+00:00",
- "heartbeat": "2026-12-28T18:21:33+00:00",
+ "updated": "2026-12-28T18:32:27+00:00",
+ "heartbeat": "2026-12-28T18:32:27+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
@@ -1450,7 +1450,7 @@
  ],
  "funnel": {
   "day": "2026-12-28",
-  "setups": 62,
+  "setups": 64,
   "orders": 0,
   "filled": 0,
   "unfilled": 0,
@@ -1460,7 +1460,7 @@
    "skip-chase": 1,
    "skip-spread": 1,
    "skip-stale": 1,
-   "skip-vol": 59
+   "skip-vol": 61
   }
  },
  "funnel_days": [
@@ -1614,7 +1614,7 @@
   },
   {
    "day": "2026-12-28",
-   "setups": 62,
+   "setups": 64,
    "orders": 0,
    "filled": 0,
    "unfilled": 0,
@@ -1624,7 +1624,7 @@
     "skip-chase": 1,
     "skip-spread": 1,
     "skip-stale": 1,
-    "skip-vol": 59
+    "skip-vol": 61
    }
   }
  ],

@@ -1,34 +1,63 @@
 {
  "version": 1,
- "updated": "2026-12-29T15:53:32+00:00",
- "heartbeat": "2026-12-29T15:53:32+00:00",
+ "updated": "2026-12-29T16:04:31+00:00",
+ "heartbeat": "2026-12-29T16:04:31+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9883.44,
+  "equity": 9898.16,
   "last_equity": 9885.49,
-  "day_change": -2.05,
-  "total_change": -116.56
+  "day_change": 12.67,
+  "total_change": -101.84
  },
  "positions": [
+  {
+   "symbol": "GOOG",
+   "side": "short",
+   "qty": 7,
+   "entry": 281.66,
+   "current": 281.29,
+   "pl": 2.57
+  },
   {
    "symbol": "PANW",
    "side": "long",
    "qty": 3,
    "entry": 509.59,
-   "current": 509.44,
-   "pl": -0.45
+   "current": 511.68,
+   "pl": 6.25
   },
   {
    "symbol": "UBER",
    "side": "short",
    "qty": 32,
    "entry": 60.13,
-   "current": 60.18,
-   "pl": -1.6
+   "current": 60.01,
+   "pl": 4.0
   }
  ],
  "trades": [
+  {
+   "symbol": "GOOG",
+   "pattern": "Rectangle",
+   "side": "short",
+   "day": "2026-12-29",
+   "opened": "2026-12-29T16:00:27.720652+00:00",
+   "closed": null,
+   "entry": 281.66,
+   "stop": 286.18,
+   "target": 276.83,
+   "exit": null,
+   "pnl": null,
+   "r": null,
+   "status": "open",
+   "exit_source": null,
+   "reason": "rectangle break<283.06",
+   "max_r": 0.08,
+   "key": "t261",
+   "detail": false,
+   "ai_verdict": null
+  },
   {
    "symbol": "PANW",
    "pattern": "Rectangle",
@@ -45,7 +74,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break>506.59",
-   "max_r": null,
+   "max_r": 0.26,
    "key": "t260",
    "detail": false,
    "ai_verdict": null
@@ -66,7 +95,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break<60.30",
-   "max_r": 0.13,
+   "max_r": 0.17,
    "key": "t259",
    "detail": false,
    "ai_verdict": null
@@ -1267,27 +1296,6 @@
    "key": "t202",
    "detail": true,
    "ai_verdict": null
-  },
-  {
-   "symbol": "KO",
-   "pattern": "HeadShouldersTop",
-   "side": "short",
-   "day": "2026-12-01",
-   "opened": "2026-12-01T18:15:27.705436+00:00",
-   "closed": "2026-12-01T20:16:33.854233116+00:00",
-   "entry": 94.1,
-   "stop": 94.88,
-   "target": 92.14,
-   "exit": 94.08,
-   "pnl": 0.45,
-   "r": 0.027,
-   "status": "closed",
-   "exit_source": "time_stop",
-   "reason": "H&S neckline_break<94.42",
-   "max_r": 0.28,
-   "key": "t201",
-   "detail": true,
-   "ai_verdict": null
   }
  ],
  "stats": {
@@ -1467,16 +1475,16 @@
  ],
  "funnel": {
   "day": "2026-12-29",
-  "setups": 27,
-  "orders": 2,
-  "filled": 2,
+  "setups": 29,
+  "orders": 3,
+  "filled": 3,
   "unfilled": 0,
-  "traded": 2,
+  "traded": 3,
   "coverage_from": "2026-12-29T14:50:13.551706+00:00",
   "rejected": {
    "skip-chase": 1,
    "skip-spread": 3,
-   "skip-vol": 21
+   "skip-vol": 22
   }
  },
  "funnel_days": [
@@ -1629,16 +1637,16 @@
   },
   {
    "day": "2026-12-29",
-   "setups": 27,
-   "orders": 2,
-   "filled": 2,
+   "setups": 29,
+   "orders": 3,
+   "filled": 3,
    "unfilled": 0,
-   "traded": 2,
+   "traded": 3,
    "coverage_from": "2026-12-29T14:50:13.551706+00:00",
    "rejected": {
     "skip-chase": 1,
     "skip-spread": 3,
-    "skip-vol": 21
+    "skip-vol": 22
    }
   }
  ],

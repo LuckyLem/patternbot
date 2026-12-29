@@ -1,25 +1,16 @@
 {
  "version": 1,
- "updated": "2026-12-29T20:41:32+00:00",
- "heartbeat": "2026-12-29T20:41:32+00:00",
+ "updated": "2026-12-29T20:52:29+00:00",
+ "heartbeat": "2026-12-29T20:52:29+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9895.49,
+  "equity": 9894.96,
   "last_equity": 9885.49,
-  "day_change": 10.0,
-  "total_change": -104.51
+  "day_change": 9.47,
+  "total_change": -105.04
  },
- "positions": [
-  {
-   "symbol": "PYPL",
-   "side": "short",
-   "qty": 35,
-   "entry": 56.43,
-   "current": 56.49,
-   "pl": -2.27
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "symbol": "PYPL",
@@ -27,19 +18,19 @@
    "side": "short",
    "day": "2026-12-29",
    "opened": "2026-12-29T20:00:28.448856+00:00",
-   "closed": null,
+   "closed": "2026-12-29T20:51:27.946182572+00:00",
    "entry": 56.43,
    "stop": 56.73,
    "target": 55.9,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 56.51,
+   "pnl": -2.8,
+   "r": -0.265,
+   "status": "closed",
+   "exit_source": "eod",
    "reason": "H&S neckline_break<56.44",
    "max_r": 0.03,
    "key": "t262",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1283,13 +1274,13 @@
   }
  ],
  "stats": {
-  "n": 259,
-  "pnl": -73.76,
-  "winrate": 0.467,
-  "expectancy": -0.012,
+  "n": 260,
+  "pnl": -76.56,
+  "winrate": 0.465,
+  "expectancy": -0.013,
   "pf": 0.94,
   "avg_win": 9.11,
-  "avg_loss": -8.59
+  "avg_loss": -8.55
  },
  "equity_curve": [
   {

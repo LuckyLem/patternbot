@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-29T17:40:38+00:00",
- "heartbeat": "2026-12-29T17:40:38+00:00",
+ "updated": "2026-12-29T17:51:34+00:00",
+ "heartbeat": "2026-12-29T17:51:34+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9900.62,
+  "equity": 9895.92,
   "last_equity": 9885.49,
-  "day_change": 15.13,
-  "total_change": -99.38
+  "day_change": 10.43,
+  "total_change": -104.08
  },
  "positions": [
   {
@@ -16,24 +16,16 @@
    "side": "short",
    "qty": 7,
    "entry": 281.66,
-   "current": 282.74,
-   "pl": -7.58
-  },
-  {
-   "symbol": "PANW",
-   "side": "long",
-   "qty": 3,
-   "entry": 509.59,
-   "current": 509.64,
-   "pl": 0.15
+   "current": 282.9,
+   "pl": -8.7
   },
   {
    "symbol": "UBER",
    "side": "short",
    "qty": 32,
    "entry": 60.13,
-   "current": 59.42,
-   "pl": 22.56
+   "current": 59.52,
+   "pl": 19.52
   }
  ],
  "trades": [
@@ -64,19 +56,19 @@
    "side": "long",
    "day": "2026-12-29",
    "opened": "2026-12-29T15:45:28.958141+00:00",
-   "closed": null,
+   "closed": "2026-12-29T17:46:29.830233092+00:00",
    "entry": 509.59,
    "stop": 499.73,
    "target": 520.32,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 509.46,
+   "pnl": -0.39,
+   "r": -0.013,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "rectangle break>506.59",
    "max_r": 0.41,
    "key": "t260",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1299,13 +1291,13 @@
   }
  ],
  "stats": {
-  "n": 256,
-  "pnl": -86.03,
-  "winrate": 0.469,
+  "n": 257,
+  "pnl": -86.42,
+  "winrate": 0.467,
   "expectancy": -0.014,
   "pf": 0.93,
   "avg_win": 9.04,
-  "avg_loss": -8.67
+  "avg_loss": -8.61
  },
  "equity_curve": [
   {

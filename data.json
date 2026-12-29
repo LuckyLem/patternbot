@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-29T17:29:44+00:00",
- "heartbeat": "2026-12-29T17:29:44+00:00",
+ "updated": "2026-12-29T17:40:38+00:00",
+ "heartbeat": "2026-12-29T17:40:38+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9897.21,
+  "equity": 9900.62,
   "last_equity": 9885.49,
-  "day_change": 11.72,
-  "total_change": -102.79
+  "day_change": 15.13,
+  "total_change": -99.38
  },
  "positions": [
   {
@@ -16,24 +16,24 @@
    "side": "short",
    "qty": 7,
    "entry": 281.66,
-   "current": 282.87,
-   "pl": -8.49
+   "current": 282.74,
+   "pl": -7.58
   },
   {
    "symbol": "PANW",
    "side": "long",
    "qty": 3,
    "entry": 509.59,
-   "current": 509.12,
-   "pl": -1.43
+   "current": 509.64,
+   "pl": 0.15
   },
   {
    "symbol": "UBER",
    "side": "short",
    "qty": 32,
    "entry": 60.13,
-   "current": 59.45,
-   "pl": 21.6
+   "current": 59.42,
+   "pl": 22.56
   }
  ],
  "trades": [
@@ -95,7 +95,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break<60.30",
-   "max_r": 0.77,
+   "max_r": 0.84,
    "key": "t259",
    "detail": false,
    "ai_verdict": null
@@ -1475,7 +1475,7 @@
  ],
  "funnel": {
   "day": "2026-12-29",
-  "setups": 41,
+  "setups": 42,
   "orders": 3,
   "filled": 3,
   "unfilled": 0,
@@ -1484,7 +1484,7 @@
   "rejected": {
    "skip-chase": 1,
    "skip-spread": 4,
-   "skip-vol": 33
+   "skip-vol": 34
   }
  },
  "funnel_days": [
@@ -1637,7 +1637,7 @@
   },
   {
    "day": "2026-12-29",
-   "setups": 41,
+   "setups": 42,
    "orders": 3,
    "filled": 3,
    "unfilled": 0,
@@ -1646,7 +1646,7 @@
    "rejected": {
     "skip-chase": 1,
     "skip-spread": 4,
-    "skip-vol": 33
+    "skip-vol": 34
    }
   }
  ],

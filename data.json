@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-29T17:19:32+00:00",
- "heartbeat": "2026-12-29T17:19:32+00:00",
+ "updated": "2026-12-29T17:29:44+00:00",
+ "heartbeat": "2026-12-29T17:29:44+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9889.28,
+  "equity": 9897.21,
   "last_equity": 9885.49,
-  "day_change": 3.79,
-  "total_change": -110.72
+  "day_change": 11.72,
+  "total_change": -102.79
  },
  "positions": [
   {
@@ -16,24 +16,24 @@
    "side": "short",
    "qty": 7,
    "entry": 281.66,
-   "current": 283.18,
-   "pl": -10.66
+   "current": 282.87,
+   "pl": -8.49
   },
   {
    "symbol": "PANW",
    "side": "long",
    "qty": 3,
    "entry": 509.59,
-   "current": 508.59,
-   "pl": -2.99
+   "current": 509.12,
+   "pl": -1.43
   },
   {
    "symbol": "UBER",
    "side": "short",
    "qty": 32,
    "entry": 60.13,
-   "current": 59.59,
-   "pl": 17.44
+   "current": 59.45,
+   "pl": 21.6
   }
  ],
  "trades": [
@@ -95,7 +95,7 @@
    "status": "open",
    "exit_source": null,
    "reason": "rectangle break<60.30",
-   "max_r": 0.63,
+   "max_r": 0.77,
    "key": "t259",
    "detail": false,
    "ai_verdict": null

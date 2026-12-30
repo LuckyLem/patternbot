@@ -1,31 +1,23 @@
 {
  "version": 1,
- "updated": "2026-12-30T16:50:29+00:00",
- "heartbeat": "2026-12-30T16:50:29+00:00",
+ "updated": "2026-12-30T17:01:27+00:00",
+ "heartbeat": "2026-12-30T17:01:27+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9909.87,
+  "equity": 9906.97,
   "last_equity": 9894.79,
-  "day_change": 15.08,
-  "total_change": -90.13
+  "day_change": 12.18,
+  "total_change": -93.03
  },
  "positions": [
-  {
-   "symbol": "GOOG",
-   "side": "short",
-   "qty": 7,
-   "entry": 280.16,
-   "current": 277.81,
-   "pl": 16.48
-  },
   {
    "symbol": "GOOGL",
    "side": "short",
    "qty": 7,
    "entry": 281.29,
-   "current": 281.49,
-   "pl": -1.41
+   "current": 281.63,
+   "pl": -2.38
   }
  ],
  "trades": [
@@ -56,19 +48,19 @@
    "side": "short",
    "day": "2026-12-30",
    "opened": "2026-12-30T14:50:13.850620+00:00",
-   "closed": null,
+   "closed": "2026-12-30T16:53:32.369237736+00:00",
    "entry": 280.16,
    "stop": 283.88,
    "target": 274.59,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 278.07,
+   "pnl": 14.63,
+   "r": 0.563,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "rectangle break<280.78",
    "max_r": 0.71,
    "key": "t263",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1291,12 +1283,12 @@
   }
  ],
  "stats": {
-  "n": 260,
-  "pnl": -76.56,
-  "winrate": 0.465,
-  "expectancy": -0.013,
-  "pf": 0.94,
-  "avg_win": 9.11,
+  "n": 261,
+  "pnl": -61.93,
+  "winrate": 0.467,
+  "expectancy": -0.011,
+  "pf": 0.95,
+  "avg_win": 9.16,
   "avg_loss": -8.55
  },
  "equity_curve": [
@@ -1467,7 +1459,7 @@
  ],
  "funnel": {
   "day": "2026-12-30",
-  "setups": 50,
+  "setups": 52,
   "orders": 2,
   "filled": 2,
   "unfilled": 0,
@@ -1478,7 +1470,7 @@
    "skip-rr": 1,
    "skip-spread": 2,
    "skip-stale": 2,
-   "skip-vol": 42
+   "skip-vol": 44
   }
  },
  "funnel_days": [
@@ -1629,7 +1621,7 @@
   },
   {
    "day": "2026-12-30",
-   "setups": 50,
+   "setups": 52,
    "orders": 2,
    "filled": 2,
    "unfilled": 0,
@@ -1640,7 +1632,7 @@
     "skip-rr": 1,
     "skip-spread": 2,
     "skip-stale": 2,
-    "skip-vol": 42
+    "skip-vol": 44
    }
   }
  ],

@@ -1,25 +1,16 @@
 {
  "version": 1,
- "updated": "2026-12-30T20:43:32+00:00",
- "heartbeat": "2026-12-30T20:43:32+00:00",
+ "updated": "2026-12-30T20:54:37+00:00",
+ "heartbeat": "2026-12-30T20:54:37+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9900.23,
+  "equity": 9901.83,
   "last_equity": 9894.79,
-  "day_change": 5.44,
-  "total_change": -99.77
+  "day_change": 7.04,
+  "total_change": -98.17
  },
- "positions": [
-  {
-   "symbol": "GOOGL",
-   "side": "short",
-   "qty": 7,
-   "entry": 280.88,
-   "current": 281.74,
-   "pl": -6.02
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "symbol": "GOOGL",
@@ -27,19 +18,19 @@
    "side": "short",
    "day": "2026-12-30",
    "opened": "2026-12-30T18:45:25.349057+00:00",
-   "closed": null,
+   "closed": "2026-12-30T20:46:26.588981757+00:00",
    "entry": 280.88,
    "stop": 286.51,
    "target": 275.82,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 281.51,
+   "pnl": -4.42,
+   "r": -0.112,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "double_top neckline_break<281.02",
    "max_r": 0.16,
    "key": "t265",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1283,13 +1274,13 @@
   }
  ],
  "stats": {
-  "n": 262,
-  "pnl": -65.1,
-  "winrate": 0.466,
+  "n": 263,
+  "pnl": -69.52,
+  "winrate": 0.464,
   "expectancy": -0.011,
   "pf": 0.94,
   "avg_win": 9.16,
-  "avg_loss": -8.51
+  "avg_loss": -8.48
  },
  "equity_curve": [
   {

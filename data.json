@@ -1,25 +1,16 @@
 {
  "version": 1,
- "updated": "2026-12-30T17:43:30+00:00",
- "heartbeat": "2026-12-30T17:43:30+00:00",
+ "updated": "2026-12-30T17:53:39+00:00",
+ "heartbeat": "2026-12-30T17:53:39+00:00",
  "market_open": true,
  "account": {
   "start": 10000.0,
-  "equity": 9905.26,
+  "equity": 9906.25,
   "last_equity": 9894.79,
-  "day_change": 10.47,
-  "total_change": -94.74
+  "day_change": 11.46,
+  "total_change": -93.75
  },
- "positions": [
-  {
-   "symbol": "GOOGL",
-   "side": "short",
-   "qty": 7,
-   "entry": 281.29,
-   "current": 281.88,
-   "pl": -4.13
-  }
- ],
+ "positions": [],
  "trades": [
   {
    "symbol": "GOOGL",
@@ -27,19 +18,19 @@
    "side": "short",
    "day": "2026-12-30",
    "opened": "2026-12-30T15:45:27.783532+00:00",
-   "closed": null,
+   "closed": "2026-12-30T17:46:28.797002549+00:00",
    "entry": 281.29,
    "stop": 287.06,
    "target": 274.88,
-   "exit": null,
-   "pnl": null,
-   "r": null,
-   "status": "open",
-   "exit_source": null,
+   "exit": 281.74,
+   "pnl": -3.17,
+   "r": -0.078,
+   "status": "closed",
+   "exit_source": "time_stop",
    "reason": "rectangle break<283.00",
    "max_r": 0.04,
    "key": "t264",
-   "detail": false,
+   "detail": true,
    "ai_verdict": null
   },
   {
@@ -1283,13 +1274,13 @@
   }
  ],
  "stats": {
-  "n": 261,
-  "pnl": -61.93,
-  "winrate": 0.467,
+  "n": 262,
+  "pnl": -65.1,
+  "winrate": 0.466,
   "expectancy": -0.011,
-  "pf": 0.95,
+  "pf": 0.94,
   "avg_win": 9.16,
-  "avg_loss": -8.55
+  "avg_loss": -8.51
  },
  "equity_curve": [
   {
@@ -1459,18 +1450,18 @@
  ],
  "funnel": {
   "day": "2026-12-30",
-  "setups": 56,
+  "setups": 60,
   "orders": 2,
   "filled": 2,
   "unfilled": 0,
   "traded": 2,
   "coverage_from": "2026-12-30T14:50:12.946354+00:00",
   "rejected": {
-   "skip-dup": 1,
+   "skip-dup": 2,
    "skip-rr": 1,
    "skip-spread": 2,
    "skip-stale": 2,
-   "skip-vol": 48
+   "skip-vol": 51
   }
  },
  "funnel_days": [
@@ -1621,18 +1612,18 @@
   },
   {
    "day": "2026-12-30",
-   "setups": 56,
+   "setups": 60,
    "orders": 2,
    "filled": 2,
    "unfilled": 0,
    "traded": 2,
    "coverage_from": "2026-12-30T14:50:12.946354+00:00",
    "rejected": {
-    "skip-dup": 1,
+    "skip-dup": 2,
     "skip-rr": 1,
     "skip-spread": 2,
     "skip-stale": 2,
-    "skip-vol": 48
+    "skip-vol": 51
    }
   }
  ],

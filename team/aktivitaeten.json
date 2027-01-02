@@ -1,6 +1,12 @@
 {
- "stand": "2027-01-02T08:40:10+01:00",
+ "stand": "2027-01-02T09:00:10+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2027-01-02T09:00:10+01:00",
+   "mitarbeiter": "NOVA",
+   "art": "info",
+   "text": "Wochenbericht: Wochenbericht 26.12. bis 02.01.2027 geschrieben"
+  },
   {
    "zeit": "2027-01-02T07:40:15+01:00",
    "mitarbeiter": "AUDIT",

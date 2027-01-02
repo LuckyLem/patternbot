@@ -1,6 +1,18 @@
 {
- "stand": "2027-01-02T02:40:10+01:00",
+ "stand": "2027-01-02T03:40:10+01:00",
  "aktivitaeten": [
+  {
+   "zeit": "2027-01-02T03:40:10+01:00",
+   "mitarbeiter": "GUARD",
+   "art": "info",
+   "text": "Rechte, Sperren und Speicher prüfen: alles in Ordnung (Code e37052128af9)"
+  },
+  {
+   "zeit": "2027-01-02T03:30:10+01:00",
+   "mitarbeiter": "GUARD",
+   "art": "info",
+   "text": "Datenbank sichern: gesichert (10,8 MB, 1 alte entfernt)"
+  },
   {
    "zeit": "2027-01-01T22:40:13+01:00",
    "mitarbeiter": "NOVA",
